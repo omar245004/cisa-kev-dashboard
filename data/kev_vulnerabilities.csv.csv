@@ -1,0 +1,1854 @@
+CVE ID,Vendor,Product,Date added,Due date,Ransomware use,CWE
+CVE-2020-29583,Zyxel,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-522
+CVE-2020-15999,Google,Chrome FreeType,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2021-21166,Google,Chromium,11/3/2021,11/17/2021,Unknown,"CWE-122, CWE-362"
+CVE-2020-16017,Google,Chrome,11/3/2021,5/3/2022,Unknown,CWE-416
+CVE-2021-37976,Google,Chromium,11/3/2021,11/17/2021,Unknown,CWE-862
+CVE-2020-16009,Google,Chromium V8,11/3/2021,5/3/2022,Unknown,"CWE-787, CWE-843"
+CVE-2021-30632,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,CWE-122
+CVE-2020-16010,Google,Chrome for Android UI,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2020-16013,Google,Chromium V8,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2021-21148,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,CWE-122
+CVE-2021-37973,Google,Chromium Portals,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2021-30551,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,"CWE-122, CWE-843"
+CVE-2021-37975,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2020-6418,Google,Chromium V8,11/3/2021,5/3/2022,Unknown,CWE-843
+CVE-2021-30554,Google,Chromium WebGL,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2021-30633,Google,Chromium Indexed DB API,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2021-21206,Google,Chromium Blink,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2018-13379,Fortinet,FortiOS,11/3/2021,5/3/2022,Known,CWE-22
+CVE-2019-5591,Fortinet,FortiOS,11/3/2021,5/3/2022,Known,CWE-306
+CVE-2020-25506,D-Link,DNS-320 Device,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2018-15811,DotNetNuke (DNN),DotNetNuke (DNN),11/3/2021,5/3/2022,Unknown,CWE-326
+CVE-2018-18325,DotNetNuke (DNN),DotNetNuke (DNN),11/3/2021,5/3/2022,Unknown,CWE-326
+CVE-2017-9822,DotNetNuke (DNN),DotNetNuke (DNN),11/3/2021,5/3/2022,Known,CWE-20
+CVE-2019-15752,Docker,Desktop Community Edition,11/3/2021,5/3/2022,Unknown,CWE-732
+CVE-2020-8515,DrayTek,Multiple Vigor Routers,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2020-12812,Fortinet,FortiOS,11/3/2021,5/3/2022,Known,"CWE-178, CWE-287"
+CVE-2018-7600,Drupal,Drupal Core,11/3/2021,5/3/2022,Known,CWE-20
+CVE-2018-6789,Exim,Exim,11/3/2021,5/3/2022,Known,CWE-119
+CVE-2020-8657,EyesOfNetwork,EyesOfNetwork,11/3/2021,5/3/2022,Unknown,CWE-798
+CVE-2020-8655,EyesOfNetwork,EyesOfNetwork,11/3/2021,5/3/2022,Unknown,CWE-269
+CVE-2020-5902,F5,BIG-IP,11/3/2021,5/3/2022,Known,CWE-22
+CVE-2021-22986,F5,BIG-IP and BIG-IQ Centralized Management,11/3/2021,11/17/2021,Known,CWE-863
+CVE-2021-35464,ForgeRock,Access Management (AM),11/3/2021,11/17/2021,Known,CWE-502
+CVE-2021-22205,GitLab,Community and Enterprise Editions,11/3/2021,11/17/2021,Known,"CWE-20, CWE-95"
+CVE-2020-29557,D-Link,DIR-825 R1 Devices,11/3/2021,5/3/2022,Unknown,CWE-119
+CVE-2021-38000,Google,Chromium Intents,11/3/2021,11/17/2021,Unknown,CWE-20
+CVE-2021-21224,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,CWE-843
+CVE-2020-0878,Microsoft,Edge and Internet Explorer,11/3/2021,5/3/2022,Known,CWE-787
+CVE-2021-31955,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,CWE-497
+CVE-2021-1647,Microsoft,Defender,11/3/2021,11/17/2021,Unknown,"CWE-122, CWE-1285"
+CVE-2021-33739,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,
+CVE-2016-0185,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2020-0683,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,
+CVE-2016-0167,Microsoft,Win32k,11/3/2021,5/3/2022,Known,CWE-264
+CVE-2020-17087,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-131
+CVE-2021-31199,Microsoft,Enhanced Cryptographic Provider,11/3/2021,11/17/2021,Unknown,
+CVE-2021-33771,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,CWE-119
+CVE-2021-31956,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,"CWE-191, CWE-787"
+CVE-2021-31201,Microsoft,Enhanced Cryptographic Provider,11/3/2021,11/17/2021,Unknown,
+CVE-2021-31979,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,CWE-119
+CVE-2020-0938,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2021-33742,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,"CWE-787, CWE-823"
+CVE-2021-38003,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,"CWE-122, CWE-755"
+CVE-2021-38647,Microsoft,Open Management Infrastructure (OMI),11/3/2021,11/17/2021,Known,CWE-1390
+CVE-2021-22502,Micro Focus,Operation Bridge Reporter (OBR),11/3/2021,11/17/2021,Unknown,"CWE-20, CWE-78"
+CVE-2021-21193,Google,Chromium Blink,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2021-21220,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,"CWE-20, CWE-122"
+CVE-2021-30563,Google,Chromium V8,11/3/2021,11/17/2021,Unknown,"CWE-122, CWE-843"
+CVE-2020-4430,IBM,Data Risk Manager,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2020-4427,IBM,Data Risk Manager,11/3/2021,5/3/2022,Unknown,
+CVE-2020-4428,IBM,Data Risk Manager,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2014-1812,Microsoft,Windows,11/3/2021,5/3/2022,Known,CWE-255
+CVE-2019-4716,IBM,Planning Analytics,11/3/2021,5/3/2022,Unknown,CWE-94
+CVE-2016-3718,ImageMagick,ImageMagick,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2020-15505,Ivanti,MobileIron Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-706
+CVE-2021-30116,Kaseya,Virtual System/Server Administrator (VSA),11/3/2021,11/17/2021,Known,CWE-522
+CVE-2020-7961,Liferay,Liferay Portal,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2021-23874,McAfee,McAfee Total Protection (MTP),11/3/2021,11/17/2021,Unknown,CWE-284
+CVE-2021-22506,Micro Focus,Micro Focus Access Manager,11/3/2021,11/17/2021,Unknown,
+CVE-2016-3715,ImageMagick,ImageMagick,11/3/2021,5/3/2022,Unknown,CWE-284
+CVE-2020-17144,Microsoft,Exchange Server,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2019-11634,Citrix,Workspace Application and Receiver for Windows,11/3/2021,5/3/2022,Known,
+CVE-2020-8196,Citrix,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",11/3/2021,5/3/2022,Unknown,CWE-284
+CVE-2019-17558,Apache,Solr,11/3/2021,5/3/2022,Unknown,CWE-74
+CVE-2020-17530,Apache,Struts,11/3/2021,5/3/2022,Unknown,CWE-917
+CVE-2017-5638,Apache,Struts,11/3/2021,5/3/2022,Known,CWE-20
+CVE-2018-11776,Apache,Struts,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2021-30858,Apple,"iOS, iPadOS, and macOS",11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2019-6223,Apple,iOS and macOS,11/3/2021,5/3/2022,Unknown,
+CVE-2016-4437,Apache,Shiro,11/3/2021,5/3/2022,Unknown,CWE-284
+CVE-2021-30860,Apple,Multiple Products,11/3/2021,11/17/2021,Unknown,"CWE-20, CWE-190"
+CVE-2021-30807,Apple,Multiple Products,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2020-27950,Apple,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-665
+CVE-2020-27932,Apple,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-843
+CVE-2020-9818,Apple,"iOS, iPadOS, and watchOS",11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2020-9819,Apple,"iOS, iPadOS, and watchOS",11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2021-30762,Apple,iOS,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2020-27930,Apple,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2021-1782,Apple,Multiple Products,11/3/2021,11/17/2021,Unknown,"CWE-362, CWE-667"
+CVE-2019-0211,Apache,HTTP Server,11/3/2021,5/3/2022,Unknown,CWE-416
+CVE-2021-42013,Apache,HTTP Server,11/3/2021,11/17/2021,Known,CWE-22
+CVE-2021-27104,Accellion,FTA,11/3/2021,11/17/2021,Known,"CWE-20, CWE-78"
+CVE-2021-27102,Accellion,FTA,11/3/2021,11/17/2021,Known,"CWE-20, CWE-78"
+CVE-2021-27101,Accellion,FTA,11/3/2021,11/17/2021,Known,"CWE-89, CWE-138"
+CVE-2021-27103,Accellion,FTA,11/3/2021,11/17/2021,Known,CWE-918
+CVE-2021-21017,Adobe,Acrobat and Reader,11/3/2021,11/17/2021,Unknown,CWE-122
+CVE-2021-28550,Adobe,Acrobat and Reader,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2021-41773,Apache,HTTP Server,11/3/2021,11/17/2021,Known,CWE-22
+CVE-2018-4939,Adobe,ColdFusion,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2018-4878,Adobe,Flash Player,11/3/2021,5/3/2022,Known,CWE-416
+CVE-2020-5735,Amcrest,Cameras and Network Video Recorder (NVR),11/3/2021,5/3/2022,Unknown,CWE-121
+CVE-2019-2215,Android,Android Kernel,11/3/2021,5/3/2022,Unknown,CWE-416
+CVE-2020-0041,Android,Android Kernel,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2020-0069,MediaTek,Multiple Chipsets,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2017-9805,Apache,Struts,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2018-15961,Adobe,ColdFusion,11/3/2021,5/3/2022,Unknown,CWE-434
+CVE-2019-19781,Citrix,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",11/3/2021,5/3/2022,Known,CWE-22
+CVE-2021-1870,Apple,"iOS, iPadOS, and macOS",11/3/2021,11/17/2021,Unknown,CWE-1173
+CVE-2021-1879,Apple,"iOS, iPadOS, and watchOS",11/3/2021,11/17/2021,Unknown,CWE-79
+CVE-2020-3452,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2020-3580,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),11/3/2021,5/3/2022,Known,CWE-79
+CVE-2021-1497,Cisco,HyperFlex HX,11/3/2021,11/17/2021,Unknown,CWE-78
+CVE-2021-1498,Cisco,HyperFlex HX,11/3/2021,11/17/2021,Unknown,CWE-78
+CVE-2018-0171,Cisco,IOS and IOS XE,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2020-3118,Cisco,IOS XR,11/3/2021,5/3/2022,Unknown,CWE-134
+CVE-2021-42258,BQE,BillQuick Web Suite,11/3/2021,11/17/2021,Known,CWE-89
+CVE-2020-3566,Cisco,IOS XR,11/3/2021,5/3/2022,Unknown,CWE-400
+CVE-2020-3161,Cisco,Cisco IP Phones,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2019-1653,Cisco,Small Business RV320 and RV325 Routers,11/3/2021,5/3/2022,Unknown,CWE-284
+CVE-2018-0296,Cisco,Adaptive Security Appliance (ASA),11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2019-13608,Citrix,StoreFront Server,11/3/2021,5/3/2022,Known,CWE-611
+CVE-2020-8193,Citrix,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",11/3/2021,5/3/2022,Unknown,CWE-284
+CVE-2020-8195,Citrix,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2020-3569,Cisco,IOS XR,11/3/2021,5/3/2022,Unknown,CWE-400
+CVE-2021-1871,Apple,"iOS, iPadOS, and macOS",11/3/2021,11/17/2021,Unknown,CWE-1173
+CVE-2019-3396,Atlassian,Confluence Server and Data Server,11/3/2021,5/3/2022,Known,CWE-22
+CVE-2021-26084,Atlassian,Confluence Server and Data Center,11/3/2021,11/17/2021,Known,CWE-917
+CVE-2021-30661,Apple,Multiple Products,11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2021-30666,Apple,iOS,11/3/2021,11/17/2021,Unknown,CWE-119
+CVE-2021-30713,Apple,macOS,11/3/2021,11/17/2021,Unknown,CWE-862
+CVE-2021-30657,Apple,macOS,11/3/2021,11/17/2021,Unknown,CWE-862
+CVE-2021-30665,Apple,Multiple Products,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2021-30663,Apple,Multiple Products,11/3/2021,11/17/2021,Unknown,"CWE-20, CWE-190"
+CVE-2019-11580,Atlassian,Crowd and Crowd Data Center,11/3/2021,5/3/2022,Known,
+CVE-2021-30761,Apple,iOS,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2020-9859,Apple,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-415
+CVE-2021-20090,Arcadyan,Buffalo Firmware,11/3/2021,11/17/2021,Unknown,CWE-22
+CVE-2021-27562,Arm,Trusted Firmware,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2021-28664,Arm,Mali Graphics Processing Unit (GPU),11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2021-28663,Arm,Mali Graphics Processing Unit (GPU),11/3/2021,11/17/2021,Unknown,CWE-416
+CVE-2019-3398,Atlassian,Confluence Server and Data Center,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2021-30869,Apple,"iOS, iPadOS, and macOS",11/3/2021,11/17/2021,Unknown,CWE-843
+CVE-2020-0986,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2019-8394,Zoho,ManageEngine,11/3/2021,5/3/2022,Unknown,CWE-434
+CVE-2021-38645,Microsoft,Open Management Infrastructure (OMI),11/3/2021,11/17/2021,Unknown,
+CVE-2016-9563,SAP,NetWeaver,11/3/2021,5/3/2022,Unknown,CWE-611
+CVE-2020-6287,SAP,NetWeaver,11/3/2021,5/3/2022,Unknown,CWE-306
+CVE-2020-6207,SAP,Solution Manager,11/3/2021,5/3/2022,Unknown,CWE-306
+CVE-2016-3976,SAP,NetWeaver,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2019-16256,SIMalliance,Toolbox Browser,11/3/2021,5/3/2022,Unknown,
+CVE-2020-10148,SolarWinds,Orion,11/3/2021,5/3/2022,Unknown,CWE-288
+CVE-2010-5326,SAP,NetWeaver,11/3/2021,5/3/2022,Unknown,
+CVE-2021-35211,SolarWinds,Serv-U,11/3/2021,11/17/2021,Known,CWE-787
+CVE-2020-10199,Sonatype,Nexus Repository,11/3/2021,5/3/2022,Unknown,CWE-917
+CVE-2021-20021,SonicWall,SonicWall Email Security,11/3/2021,11/17/2021,Known,CWE-306
+CVE-2019-7481,SonicWall,SMA100,11/3/2021,5/3/2022,Known,CWE-89
+CVE-2021-20022,SonicWall,SonicWall Email Security,11/3/2021,11/17/2021,Known,CWE-434
+CVE-2021-20023,SonicWall,SonicWall Email Security,11/3/2021,11/17/2021,Known,CWE-22
+CVE-2021-20016,SonicWall,SSLVPN SMA100,11/3/2021,11/17/2021,Known,CWE-89
+CVE-2016-3643,SolarWinds,Virtualization Manager,11/3/2021,5/3/2022,Unknown,CWE-264
+CVE-2020-12271,Sophos,SFOS,11/3/2021,5/3/2022,Known,CWE-89
+CVE-2018-2380,SAP,Customer Relationship Management (CRM),11/3/2021,5/3/2022,Known,CWE-22
+CVE-2020-11651,SaltStack,Salt,11/3/2021,5/3/2022,Unknown,
+CVE-2021-22893,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Known,CWE-287
+CVE-2020-8243,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Unknown,CWE-94
+CVE-2021-22900,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Unknown,CWE-94
+CVE-2021-22894,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Unknown,CWE-94
+CVE-2020-8260,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Unknown,CWE-434
+CVE-2021-22899,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Unknown,CWE-77
+CVE-2020-16846,SaltStack,Salt,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2019-11510,Ivanti,Pulse Connect Secure,11/3/2021,5/3/2022,Known,CWE-22
+CVE-2021-1906,Qualcomm,Multiple Chipsets,11/3/2021,11/17/2021,Unknown,CWE-390
+CVE-2021-1905,Qualcomm,Multiple Chipsets,11/3/2021,5/3/2022,Unknown,CWE-416
+CVE-2020-10221,rConfig,rConfig,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2021-35395,Realtek,AP-Router SDK,11/3/2021,11/17/2021,Unknown,"CWE-20, CWE-122"
+CVE-2017-16651,Roundcube,Roundcube Webmail,11/3/2021,5/3/2022,Unknown,CWE-552
+CVE-2020-11652,SaltStack,Salt,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2019-11539,Ivanti,Pulse Connect Secure and Pulse Policy Secure,11/3/2021,5/3/2022,Known,CWE-78
+CVE-2019-18935,Progress,Telerik UI for ASP.NET AJAX,11/3/2021,5/3/2022,Known,CWE-502
+CVE-2020-10181,Sumavision,Enhanced Multimedia Router (EMR),11/3/2021,5/3/2022,Unknown,CWE-352
+CVE-2019-18988,TeamViewer,Desktop,11/3/2021,5/3/2022,Unknown,CWE-521
+CVE-2019-5544,VMware,VMware ESXi and Horizon DaaS,11/3/2021,5/3/2022,Known,CWE-787
+CVE-2020-3992,VMware,ESXi,11/3/2021,5/3/2022,Known,CWE-416
+CVE-2020-3950,VMware,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-269
+CVE-2021-22005,VMware,vCenter Server,11/3/2021,11/17/2021,Known,CWE-23
+CVE-2020-3952,VMware,vCenter Server,11/3/2021,5/3/2022,Unknown,CWE-306
+CVE-2021-21972,VMware,vCenter Server,11/3/2021,11/17/2021,Known,CWE-23
+CVE-2020-17496,vBulletin,vBulletin,11/3/2021,5/3/2022,Unknown,CWE-74
+CVE-2021-21985,VMware,vCenter Server,11/3/2021,11/17/2021,Known,"CWE-20, CWE-470, CWE-918"
+CVE-2020-25213,WordPress,File Manager Plugin,11/3/2021,5/3/2022,Unknown,CWE-434
+CVE-2020-11738,WordPress,Snap Creek Duplicator Plugin,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2019-9978,WordPress,Social Warfare Plugin,11/3/2021,5/3/2022,Unknown,CWE-79
+CVE-2021-27561,Yealink,Device Management,11/3/2021,11/17/2021,Unknown,CWE-78
+CVE-2021-40539,Zoho,ManageEngine,11/3/2021,11/17/2021,Known,CWE-55
+CVE-2020-10189,Zoho,ManageEngine,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2020-4006,VMware,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2017-6327,Symantec,Symantec Messaging Gateway,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2019-16759,vBulletin,vBulletin,11/3/2021,5/3/2022,Unknown,CWE-94
+CVE-2020-5849,Unraid,Unraid,11/3/2021,5/3/2022,Unknown,"CWE-287, CWE-697"
+CVE-2017-9248,Progress,ASP.NET AJAX and Sitefinity,11/3/2021,5/3/2022,Unknown,CWE-522
+CVE-2021-31755,Tenda,AC11 Router,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2020-10987,Tenda,AC1900 Router AC15 Model,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2018-14558,Tenda,"AC7, AC9, and AC10 Routers",11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2018-20062,ThinkPHP,noneCms,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2019-9082,ThinkPHP,ThinkPHP,11/3/2021,5/3/2022,Unknown,"CWE-306, CWE-94"
+CVE-2020-5847,Unraid,Unraid,11/3/2021,5/3/2022,Unknown,
+CVE-2019-18187,Trend Micro,OfficeScan,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2020-8468,Trend Micro,"Apex One, OfficeScan and Worry-Free Business Security Agents",11/3/2021,5/3/2022,Unknown,CWE-74
+CVE-2020-24557,Trend Micro,"Apex One, OfficeScan, and Worry-Free Business Security",11/3/2021,5/3/2022,Unknown,
+CVE-2020-8599,Trend Micro,Apex One and OfficeScan,11/3/2021,5/3/2022,Unknown,
+CVE-2021-36742,Trend Micro,"Apex One, Apex One as a Service, and Worry-Free Business Security",11/3/2021,11/17/2021,Unknown,CWE-20
+CVE-2021-36741,Trend Micro,"Apex One, Apex One as a Service, and Worry-Free Business Security",11/3/2021,11/17/2021,Unknown,CWE-22
+CVE-2019-20085,TVT,NVMS-1000,11/3/2021,5/3/2022,Unknown,CWE-22
+CVE-2020-8467,Trend Micro,Apex One and OfficeScan,11/3/2021,5/3/2022,Unknown,
+CVE-2020-8644,PlaySMS,PlaySMS,11/3/2021,5/3/2022,Unknown,CWE-94
+CVE-2020-14883,Oracle,WebLogic Server,11/3/2021,5/3/2022,Unknown,
+CVE-2020-14882,Oracle,WebLogic Server,11/3/2021,5/3/2022,Unknown,
+CVE-2019-0859,Microsoft,Win32k,11/3/2021,5/3/2022,Known,
+CVE-2021-40444,Microsoft,MSHTML,11/3/2021,11/17/2021,Known,CWE-22
+CVE-2017-8759,Microsoft,.NET Framework,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2018-8653,Microsoft,Internet Explorer,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2019-0797,Microsoft,Win32k,11/3/2021,5/3/2022,Unknown,
+CVE-2021-36942,Microsoft,Windows,11/3/2021,11/17/2021,Known,CWE-749
+CVE-2021-26411,Microsoft,Internet Explorer,11/3/2021,11/17/2021,Known,CWE-416
+CVE-2019-1215,Microsoft,Windows,11/3/2021,5/3/2022,Known,
+CVE-2018-0802,Microsoft,Office,11/3/2021,5/3/2022,Known,CWE-787
+CVE-2012-0158,Microsoft,MSCOMCTL.OCX,11/3/2021,5/3/2022,Known,CWE-94
+CVE-2015-1641,Microsoft,Office,11/3/2021,5/3/2022,Unknown,CWE-399
+CVE-2021-27085,Microsoft,Internet Explorer,11/3/2021,11/17/2021,Unknown,
+CVE-2019-0541,Microsoft,MSHTML,11/3/2021,5/3/2022,Unknown,CWE-77
+CVE-2017-11882,Microsoft,Office,11/3/2021,5/3/2022,Known,CWE-119
+CVE-2018-0798,Microsoft,Office,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2020-0674,Microsoft,Internet Explorer,11/3/2021,5/3/2022,Unknown,CWE-416
+CVE-2020-1350,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,
+CVE-2020-1040,Microsoft,Hyper-V RemoteFX,11/3/2021,5/3/2022,Unknown,CWE-20
+CVE-2021-34523,Microsoft,Exchange Server,11/3/2021,11/17/2021,Known,CWE-287
+CVE-2017-7269,Microsoft,Internet Information Services (IIS),11/3/2021,5/3/2022,Unknown,CWE-119
+CVE-2021-36948,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,
+CVE-2021-38649,Microsoft,Open Management Infrastructure (OMI),11/3/2021,11/17/2021,Unknown,
+CVE-2020-0688,Microsoft,Exchange Server,11/3/2021,5/3/2022,Known,CWE-287
+CVE-2017-0143,Microsoft,Windows,11/3/2021,5/3/2022,Known,CWE-20
+CVE-2021-28310,Microsoft,Win32k,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2016-7255,Microsoft,Win32k,11/3/2021,5/3/2022,Known,CWE-264
+CVE-2021-34473,Microsoft,Exchange Server,11/3/2021,11/17/2021,Known,CWE-918
+CVE-2020-1464,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-347
+CVE-2021-1732,Microsoft,Win32k,11/3/2021,11/17/2021,Known,CWE-787
+CVE-2021-34527,Microsoft,Windows,11/3/2021,5/3/2022,Known,CWE-269
+CVE-2021-31207,Microsoft,Exchange Server,11/3/2021,11/17/2021,Known,"CWE-20, CWE-434"
+CVE-2019-0803,Microsoft,Win32k,11/3/2021,5/3/2022,Known,
+CVE-2019-0708,Microsoft,Remote Desktop Services,11/3/2021,5/3/2022,Known,CWE-416
+CVE-2021-27059,Microsoft,Office,11/3/2021,11/17/2021,Unknown,
+CVE-2019-1367,Microsoft,Internet Explorer,11/3/2021,5/3/2022,Known,CWE-787
+CVE-2017-0199,Microsoft,Office and WordPad,11/3/2021,5/3/2022,Known,
+CVE-2019-0863,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,
+CVE-2021-36955,Microsoft,Windows,11/3/2021,11/17/2021,Known,
+CVE-2021-38648,Microsoft,Open Management Infrastructure (OMI),11/3/2021,11/17/2021,Unknown,CWE-1390
+CVE-2020-6819,Mozilla,Firefox and Thunderbird,11/3/2021,5/3/2022,Unknown,"CWE-362, CWE-416"
+CVE-2020-6820,Mozilla,Firefox and Thunderbird,11/3/2021,5/3/2022,Unknown,CWE-362
+CVE-2019-17026,Mozilla,Firefox and Thunderbird,11/3/2021,5/3/2022,Unknown,CWE-843
+CVE-2016-3235,Microsoft,Office,11/3/2021,5/3/2022,Unknown,CWE-264
+CVE-2019-15949,Nagios,Nagios XI,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2019-19356,Netis,WF2419 Devices,11/3/2021,5/3/2022,Unknown,CWE-78
+CVE-2020-2555,Oracle,Multiple Products,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2012-3152,Oracle,Fusion Middleware,11/3/2021,5/3/2022,Unknown,
+CVE-2020-14871,Oracle,Solaris and Zettabyte File System (ZFS),11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2015-4852,Oracle,WebLogic Server,11/3/2021,5/3/2022,Unknown,CWE-502
+CVE-2020-14750,Oracle,WebLogic Server,11/3/2021,5/3/2022,Unknown,
+CVE-2020-26919,NETGEAR,JGS516PE Devices,11/3/2021,5/3/2022,Unknown,
+CVE-2019-1214,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,
+CVE-2020-1147,Microsoft,".NET Framework, SharePoint, Visual Studio",11/3/2021,5/3/2022,Unknown,
+CVE-2021-26857,Microsoft,Exchange Server,11/3/2021,5/3/2022,Known,CWE-502
+CVE-2020-1380,Microsoft,Internet Explorer,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2019-1429,Microsoft,Internet Explorer,11/3/2021,5/3/2022,Unknown,"CWE-416, CWE-787"
+CVE-2017-11774,Microsoft,Office,11/3/2021,5/3/2022,Unknown,CWE-119
+CVE-2020-0968,Microsoft,Internet Explorer,11/3/2021,5/3/2022,Known,CWE-787
+CVE-2020-1472,Microsoft,Netlogon,11/3/2021,5/3/2022,Known,CWE-330
+CVE-2021-26855,Microsoft,Exchange Server,11/3/2021,5/3/2022,Known,CWE-918
+CVE-2021-26858,Microsoft,Exchange Server,11/3/2021,5/3/2022,Known,
+CVE-2021-27065,Microsoft,Exchange Server,11/3/2021,5/3/2022,Known,CWE-39
+CVE-2020-1054,Microsoft,Win32k,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2021-1675,Microsoft,Windows,11/3/2021,11/17/2021,Known,CWE-285
+CVE-2021-34448,Microsoft,Windows,11/3/2021,11/17/2021,Unknown,CWE-787
+CVE-2020-0601,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-295
+CVE-2019-0604,Microsoft,SharePoint,11/3/2021,5/3/2022,Known,CWE-20
+CVE-2020-0646,Microsoft,.NET Framework,11/3/2021,5/3/2022,Unknown,CWE-91
+CVE-2019-0808,Microsoft,Win32k,11/3/2021,5/3/2022,Unknown,
+CVE-2020-1020,Microsoft,Windows,11/3/2021,5/3/2022,Unknown,CWE-787
+CVE-2021-22204,Perl,Exiftool,11/17/2021,12/1/2021,Unknown,CWE-95
+CVE-2021-42292,Microsoft,Office,11/17/2021,12/1/2021,Unknown,CWE-357
+CVE-2021-42321,Microsoft,Exchange,11/17/2021,12/1/2021,Known,"CWE-184, CWE-502"
+CVE-2021-40449,Microsoft,Windows,11/17/2021,12/1/2021,Known,CWE-416
+CVE-2021-40438,Apache,Apache,12/1/2021,12/15/2021,Known,CWE-918
+CVE-2021-37415,Zoho,ManageEngine ServiceDesk Plus (SDP),12/1/2021,12/15/2021,Unknown,CWE-306
+CVE-2018-14847,MikroTik,RouterOS,12/1/2021,6/1/2022,Unknown,CWE-22
+CVE-2020-11261,Qualcomm,"Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables",12/1/2021,6/1/2022,Unknown,CWE-20
+CVE-2021-44077,Zoho,ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus,12/1/2021,12/15/2021,Unknown,CWE-306
+CVE-2021-44515,Zoho,Desktop Central,12/10/2021,12/24/2021,Unknown,
+CVE-2019-13272,Linux,Kernel,12/10/2021,6/10/2022,Unknown,CWE-269
+CVE-2021-35394,Realtek,Jungle Software Development Kit (SDK),12/10/2021,12/24/2021,Unknown,"CWE-78, CWE-138"
+CVE-2019-7238,Sonatype,Nexus Repository Manager,12/10/2021,6/10/2022,Unknown,
+CVE-2021-44168,Fortinet,FortiOS,12/10/2021,12/24/2021,Unknown,CWE-494
+CVE-2019-0193,Apache,Solr,12/10/2021,6/10/2022,Unknown,CWE-94
+CVE-2017-12149,Red Hat,JBoss Application Server,12/10/2021,6/10/2022,Known,CWE-502
+CVE-2010-1871,Red Hat,JBoss Seam 2,12/10/2021,6/10/2022,Unknown,CWE-20
+CVE-2020-17463,Fuel CMS,Fuel CMS,12/10/2021,6/10/2022,Unknown,CWE-89
+CVE-2020-8816,Pi-hole,AdminLTE,12/10/2021,6/10/2022,Unknown,CWE-78
+CVE-2019-10758,MongoDB,mongo-express,12/10/2021,6/10/2022,Unknown,
+CVE-2021-44228,Apache,Log4j2,12/10/2021,12/24/2021,Known,"CWE-20, CWE-400, CWE-502"
+CVE-2017-17562,Embedthis,GoAhead,12/10/2021,6/10/2022,Unknown,CWE-20
+CVE-2021-4102,Google,Chromium V8,12/15/2021,12/29/2021,Unknown,CWE-416
+CVE-2021-43890,Microsoft,Windows,12/15/2021,12/29/2021,Known,
+CVE-2019-9670,Synacor,Zimbra Collaboration Suite (ZCS),1/10/2022,7/10/2022,Unknown,CWE-611
+CVE-2020-6572,Google,Chrome Media,1/10/2022,7/10/2022,Unknown,CWE-416
+CVE-2019-1458,Microsoft,Win32k,1/10/2022,7/10/2022,Known,
+CVE-2013-3900,Microsoft,WinVerifyTrust function,1/10/2022,7/10/2022,Unknown,CWE-20
+CVE-2019-2725,Oracle,WebLogic Server,1/10/2022,7/10/2022,Known,CWE-74
+CVE-2018-13382,Fortinet,FortiOS and FortiProxy,1/10/2022,7/10/2022,Known,CWE-285
+CVE-2021-22017,VMware,vCenter Server,1/10/2022,1/24/2022,Unknown,CWE-23
+CVE-2019-1579,Palo Alto Networks,PAN-OS,1/10/2022,7/10/2022,Known,CWE-134
+CVE-2018-13383,Fortinet,FortiOS and FortiProxy,1/10/2022,7/10/2022,Known,CWE-787
+CVE-2021-27860,FatPipe,"WARP, IPVPN, and MPVPN software",1/10/2022,1/24/2022,Unknown,CWE-434
+CVE-2019-7609,Elastic,Kibana,1/10/2022,7/10/2022,Unknown,CWE-94
+CVE-2021-36260,Hikvision,Security cameras web server,1/10/2022,1/24/2022,Unknown,CWE-78
+CVE-2017-1000486,Primetek,Primefaces Application,1/10/2022,7/10/2022,Unknown,CWE-326
+CVE-2015-7450,IBM,WebSphere Application Server and Server Hypervisor Edition,1/10/2022,7/10/2022,Unknown,CWE-94
+CVE-2019-10149,Exim,Mail Transfer Agent (MTA),1/10/2022,7/10/2022,Unknown,CWE-78
+CVE-2021-32648,October CMS,October CMS,1/18/2022,2/1/2022,Unknown,CWE-287
+CVE-2021-25296,Nagios,Nagios XI,1/18/2022,2/1/2022,Unknown,"CWE-78, CWE-138"
+CVE-2021-25297,Nagios,Nagios XI,1/18/2022,2/1/2022,Unknown,"CWE-78, CWE-138"
+CVE-2021-25298,Nagios,Nagios XI,1/18/2022,2/1/2022,Unknown,"CWE-78, CWE-138"
+CVE-2021-40870,Aviatrix,Aviatrix Controller,1/18/2022,2/1/2022,Unknown,"CWE-25, CWE-96"
+CVE-2021-33766,Microsoft,Exchange Server,1/18/2022,2/1/2022,Unknown,CWE-287
+CVE-2021-21975,VMware,vRealize Operations Manager API,1/18/2022,2/1/2022,Known,CWE-918
+CVE-2021-21315,Npm package,System Information Library for Node.JS,1/18/2022,2/1/2022,Unknown,CWE-78
+CVE-2021-22991,F5,BIG-IP Traffic Management Microkernel,1/18/2022,2/1/2022,Unknown,CWE-119
+CVE-2020-14864,Oracle,Intelligence Enterprise Edition,1/18/2022,7/18/2022,Unknown,CWE-22
+CVE-2020-13671,Drupal,Drupal core,1/18/2022,7/18/2022,Unknown,CWE-434
+CVE-2020-11978,Apache,Airflow,1/18/2022,7/18/2022,Unknown,CWE-78
+CVE-2020-13927,Apache,Airflow's Experimental API,1/18/2022,7/18/2022,Unknown,"CWE-1188, CWE-306"
+CVE-2006-1547,Apache,Struts 1,1/21/2022,7/21/2022,Unknown,
+CVE-2012-0391,Apache,Struts 2,1/21/2022,7/21/2022,Unknown,CWE-20
+CVE-2021-35247,SolarWinds,Serv-U,1/21/2022,2/4/2022,Unknown,CWE-20
+CVE-2018-8453,Microsoft,Win32k,1/21/2022,7/21/2022,Known,CWE-404
+CVE-2014-7169,GNU,Bourne-Again Shell (Bash),1/28/2022,7/28/2022,Unknown,CWE-78
+CVE-2014-6271,GNU,Bourne-Again Shell (Bash),1/28/2022,7/28/2022,Unknown,CWE-78
+CVE-2014-1776,Microsoft,Internet Explorer,1/28/2022,7/28/2022,Unknown,CWE-416
+CVE-2017-5689,Intel,"Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability",1/28/2022,7/28/2022,Unknown,
+CVE-2020-0787,Microsoft,Windows,1/28/2022,7/28/2022,Known,"CWE-269, CWE-59"
+CVE-2020-5722,Grandstream,UCM6200,1/28/2022,7/28/2022,Unknown,CWE-89
+CVE-2021-20038,SonicWall,SMA 100 Appliances,1/28/2022,2/11/2022,Known,CWE-121
+CVE-2022-22587,Apple,iOS and macOS,1/28/2022,2/11/2022,Unknown,"CWE-20, CWE-787"
+CVE-2022-21882,Microsoft,Win32k,2/4/2022,2/18/2022,Known,CWE-787
+CVE-2020-0796,Microsoft,SMBv3,2/10/2022,8/10/2022,Known,CWE-119
+CVE-2018-1000861,Jenkins,Jenkins Stapler Web Framework,2/10/2022,8/10/2022,Unknown,CWE-502
+CVE-2017-9791,Apache,Struts 1,2/10/2022,8/10/2022,Unknown,CWE-20
+CVE-2017-8464,Microsoft,Windows,2/10/2022,8/10/2022,Unknown,
+CVE-2017-10271,Oracle,WebLogic Server,2/10/2022,8/10/2022,Known,
+CVE-2021-36934,Microsoft,Windows,2/10/2022,2/24/2022,Unknown,CWE-1220
+CVE-2017-0263,Microsoft,Win32k,2/10/2022,8/10/2022,Unknown,CWE-416
+CVE-2017-0262,Microsoft,Office,2/10/2022,8/10/2022,Unknown,
+CVE-2017-0144,Microsoft,SMBv1,2/10/2022,8/10/2022,Known,CWE-20
+CVE-2016-3088,Apache,ActiveMQ,2/10/2022,8/10/2022,Unknown,CWE-20
+CVE-2015-2051,D-Link,DIR-645 Router,2/10/2022,8/10/2022,Unknown,CWE-77
+CVE-2015-1635,Microsoft,HTTP.sys,2/10/2022,8/10/2022,Unknown,CWE-94
+CVE-2015-1130,Apple,OS X,2/10/2022,8/10/2022,Unknown,CWE-254
+CVE-2014-4404,Apple,OS X,2/10/2022,8/10/2022,Unknown,CWE-119
+CVE-2017-0145,Microsoft,SMBv1,2/10/2022,8/10/2022,Known,CWE-20
+CVE-2022-22620,Apple,"iOS, iPadOS, and macOS",2/11/2022,2/25/2022,Unknown,CWE-416
+CVE-2022-0609,Google,Chromium Animation,2/15/2022,3/1/2022,Unknown,CWE-416
+CVE-2019-0752,Microsoft,Internet Explorer,2/15/2022,8/15/2022,Known,CWE-843
+CVE-2018-8174,Microsoft,Windows,2/15/2022,8/15/2022,Known,CWE-787
+CVE-2022-24086,Adobe,Commerce and Magento Open Source,2/15/2022,3/1/2022,Unknown,CWE-20
+CVE-2018-15982,Adobe,Flash Player,2/15/2022,8/15/2022,Known,CWE-416
+CVE-2017-9841,PHPUnit,PHPUnit,2/15/2022,8/15/2022,Unknown,CWE-94
+CVE-2014-1761,Microsoft,Word,2/15/2022,8/15/2022,Unknown,CWE-119
+CVE-2013-3906,Microsoft,Graphics Component,2/15/2022,8/15/2022,Unknown,CWE-94
+CVE-2018-20250,RARLAB,WinRAR,2/15/2022,8/15/2022,Known,CWE-36
+CVE-2022-23134,Zabbix,Frontend,2/22/2022,3/8/2022,Unknown,CWE-284
+CVE-2022-23131,Zabbix,Frontend,2/22/2022,3/8/2022,Unknown,CWE-290
+CVE-2017-8570,Microsoft,Office,2/25/2022,8/25/2022,Unknown,
+CVE-2022-24682,Synacor,Zimbra Collaborate Suite (ZCS),2/25/2022,3/11/2022,Known,"CWE-79, CWE-116"
+CVE-2014-6352,Microsoft,Windows,2/25/2022,8/25/2022,Unknown,CWE-94
+CVE-2017-0222,Microsoft,Internet Explorer,2/25/2022,8/25/2022,Unknown,CWE-119
+CVE-2018-0154,Cisco,IOS Software,3/3/2022,3/17/2022,Unknown,CWE-399
+CVE-2018-0151,Cisco,IOS and IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-119
+CVE-2017-8540,Microsoft,Malware Protection Engine,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-6744,Cisco,IOS software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-6743,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-6740,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-6739,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-6738,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-6737,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2017-12232,Cisco,IOS software,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2017-6663,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,
+CVE-2017-6627,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2017-12319,Cisco,IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2017-12240,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2017-12238,Cisco,Catalyst 6800 Series Switches,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2017-12237,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2017-12235,Cisco,IOS software,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2017-12234,Cisco,IOS software,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2017-12233,Cisco,IOS software,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2018-0155,Cisco,Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches,3/3/2022,3/17/2022,Unknown,CWE-388
+CVE-2017-6736,Cisco,IOS and IOS XE Software,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2018-0156,Cisco,IOS Software and Cisco IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-399
+CVE-2018-8581,Microsoft,Exchange Server,3/3/2022,3/17/2022,Known,
+CVE-2018-0159,Cisco,IOS Software and Cisco IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-20
+CVE-2017-12231,Cisco,IOS software,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2022-20708,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",3/3/2022,3/17/2022,Unknown,CWE-121
+CVE-2022-20703,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",3/3/2022,3/17/2022,Unknown,CWE-347
+CVE-2022-20701,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",3/3/2022,3/17/2022,Unknown,CWE-121
+CVE-2022-20700,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",3/3/2022,3/17/2022,Unknown,CWE-121
+CVE-2022-20699,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",3/3/2022,3/17/2022,Unknown,CWE-785
+CVE-2021-41379,Microsoft,Windows,3/3/2022,3/17/2022,Known,CWE-1386
+CVE-2020-1938,Apache,Tomcat,3/3/2022,3/17/2022,Unknown,
+CVE-2020-11899,Treck TCP/IP stack,IPv6,3/3/2022,3/17/2022,Unknown,CWE-125
+CVE-2018-0158,Cisco,IOS Software and Cisco IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-20
+CVE-2019-16928,Exim,Exim Internet Mailer,3/3/2022,3/17/2022,Unknown,CWE-787
+CVE-2019-1297,Microsoft,Excel,3/3/2022,3/17/2022,Unknown,
+CVE-2018-8298,ChakraCore,ChakraCore scripting engine,3/3/2022,3/17/2022,Unknown,CWE-843
+CVE-2018-0180,Cisco,IOS Software,3/3/2022,3/17/2022,Unknown,CWE-399
+CVE-2018-0175,Cisco,"IOS, XR, and XE Software",3/3/2022,3/17/2022,Unknown,CWE-119
+CVE-2018-0174,Cisco,IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-20
+CVE-2018-0173,Cisco,IOS and IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-20
+CVE-2018-0172,Cisco,IOS and IOS XE Software,3/3/2022,3/17/2022,Unknown,CWE-20
+CVE-2018-0167,Cisco,"IOS, XR, and XE Software",3/3/2022,3/17/2022,Unknown,CWE-119
+CVE-2018-0161,Cisco,IOS Software,3/3/2022,3/17/2022,Unknown,CWE-399
+CVE-2019-1652,Cisco,Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers,3/3/2022,3/17/2022,Unknown,CWE-20
+CVE-2017-11826,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2018-0179,Cisco,IOS Software,3/3/2022,3/17/2022,Unknown,CWE-399
+CVE-2017-0261,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-416
+CVE-2013-0641,Adobe,Reader,3/3/2022,3/24/2022,Unknown,CWE-120
+CVE-2013-0640,Adobe,Reader and Acrobat,3/3/2022,3/24/2022,Unknown,CWE-787
+CVE-2013-0632,Adobe,ColdFusion,3/3/2022,3/24/2022,Unknown,CWE-200
+CVE-2012-4681,Oracle,Java SE,3/3/2022,3/24/2022,Known,
+CVE-2012-1856,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-94
+CVE-2017-11292,Adobe,Flash Player,3/3/2022,3/24/2022,Unknown,CWE-843
+CVE-2012-1723,Oracle,Java SE,3/3/2022,3/24/2022,Known,
+CVE-2012-1535,Adobe,Flash Player,3/3/2022,3/24/2022,Unknown,
+CVE-2012-0507,Oracle,Java SE,3/3/2022,3/24/2022,Known,
+CVE-2013-1675,Mozilla,Firefox,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2011-3544,Oracle,Java SE JDK and JRE,3/3/2022,3/24/2022,Unknown,
+CVE-2011-0611,Adobe,Flash Player,3/3/2022,3/24/2022,Unknown,CWE-843
+CVE-2010-3333,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2010-0232,Microsoft,Windows,3/3/2022,3/24/2022,Unknown,CWE-264
+CVE-2010-0188,Adobe,Reader and Acrobat,3/3/2022,3/24/2022,Known,CWE-94
+CVE-2009-3129,Microsoft,Excel,3/3/2022,3/24/2022,Unknown,CWE-94
+CVE-2009-1123,Microsoft,Windows,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2008-3431,Oracle,VirtualBox,3/3/2022,3/24/2022,Unknown,CWE-264
+CVE-2008-2992,Adobe,Acrobat and Reader,3/3/2022,3/24/2022,Known,CWE-119
+CVE-2004-0210,Microsoft,Windows,3/3/2022,3/24/2022,Unknown,CWE-120
+CVE-2011-1889,Microsoft,Forefront Threat Management Gateway (TMG),3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2013-3346,Adobe,Reader and Acrobat,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2013-1347,Microsoft,Internet Explorer,3/3/2022,3/24/2022,Unknown,CWE-94
+CVE-2013-5065,Microsoft,Windows,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2017-0001,Microsoft,Graphics Device Interface (GDI),3/3/2022,3/24/2022,Unknown,
+CVE-2016-8562,Siemens,SIMATIC CP,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2016-7855,Adobe,Flash Player,3/3/2022,3/24/2022,Unknown,CWE-416
+CVE-2016-7262,Microsoft,Excel,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2016-7193,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2016-5195,Linux,Kernel,3/3/2022,3/24/2022,Unknown,CWE-362
+CVE-2016-4117,Adobe,Flash Player,3/3/2022,3/24/2022,Known,
+CVE-2016-1019,Adobe,Flash Player,3/3/2022,3/24/2022,Known,
+CVE-2013-3897,Microsoft,Internet Explorer,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2015-7645,Adobe,Flash Player,3/3/2022,3/24/2022,Known,
+CVE-2015-5119,Adobe,Flash Player,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2016-0099,Microsoft,Windows,3/3/2022,3/24/2022,Known,CWE-264
+CVE-2015-3043,Adobe,Flash Player,3/3/2022,3/24/2022,Unknown,CWE-787
+CVE-2015-2590,Oracle,Java SE,3/3/2022,3/24/2022,Unknown,
+CVE-2015-2545,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2015-2424,Microsoft,PowerPoint,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2015-2387,Microsoft,ATM Font Driver,3/3/2022,3/24/2022,Unknown,CWE-264
+CVE-2015-1701,Microsoft,Win32k,3/3/2022,3/24/2022,Known,CWE-264
+CVE-2015-1642,Microsoft,Office,3/3/2022,3/24/2022,Unknown,CWE-119
+CVE-2014-4114,Microsoft,Windows,3/3/2022,3/24/2022,Unknown,CWE-20
+CVE-2014-0496,Adobe,Reader and Acrobat,3/3/2022,3/24/2022,Unknown,CWE-399
+CVE-2015-4902,Oracle,Java SE,3/3/2022,3/24/2022,Unknown,
+CVE-2002-0367,Microsoft,Windows,3/3/2022,3/24/2022,Unknown,
+CVE-2019-11581,Atlassian,Jira Server and Data Center,3/7/2022,9/7/2022,Unknown,CWE-74
+CVE-2022-26486,Mozilla,Firefox,3/7/2022,3/21/2022,Unknown,CWE-416
+CVE-2022-26485,Mozilla,Firefox,3/7/2022,3/21/2022,Unknown,CWE-416
+CVE-2021-21973,VMware,vCenter Server and Cloud Foundation,3/7/2022,3/21/2022,Unknown,"CWE-20, CWE-918"
+CVE-2020-8218,Pulse Secure,Pulse Connect Secure,3/7/2022,9/7/2022,Unknown,CWE-94
+CVE-2017-6077,NETGEAR,Wireless Router DGN2200,3/7/2022,9/7/2022,Unknown,CWE-78
+CVE-2013-0631,Adobe,ColdFusion,3/7/2022,9/7/2022,Unknown,CWE-200
+CVE-2013-0629,Adobe,ColdFusion,3/7/2022,9/7/2022,Unknown,CWE-264
+CVE-2013-0625,Adobe,ColdFusion,3/7/2022,9/7/2022,Unknown,CWE-255
+CVE-2009-3960,Adobe,BlazeDS,3/7/2022,9/7/2022,Known,
+CVE-2016-6277,NETGEAR,Multiple Routers,3/7/2022,9/7/2022,Unknown,CWE-352
+CVE-2020-5135,SonicWall,SonicOS,3/15/2022,4/5/2022,Known,CWE-120
+CVE-2019-1322,Microsoft,Windows,3/15/2022,4/5/2022,Known,
+CVE-2019-1315,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-59
+CVE-2019-1253,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-59
+CVE-2019-1132,Microsoft,Win32k,3/15/2022,4/5/2022,Unknown,
+CVE-2019-1129,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-59
+CVE-2019-1405,Microsoft,Windows,3/15/2022,4/5/2022,Known,
+CVE-2019-1064,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-59
+CVE-2019-0841,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-59
+CVE-2019-0543,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-287
+CVE-2018-8120,Microsoft,Win32k,3/15/2022,4/5/2022,Known,CWE-404
+CVE-2017-0101,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-119
+CVE-2016-3309,Microsoft,Windows,3/15/2022,4/5/2022,Known,CWE-264
+CVE-2019-1069,Microsoft,Task Scheduler,3/15/2022,4/5/2022,Known,CWE-59
+CVE-2015-2546,Microsoft,Win32k,3/15/2022,4/5/2022,Known,CWE-119
+CVE-2019-12991,Citrix,SD-WAN and NetScaler,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2019-12989,Citrix,SD-WAN and NetScaler,3/25/2022,4/15/2022,Unknown,CWE-89
+CVE-2019-11043,PHP,FastCGI Process Manager (FPM),3/25/2022,4/15/2022,Known,CWE-120
+CVE-2019-10068,Kentico,Xperience,3/25/2022,4/15/2022,Unknown,CWE-502
+CVE-2019-1003030,Jenkins,Matrix Project Plugin,3/25/2022,4/15/2022,Unknown,
+CVE-2019-0903,Microsoft,Graphics Device Interface (GDI),3/25/2022,4/15/2022,Unknown,
+CVE-2018-6961,VMware,SD-WAN Edge,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2018-8373,Microsoft,Internet Explorer Scripting Engine,3/25/2022,4/15/2022,Unknown,CWE-787
+CVE-2018-14839,LG,N1A1 NAS,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2018-1273,VMware Tanzu,Spring Data Commons,3/25/2022,4/15/2022,Known,CWE-94
+CVE-2018-11138,Quest,KACE System Management Appliance,3/25/2022,4/15/2022,Known,CWE-78
+CVE-2018-0147,Cisco,Secure Access Control System (ACS),3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2019-15107,Webmin,Webmin,3/25/2022,4/15/2022,Known,CWE-78
+CVE-2018-8414,Microsoft,Windows,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2019-16920,D-Link,Multiple Routers,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2020-9054,Zyxel,Multiple Network-Attached Storage (NAS) Devices,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2019-6340,Drupal,Core,3/25/2022,4/15/2022,Unknown,CWE-502
+CVE-2020-1631,Juniper,Junos OS,3/25/2022,4/15/2022,Unknown,"CWE-22, CWE-73"
+CVE-2020-1956,Apache,Kylin,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2020-2021,Palo Alto Networks,PAN-OS,3/25/2022,4/15/2022,Known,CWE-347
+CVE-2020-2506,QNAP Systems,Helpdesk,3/25/2022,4/15/2022,Unknown,CWE-284
+CVE-2020-25223,Sophos,SG UTM,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2020-5410,VMware Tanzu,Spring Cloud Configuration (Config) Server,3/25/2022,4/15/2022,Unknown,CWE-23
+CVE-2020-7247,OpenBSD,OpenSMTPD,3/25/2022,4/15/2022,Unknown,"CWE-755, CWE-78"
+CVE-2020-9377,D-Link,DIR-610 Devices,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2021-22941,Citrix,ShareFile,3/25/2022,4/15/2022,Known,CWE-284
+CVE-2021-42237,Sitecore,XP,3/25/2022,4/15/2022,Known,CWE-502
+CVE-2022-21999,Microsoft,Windows,3/25/2022,4/15/2022,Known,"CWE-40, CWE-1386"
+CVE-2022-26143,Mitel,"MiCollab, MiVoice Business Express",3/25/2022,4/15/2022,Unknown,"CWE-306, CWE-406"
+CVE-2022-26318,WatchGuard,Firebox and XTM Appliances,3/25/2022,4/15/2022,Unknown,CWE-122
+CVE-2019-2616,Oracle,BI Publisher (Formerly XML Publisher),3/25/2022,4/15/2022,Unknown,
+CVE-2018-0125,Cisco,VPN Routers,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2017-3881,Cisco,IOS and IOS XE,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2017-6316,Citrix,"NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server",3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2017-6334,NETGEAR,DGN2200 Devices,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2005-2773,Hewlett Packard (HP),OpenView Network Node Manager,3/25/2022,4/15/2022,Unknown,
+CVE-2009-0927,Adobe,Reader and Acrobat,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2009-1151,phpMyAdmin,phpMyAdmin,3/25/2022,4/15/2022,Unknown,CWE-94
+CVE-2009-2055,Cisco,IOS XR,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2010-2861,Adobe,ColdFusion,3/25/2022,4/15/2022,Known,CWE-22
+CVE-2010-3035,Cisco,IOS XR,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2010-4344,Exim,Exim,3/25/2022,4/15/2022,Unknown,CWE-119
+CVE-2010-4345,Exim,Exim,3/25/2022,4/15/2022,Unknown,CWE-264
+CVE-2013-2251,Apache,Struts,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2013-4810,Hewlett Packard (HP),"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management",3/25/2022,4/15/2022,Unknown,CWE-94
+CVE-2013-5223,D-Link,DSL-2760U,3/25/2022,4/15/2022,Unknown,CWE-79
+CVE-2014-0130,Rails,Ruby on Rails,3/25/2022,4/15/2022,Unknown,CWE-22
+CVE-2014-3120,Elastic,Elasticsearch,3/25/2022,4/15/2022,Unknown,CWE-284
+CVE-2014-6287,Rejetto,HTTP File Server (HFS),3/25/2022,4/15/2022,Unknown,CWE-94
+CVE-2012-1823,PHP,PHP,3/25/2022,4/15/2022,Unknown,CWE-20
+CVE-2014-6332,Microsoft,Windows,3/25/2022,4/15/2022,Unknown,CWE-119
+CVE-2014-6324,Microsoft,Kerberos Key Distribution Center (KDC),3/25/2022,4/15/2022,Unknown,CWE-264
+CVE-2017-12615,Apache,Tomcat,3/25/2022,4/15/2022,Known,CWE-434
+CVE-2017-0146,Microsoft,Windows,3/25/2022,4/15/2022,Known,CWE-20
+CVE-2016-7892,Adobe,Flash Player,3/25/2022,4/15/2022,Unknown,CWE-416
+CVE-2016-4171,Adobe,Flash Player,3/25/2022,4/15/2022,Unknown,
+CVE-2016-1555,NETGEAR,Wireless Access Point (WAP) Devices,3/25/2022,4/15/2022,Unknown,CWE-77
+CVE-2016-11021,D-Link,DCS-930L Devices,3/25/2022,4/15/2022,Unknown,CWE-78
+CVE-2017-12617,Apache,Tomcat,3/25/2022,4/15/2022,Unknown,CWE-434
+CVE-2016-0752,Rails,Ruby on Rails,3/25/2022,4/15/2022,Unknown,CWE-22
+CVE-2015-4068,Arcserve,Unified Data Protection (UDP),3/25/2022,4/15/2022,Unknown,CWE-22
+CVE-2015-3035,TP-Link,Multiple Archer Devices,3/25/2022,4/15/2022,Unknown,CWE-22
+CVE-2015-1427,Elastic,Elasticsearch,3/25/2022,4/15/2022,Unknown,CWE-284
+CVE-2015-1187,D-Link and TRENDnet,Multiple Devices,3/25/2022,4/15/2022,Unknown,CWE-287
+CVE-2015-0666,Cisco,Prime Data Center Network Manager (DCNM),3/25/2022,4/15/2022,Unknown,CWE-22
+CVE-2016-10174,NETGEAR,WNR2000v5 Router,3/25/2022,4/15/2022,Unknown,CWE-119
+CVE-2017-0037,Microsoft,Edge and Internet Explorer,3/28/2022,4/18/2022,Unknown,CWE-704
+CVE-2017-0059,Microsoft,Internet Explorer,3/28/2022,4/18/2022,Unknown,CWE-200
+CVE-2017-0213,Microsoft,Windows,3/28/2022,4/18/2022,Known,
+CVE-2018-8405,Microsoft,DirectX Graphics Kernel (DXGKRNL),3/28/2022,4/18/2022,Known,CWE-404
+CVE-2018-8406,Microsoft,DirectX Graphics Kernel (DXGKRNL),3/28/2022,4/18/2022,Known,CWE-404
+CVE-2018-8440,Microsoft,Windows,3/28/2022,4/18/2022,Known,
+CVE-2021-34486,Microsoft,Windows,3/28/2022,4/18/2022,Unknown,CWE-416
+CVE-2021-20028,SonicWall,Secure Remote Access (SRA),3/28/2022,4/18/2022,Known,CWE-89
+CVE-2021-26085,Atlassian,Confluence Server,3/28/2022,4/18/2022,Known,CWE-425
+CVE-2021-38646,Microsoft,Office,3/28/2022,4/18/2022,Known,
+CVE-2022-0543,Redis,Debian-specific Redis Servers,3/28/2022,4/18/2022,Unknown,CWE-862
+CVE-2022-1096,Google,Chromium V8,3/28/2022,4/18/2022,Unknown,CWE-843
+CVE-2016-7201,Microsoft,Edge,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2019-7483,SonicWall,SMA100,3/28/2022,4/18/2022,Unknown,CWE-22
+CVE-2016-7200,Microsoft,Edge,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2011-2005,Microsoft,Ancillary Function Driver (afd.sys),3/28/2022,4/18/2022,Unknown,CWE-264
+CVE-2016-0151,Microsoft,Client-Server Run-time Subsystem (CSRSS),3/28/2022,4/18/2022,Known,CWE-264
+CVE-2010-4398,Microsoft,Windows,3/28/2022,4/21/2022,Unknown,CWE-119
+CVE-2012-0518,Oracle,Fusion Middleware,3/28/2022,4/18/2022,Unknown,CWE-601
+CVE-2012-2034,Adobe,Flash Player,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2012-2539,Microsoft,Word,3/28/2022,4/18/2022,Unknown,CWE-399
+CVE-2012-5076,Oracle,Java SE,3/28/2022,4/18/2022,Unknown,
+CVE-2016-0189,Microsoft,Internet Explorer,3/28/2022,4/18/2022,Known,CWE-119
+CVE-2013-2465,Oracle,Java SE,3/28/2022,4/18/2022,Known,
+CVE-2013-1690,Mozilla,Firefox and Thunderbird,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2013-2729,Adobe,Reader and Acrobat,3/28/2022,4/18/2022,Unknown,CWE-189
+CVE-2013-3660,Microsoft,Win32k,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2015-1770,Microsoft,Office,3/28/2022,4/18/2022,Unknown,CWE-19
+CVE-2015-2419,Microsoft,Internet Explorer,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2015-2426,Microsoft,Windows,3/28/2022,4/18/2022,Unknown,CWE-119
+CVE-2016-0040,Microsoft,Windows,3/28/2022,4/18/2022,Unknown,CWE-264
+CVE-2013-2551,Microsoft,Internet Explorer,3/28/2022,4/18/2022,Known,CWE-416
+CVE-2022-1040,Sophos,Firewall,3/31/2022,4/21/2022,Unknown,CWE-158
+CVE-2022-26871,Trend Micro,Apex Central,3/31/2022,4/21/2022,Unknown,CWE-184
+CVE-2021-34484,Microsoft,Windows,3/31/2022,4/21/2022,Unknown,CWE-269
+CVE-2021-21551,Dell,dbutil Driver,3/31/2022,4/21/2022,Unknown,CWE-782
+CVE-2021-28799,QNAP,Network Attached Storage (NAS),3/31/2022,4/21/2022,Known,CWE-285
+CVE-2018-10562,Dasan,Gigabit Passive Optical Network (GPON) Routers,3/31/2022,4/21/2022,Known,CWE-78
+CVE-2018-10561,Dasan,Gigabit Passive Optical Network (GPON) Routers,3/31/2022,4/21/2022,Unknown,CWE-287
+CVE-2021-45382,D-Link,Multiple Routers,4/4/2022,4/25/2022,Unknown,CWE-78
+CVE-2022-22674,Apple,macOS,4/4/2022,4/25/2022,Unknown,"CWE-20, CWE-125"
+CVE-2022-22675,Apple,macOS,4/4/2022,4/25/2022,Unknown,"CWE-20, CWE-125"
+CVE-2022-22965,VMware,Spring Framework,4/4/2022,4/25/2022,Unknown,CWE-94
+CVE-2017-0148,Microsoft,SMBv1 server,4/6/2022,4/27/2022,Known,CWE-20
+CVE-2021-31166,Microsoft,HTTP Protocol Stack,4/6/2022,4/27/2022,Unknown,CWE-416
+CVE-2021-3156,Sudo,Sudo,4/6/2022,4/27/2022,Unknown,"CWE-122, CWE-193"
+CVE-2021-42287,Microsoft,Active Directory,4/11/2022,5/2/2022,Known,CWE-269
+CVE-2021-42278,Microsoft,Active Directory,4/11/2022,5/2/2022,Known,CWE-20
+CVE-2021-39793,Google,Pixel,4/11/2022,5/2/2022,Unknown,CWE-787
+CVE-2022-23176,WatchGuard,Firebox and XTM,4/11/2022,5/2/2022,Unknown,
+CVE-2021-22600,Linux,Kernel,4/11/2022,5/2/2022,Unknown,CWE-415
+CVE-2020-2509,QNAP,QNAP Network-Attached Storage (NAS),4/11/2022,5/2/2022,Unknown,"CWE-77, CWE-78"
+CVE-2017-11317,Telerik,User Interface (UI) for ASP.NET AJAX,4/11/2022,5/2/2022,Unknown,CWE-326
+CVE-2021-27852,Checkbox,Checkbox Survey,4/11/2022,5/2/2022,Unknown,CWE-502
+CVE-2022-24521,Microsoft,Windows,4/13/2022,5/4/2022,Known,"CWE-787, CWE-1285"
+CVE-2018-7602,Drupal,Core,4/13/2022,5/4/2022,Known,
+CVE-2018-20753,Kaseya,Virtual System/Server Administrator (VSA),4/13/2022,5/4/2022,Known,
+CVE-2015-5122,Adobe,Flash Player,4/13/2022,5/4/2022,Unknown,CWE-416
+CVE-2015-5123,Adobe,Flash Player,4/13/2022,5/4/2022,Unknown,CWE-416
+CVE-2015-2502,Microsoft,Internet Explorer,4/13/2022,5/4/2022,Unknown,CWE-119
+CVE-2015-0313,Adobe,Flash Player,4/13/2022,5/4/2022,Unknown,CWE-416
+CVE-2015-0311,Adobe,Flash Player,4/13/2022,5/4/2022,Unknown,
+CVE-2014-9163,Adobe,Flash Player,4/13/2022,5/4/2022,Unknown,
+CVE-2015-3113,Adobe,Flash Player,4/13/2022,5/4/2022,Unknown,CWE-119
+CVE-2022-22954,VMware,Workspace ONE Access and Identity Manager,4/14/2022,5/5/2022,Known,CWE-94
+CVE-2019-3929,Crestron,Multiple Products,4/15/2022,5/6/2022,Unknown,CWE-79
+CVE-2022-22960,VMware,Multiple Products,4/15/2022,5/6/2022,Unknown,CWE-250
+CVE-2022-1364,Google,Chromium V8,4/15/2022,5/6/2022,Unknown,CWE-843
+CVE-2018-7841,Schneider Electric,U.motion Builder,4/15/2022,5/6/2022,Unknown,CWE-89
+CVE-2010-5330,Ubiquiti,AirOS,4/15/2022,5/6/2022,Unknown,CWE-77
+CVE-2016-4523,Trihedral,VTScada (formerly VTS),4/15/2022,5/6/2022,Unknown,CWE-119
+CVE-2014-0780,InduSoft,Web Studio,4/15/2022,5/6/2022,Unknown,CWE-22
+CVE-2007-3010,Alcatel,OmniPCX Enterprise,4/15/2022,5/6/2022,Unknown,CWE-20
+CVE-2019-16057,D-Link,DNS-320 Storage Device,4/15/2022,5/6/2022,Known,CWE-78
+CVE-2022-22718,Microsoft,Windows,4/19/2022,5/10/2022,Unknown,
+CVE-2019-3568,Meta Platforms,WhatsApp,4/19/2022,5/10/2022,Unknown,CWE-122
+CVE-2018-6882,Synacor,Zimbra Collaboration Suite (ZCS),4/19/2022,5/10/2022,Known,CWE-79
+CVE-2022-26904,Microsoft,Windows,4/25/2022,5/16/2022,Unknown,CWE-362
+CVE-2022-21919,Microsoft,Windows,4/25/2022,5/16/2022,Unknown,CWE-1386
+CVE-2022-29464,WSO2,Multiple Products,4/25/2022,5/16/2022,Known,CWE-22
+CVE-2021-41357,Microsoft,Win32k,4/25/2022,5/16/2022,Unknown,
+CVE-2021-40450,Microsoft,Win32k,4/25/2022,5/16/2022,Unknown,
+CVE-2019-1003029,Jenkins,Script Security Plugin,4/25/2022,5/16/2022,Unknown,
+CVE-2022-0847,Linux,Kernel,4/25/2022,5/16/2022,Unknown,CWE-665
+CVE-2014-0160,OpenSSL,OpenSSL,5/4/2022,5/25/2022,Unknown,CWE-125
+CVE-2014-0322,Microsoft,Internet Explorer,5/4/2022,5/25/2022,Unknown,CWE-416
+CVE-2014-4113,Microsoft,Win32k,5/4/2022,5/25/2022,Unknown,CWE-264
+CVE-2019-8506,Apple,Multiple Products,5/4/2022,5/25/2022,Unknown,CWE-843
+CVE-2021-1789,Apple,Multiple Products,5/4/2022,5/25/2022,Unknown,CWE-843
+CVE-2022-1388,F5,BIG-IP,5/10/2022,5/31/2022,Known,CWE-306
+CVE-2022-22947,VMware,Spring Cloud Gateway,5/16/2022,6/6/2022,Unknown,CWE-94
+CVE-2022-30525,Zyxel,Multiple Firewalls,5/16/2022,6/6/2022,Unknown,CWE-78
+CVE-2019-7286,Apple,Multiple Products,5/23/2022,6/13/2022,Unknown,CWE-787
+CVE-2019-7287,Apple,iOS,5/23/2022,6/13/2022,Unknown,CWE-787
+CVE-2020-0638,Microsoft,Update Notification Manager,5/23/2022,6/13/2022,Known,
+CVE-2019-0676,Microsoft,Internet Explorer,5/23/2022,6/13/2022,Unknown,
+CVE-2021-0920,Android,Kernel,5/23/2022,6/13/2022,Unknown,"CWE-362, CWE-416"
+CVE-2021-1048,Android,Kernel,5/23/2022,6/13/2022,Unknown,CWE-416
+CVE-2022-20821,Cisco,IOS XR,5/23/2022,6/13/2022,Unknown,CWE-923
+CVE-2021-30883,Apple,Multiple Products,5/23/2022,6/13/2022,Unknown,CWE-787
+CVE-2019-5786,Google,Chrome Blink,5/23/2022,6/13/2022,Unknown,CWE-416
+CVE-2020-1027,Microsoft,Windows,5/23/2022,6/13/2022,Unknown,CWE-787
+CVE-2019-0880,Microsoft,Windows,5/23/2022,6/13/2022,Unknown,
+CVE-2018-8589,Microsoft,Win32k,5/23/2022,6/13/2022,Unknown,
+CVE-2019-1130,Microsoft,Windows,5/23/2022,6/13/2022,Known,CWE-59
+CVE-2019-1385,Microsoft,Windows,5/23/2022,6/13/2022,Known,CWE-59
+CVE-2019-18426,Meta Platforms,WhatsApp,5/23/2022,6/13/2022,Unknown,CWE-79
+CVE-2018-5002,Adobe,Flash Player,5/23/2022,6/13/2022,Unknown,CWE-787
+CVE-2019-8720,WebKitGTK,WebKitGTK,5/23/2022,6/13/2022,Unknown,CWE-119
+CVE-2019-11708,Mozilla,Firefox and Thunderbird,5/23/2022,6/13/2022,Unknown,CWE-20
+CVE-2019-11707,Mozilla,Firefox and Thunderbird,5/23/2022,6/13/2022,Unknown,CWE-843
+CVE-2019-13720,Google,Chrome WebAudio,5/23/2022,6/13/2022,Unknown,CWE-416
+CVE-2019-0703,Microsoft,Windows,5/23/2022,6/13/2022,Unknown,
+CVE-2017-0210,Microsoft,Internet Explorer,5/24/2022,6/14/2022,Unknown,
+CVE-2018-8611,Microsoft,Windows,5/24/2022,6/14/2022,Unknown,CWE-404
+CVE-2018-19953,QNAP,Network Attached Storage (NAS),5/24/2022,6/14/2022,Known,"CWE-79, CWE-80"
+CVE-2018-19949,QNAP,Network Attached Storage (NAS),5/24/2022,6/14/2022,Known,"CWE-20, CWE-77, CWE-78"
+CVE-2018-19943,QNAP,Network Attached Storage (NAS),5/24/2022,6/14/2022,Known,"CWE-79, CWE-80"
+CVE-2017-0147,Microsoft,SMBv1 server,5/24/2022,6/14/2022,Known,CWE-200
+CVE-2017-0022,Microsoft,XML Core Services,5/24/2022,6/14/2022,Unknown,CWE-200
+CVE-2017-0149,Microsoft,Internet Explorer,5/24/2022,6/14/2022,Unknown,CWE-119
+CVE-2017-8291,Artifex,Ghostscript,5/24/2022,6/14/2022,Unknown,CWE-704
+CVE-2017-0005,Microsoft,Windows,5/24/2022,6/14/2022,Unknown,CWE-119
+CVE-2017-18362,Kaseya,Virtual System/Server Administrator (VSA),5/24/2022,6/14/2022,Known,CWE-89
+CVE-2016-3298,Microsoft,Internet Explorer,5/24/2022,6/14/2022,Unknown,CWE-200
+CVE-2017-8543,Microsoft,Windows,5/24/2022,6/14/2022,Unknown,CWE-281
+CVE-2016-6366,Cisco,Adaptive Security Appliance (ASA),5/24/2022,6/14/2022,Unknown,CWE-119
+CVE-2016-4657,Apple,iOS,5/24/2022,6/14/2022,Unknown,CWE-119
+CVE-2016-6367,Cisco,Adaptive Security Appliance (ASA),5/24/2022,6/14/2022,Unknown,CWE-77
+CVE-2016-4655,Apple,iOS,5/24/2022,6/14/2022,Unknown,CWE-200
+CVE-2016-3351,Microsoft,Internet Explorer and Edge,5/24/2022,6/14/2022,Known,CWE-200
+CVE-2016-0162,Microsoft,Internet Explorer,5/24/2022,6/14/2022,Unknown,CWE-200
+CVE-2016-4656,Apple,iOS,5/24/2022,6/14/2022,Unknown,CWE-264
+CVE-2015-2360,Microsoft,Win32k,5/25/2022,6/15/2022,Unknown,CWE-119
+CVE-2015-8651,Adobe,Flash Player,5/25/2022,6/15/2022,Unknown,CWE-189
+CVE-2015-4495,Mozilla,Firefox,5/25/2022,6/15/2022,Unknown,CWE-200
+CVE-2015-1769,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2015-6175,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2015-2425,Microsoft,Internet Explorer,5/25/2022,6/15/2022,Unknown,CWE-119
+CVE-2015-0071,Microsoft,Internet Explorer,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2016-1010,Adobe,Flash Player and AIR,5/25/2022,6/15/2022,Unknown,CWE-190
+CVE-2015-0310,Adobe,Flash Player,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2016-0034,Microsoft,Silverlight,5/25/2022,6/15/2022,Known,CWE-20
+CVE-2016-7256,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-284
+CVE-2016-3393,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-284
+CVE-2019-3010,Oracle,Solaris,5/25/2022,6/15/2022,Unknown,
+CVE-2015-1671,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-19
+CVE-2015-0016,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-22
+CVE-2014-4148,Microsoft,Windows,5/25/2022,6/15/2022,Unknown,CWE-94
+CVE-2016-0984,Adobe,Flash Player and AIR,5/25/2022,6/15/2022,Unknown,CWE-416
+CVE-2014-4123,Microsoft,Internet Explorer,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2010-0840,Oracle,Java Runtime Environment (JRE),5/25/2022,6/15/2022,Unknown,
+CVE-2010-1428,Red Hat,JBoss,5/25/2022,6/15/2022,Known,CWE-264
+CVE-2012-1710,Oracle,Fusion Middleware,5/25/2022,6/15/2022,Known,
+CVE-2013-0074,Microsoft,Silverlight,5/25/2022,6/15/2022,Known,
+CVE-2013-0422,Oracle,Java Runtime Environment (JRE),5/25/2022,6/15/2022,Known,CWE-264
+CVE-2013-0431,Oracle,Java Runtime Environment (JRE),5/25/2022,6/15/2022,Known,
+CVE-2010-0738,Red Hat,JBoss,5/25/2022,6/15/2022,Known,CWE-264
+CVE-2013-2423,Oracle,Java Runtime Environment (JRE),5/25/2022,6/15/2022,Unknown,
+CVE-2013-3993,IBM,InfoSphere BigInsights,5/25/2022,6/15/2022,Known,CWE-264
+CVE-2013-7331,Microsoft,Internet Explorer,5/25/2022,6/15/2022,Unknown,CWE-200
+CVE-2014-3153,Linux,Kernel,5/25/2022,6/15/2022,Unknown,CWE-269
+CVE-2014-4077,Microsoft,Input Method Editor (IME) Japanese,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2014-2817,Microsoft,Internet Explorer,5/25/2022,6/15/2022,Unknown,CWE-264
+CVE-2014-0546,Adobe,Reader and Acrobat,5/25/2022,6/15/2022,Unknown,
+CVE-2013-3896,Microsoft,Silverlight,5/25/2022,6/15/2022,Unknown,CWE-20
+CVE-2014-8439,Adobe,Flash Player,5/25/2022,6/15/2022,Unknown,CWE-119
+CVE-2022-26134,Atlassian,Confluence Server/Data Center,6/2/2022,6/6/2022,Known,CWE-917
+CVE-2019-7195,QNAP,Photo Station,6/8/2022,6/22/2022,Known,CWE-22
+CVE-2019-7194,QNAP,Photo Station,6/8/2022,6/22/2022,Known,CWE-22
+CVE-2019-7193,QNAP,QTS,6/8/2022,6/22/2022,Known,CWE-20
+CVE-2019-7192,QNAP,Photo Station,6/8/2022,6/22/2022,Known,CWE-863
+CVE-2019-5825,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,CWE-787
+CVE-2019-15271,Cisco,RV Series Routers,6/8/2022,6/22/2022,Unknown,CWE-502
+CVE-2018-6065,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,"CWE-190, CWE-787"
+CVE-2018-4990,Adobe,Acrobat and Reader,6/8/2022,6/22/2022,Unknown,CWE-415
+CVE-2018-17480,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,CWE-787
+CVE-2018-17463,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,
+CVE-2017-6862,NETGEAR,Multiple Devices,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2017-5070,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,CWE-843
+CVE-2017-5030,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,CWE-125
+CVE-2016-5198,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,"CWE-125, CWE-787"
+CVE-2013-1331,Microsoft,Office,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2012-5054,Adobe,Flash Player,6/8/2022,6/22/2022,Unknown,CWE-189
+CVE-2016-1646,Google,Chromium V8,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2012-1889,Microsoft,XML Core Services,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2008-0655,Adobe,Acrobat and Reader,6/8/2022,6/22/2022,Unknown,
+CVE-2009-0557,Microsoft,Office,6/8/2022,6/22/2022,Unknown,CWE-94
+CVE-2009-0563,Microsoft,Office,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2009-1862,Adobe,"Acrobat and Reader, Flash Player",6/8/2022,6/22/2022,Unknown,CWE-94
+CVE-2009-3953,Adobe,Acrobat and Reader,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2009-4324,Adobe,Acrobat and Reader,6/8/2022,6/22/2022,Unknown,CWE-399
+CVE-2010-1297,Adobe,Flash Player,6/8/2022,6/22/2022,Unknown,CWE-787
+CVE-2010-2572,Microsoft,PowerPoint,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2010-2883,Adobe,Acrobat and Reader,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2011-0609,Adobe,Flash Player,6/8/2022,6/22/2022,Unknown,
+CVE-2011-2462,Adobe,Reader and Acrobat,6/8/2022,6/22/2022,Unknown,CWE-787
+CVE-2012-0151,Microsoft,Windows,6/8/2022,6/22/2022,Unknown,CWE-20
+CVE-2012-0754,Adobe,Flash Player,6/8/2022,6/22/2022,Unknown,CWE-787
+CVE-2006-2492,Microsoft,Word,6/8/2022,6/22/2022,Unknown,CWE-120
+CVE-2012-0767,Adobe,Flash Player,6/8/2022,6/22/2022,Unknown,CWE-79
+CVE-2007-5659,Adobe,Acrobat and Reader,6/8/2022,6/22/2022,Unknown,CWE-119
+CVE-2012-4969,Microsoft,Internet Explorer,6/8/2022,6/22/2022,Unknown,
+CVE-2021-38163,SAP,NetWeaver,6/9/2022,6/30/2022,Unknown,CWE-23
+CVE-2016-2388,SAP,NetWeaver,6/9/2022,6/30/2022,Unknown,CWE-200
+CVE-2016-2386,SAP,NetWeaver,6/9/2022,6/30/2022,Unknown,CWE-89
+CVE-2022-30190,Microsoft,Windows,6/14/2022,7/5/2022,Known,CWE-610
+CVE-2018-4344,Apple,Multiple Products,6/27/2022,7/18/2022,Unknown,CWE-119
+CVE-2019-8605,Apple,Multiple Products,6/27/2022,7/18/2022,Unknown,CWE-416
+CVE-2020-9907,Apple,Multiple Products,6/27/2022,7/18/2022,Unknown,CWE-787
+CVE-2020-3837,Apple,Multiple Products,6/27/2022,7/18/2022,Unknown,CWE-787
+CVE-2021-30983,Apple,iOS and iPadOS,6/27/2022,7/18/2022,Unknown,CWE-119
+CVE-2021-4034,Red Hat,Polkit,6/27/2022,7/18/2022,Known,CWE-787
+CVE-2021-30533,Google,Chromium PopupBlocker,6/27/2022,7/18/2022,Unknown,CWE-863
+CVE-2022-29499,Mitel,MiVoice Connect,6/27/2022,7/18/2022,Known,CWE-20
+CVE-2022-26925,Microsoft,Windows,7/1/2022,7/22/2022,Unknown,CWE-306
+CVE-2022-22047,Microsoft,Windows,7/12/2022,8/2/2022,Unknown,CWE-426
+CVE-2022-26138,Atlassian,Confluence,7/29/2022,8/19/2022,Unknown,CWE-798
+CVE-2022-27924,Synacor,Zimbra Collaboration Suite (ZCS),8/4/2022,8/25/2022,Known,CWE-93
+CVE-2022-30333,RARLAB,UnRAR,8/9/2022,8/30/2022,Known,"CWE-22, CWE-59"
+CVE-2022-34713,Microsoft,Windows,8/9/2022,8/30/2022,Unknown,
+CVE-2022-37042,Synacor,Zimbra Collaboration Suite (ZCS),8/11/2022,9/1/2022,Known,CWE-23
+CVE-2022-27925,Synacor,Zimbra Collaboration Suite (ZCS),8/11/2022,9/1/2022,Known,CWE-22
+CVE-2022-32894,Apple,iOS and macOS,8/18/2022,9/8/2022,Unknown,"CWE-20, CWE-787"
+CVE-2022-32893,Apple,iOS and macOS,8/18/2022,9/8/2022,Unknown,"CWE-20, CWE-787"
+CVE-2022-22536,SAP,Multiple Products,8/18/2022,9/8/2022,Unknown,CWE-444
+CVE-2022-26923,Microsoft,Active Directory,8/18/2022,9/8/2022,Unknown,CWE-295
+CVE-2022-2856,Google,Chromium Intents,8/18/2022,9/8/2022,Unknown,CWE-20
+CVE-2017-15944,Palo Alto Networks,PAN-OS,8/18/2022,9/8/2022,Unknown,
+CVE-2022-21971,Microsoft,Windows,8/18/2022,9/8/2022,Unknown,CWE-824
+CVE-2022-0028,Palo Alto Networks,PAN-OS,8/22/2022,9/12/2022,Unknown,CWE-940
+CVE-2022-26352,dotCMS,dotCMS,8/25/2022,9/15/2022,Known,"CWE-22, CWE-138"
+CVE-2022-24112,Apache,APISIX,8/25/2022,9/15/2022,Unknown,CWE-290
+CVE-2022-22963,VMware Tanzu,Spring Cloud,8/25/2022,9/15/2022,Unknown,CWE-94
+CVE-2022-2294,WebRTC,WebRTC,8/25/2022,9/15/2022,Known,CWE-122
+CVE-2022-24706,Apache,CouchDB,8/25/2022,9/15/2022,Unknown,CWE-1188
+CVE-2021-38406,Delta Electronics,DOPSoft 2,8/25/2022,9/15/2022,Unknown,CWE-787
+CVE-2021-31010,Apple,"iOS, macOS, watchOS",8/25/2022,9/15/2022,Unknown,"CWE-20, CWE-502"
+CVE-2020-36193,PEAR,Archive_Tar,8/25/2022,9/15/2022,Unknown,"CWE-22, CWE-59"
+CVE-2020-28949,PEAR,Archive_Tar,8/25/2022,9/15/2022,Unknown,CWE-74
+CVE-2021-39226,Grafana Labs,Grafana,8/25/2022,9/15/2022,Unknown,CWE-287
+CVE-2022-3075,Google,Chromium Mojo,9/8/2022,9/29/2022,Unknown,CWE-20
+CVE-2011-4723,D-Link,DIR-300 Router,9/8/2022,9/29/2022,Unknown,CWE-310
+CVE-2017-5521,NETGEAR,Multiple Devices,9/8/2022,9/29/2022,Unknown,CWE-200
+CVE-2018-13374,Fortinet,FortiOS and FortiADC,9/8/2022,9/29/2022,Known,CWE-732
+CVE-2018-2628,Oracle,WebLogic Server,9/8/2022,9/29/2022,Unknown,CWE-502
+CVE-2018-6530,D-Link,Multiple Routers,9/8/2022,9/29/2022,Known,CWE-78
+CVE-2018-7445,MikroTik,RouterOS,9/8/2022,9/29/2022,Unknown,CWE-119
+CVE-2020-9934,Apple,"iOS, iPadOS, and macOS",9/8/2022,9/29/2022,Unknown,
+CVE-2022-26258,D-Link,DIR-820L,9/8/2022,9/29/2022,Unknown,CWE-78
+CVE-2022-27593,QNAP,Photo Station,9/8/2022,9/29/2022,Known,CWE-610
+CVE-2011-1823,Android,Android OS,9/8/2022,9/29/2022,Unknown,CWE-189
+CVE-2022-37969,Microsoft,Windows,9/14/2022,10/5/2022,Known,"CWE-20, CWE-787"
+CVE-2022-32917,Apple,"iOS, iPadOS, and macOS",9/14/2022,10/5/2022,Unknown,"CWE-20, CWE-787"
+CVE-2022-40139,Trend Micro,Apex One and Apex One as a Service,9/15/2022,10/6/2022,Unknown,"CWE-353, CWE-641"
+CVE-2013-6282,Linux,Kernel,9/15/2022,10/6/2022,Unknown,CWE-20
+CVE-2010-2568,Microsoft,Windows,9/15/2022,10/6/2022,Unknown,CWE-20
+CVE-2013-2596,Linux,Kernel,9/15/2022,10/6/2022,Unknown,CWE-189
+CVE-2013-2094,Linux,Kernel,9/15/2022,10/6/2022,Unknown,CWE-189
+CVE-2013-2597,Code Aurora,ACDB Audio Driver,9/15/2022,10/6/2022,Unknown,CWE-119
+CVE-2022-35405,Zoho,ManageEngine,9/22/2022,10/13/2022,Unknown,CWE-502
+CVE-2022-3236,Sophos,Firewall,9/23/2022,10/14/2022,Unknown,CWE-94
+CVE-2022-41040,Microsoft,Exchange Server,9/30/2022,10/21/2022,Known,CWE-918
+CVE-2022-41082,Microsoft,Exchange Server,9/30/2022,10/21/2022,Known,CWE-502
+CVE-2022-36804,Atlassian,Bitbucket Server and Data Center,9/30/2022,10/21/2022,Unknown,"CWE-78, CWE-88, CWE-158"
+CVE-2022-41033,Microsoft,Windows COM+ Event System Service,10/11/2022,11/1/2022,Unknown,CWE-843
+CVE-2022-40684,Fortinet,Multiple Products,10/11/2022,11/1/2022,Known,CWE-288
+CVE-2021-3493,Linux,Kernel,10/20/2022,11/10/2022,Unknown,CWE-862
+CVE-2022-41352,Synacor,Zimbra Collaboration Suite (ZCS),10/20/2022,11/10/2022,Known,CWE-22
+CVE-2020-3153,Cisco,AnyConnect Secure,10/24/2022,11/14/2022,Known,CWE-427
+CVE-2020-3433,Cisco,AnyConnect Secure,10/24/2022,11/14/2022,Known,CWE-427
+CVE-2018-19322,GIGABYTE,Multiple Products,10/24/2022,11/14/2022,Known,CWE-749
+CVE-2018-19321,GIGABYTE,Multiple Products,10/24/2022,11/14/2022,Known,
+CVE-2018-19320,GIGABYTE,Multiple Products,10/24/2022,11/14/2022,Known,
+CVE-2018-19323,GIGABYTE,Multiple Products,10/24/2022,11/14/2022,Known,
+CVE-2022-42827,Apple,iOS and iPadOS,10/25/2022,11/15/2022,Unknown,"CWE-20, CWE-787"
+CVE-2022-3723,Google,Chromium V8,10/28/2022,11/18/2022,Unknown,"CWE-122, CWE-843"
+CVE-2022-41091,Microsoft,Windows,11/8/2022,12/9/2022,Known,CWE-863
+CVE-2022-41073,Microsoft,Windows,11/8/2022,12/9/2022,Known,CWE-787
+CVE-2022-41125,Microsoft,Windows,11/8/2022,12/9/2022,Unknown,CWE-787
+CVE-2021-25337,Samsung,Mobile Devices,11/8/2022,11/29/2022,Unknown,CWE-269
+CVE-2021-25369,Samsung,Mobile Devices,11/8/2022,11/29/2022,Unknown,CWE-200
+CVE-2021-25370,Samsung,Mobile Devices,11/8/2022,11/29/2022,Unknown,CWE-416
+CVE-2022-41128,Microsoft,Windows,11/8/2022,12/9/2022,Unknown,CWE-787
+CVE-2022-41049,Microsoft,Windows,11/14/2022,12/9/2022,Unknown,CWE-274
+CVE-2022-4135,Google,Chromium GPU,11/28/2022,12/19/2022,Unknown,CWE-787
+CVE-2021-35587,Oracle,Fusion Middleware,11/28/2022,12/19/2022,Unknown,"CWE-502, CWE-790"
+CVE-2022-4262,Google,Chromium V8,12/5/2022,12/26/2022,Unknown,"CWE-122, CWE-843"
+CVE-2022-42475,Fortinet,FortiOS,12/13/2022,1/3/2023,Known,CWE-197
+CVE-2022-44698,Microsoft,Defender,12/13/2022,1/3/2023,Known,CWE-755
+CVE-2022-27518,Citrix,Application Delivery Controller (ADC) and Gateway,12/13/2022,1/3/2023,Unknown,CWE-664
+CVE-2022-26500,Veeam,Backup & Replication,12/13/2022,1/3/2023,Known,CWE-22
+CVE-2022-26501,Veeam,Backup & Replication,12/13/2022,1/3/2023,Known,CWE-306
+CVE-2022-42856,Apple,iOS,12/14/2022,1/4/2023,Unknown,CWE-843
+CVE-2018-18809,TIBCO,JasperReports,12/29/2022,1/19/2023,Unknown,CWE-22
+CVE-2018-5430,TIBCO,JasperReports,12/29/2022,1/19/2023,Unknown,CWE-22
+CVE-2023-21674,Microsoft,Windows,1/10/2023,1/31/2023,Unknown,CWE-416
+CVE-2022-41080,Microsoft,Exchange Server,1/10/2023,1/31/2023,Known,
+CVE-2022-44877,CWP,Control Web Panel,1/17/2023,2/7/2023,Unknown,CWE-78
+CVE-2022-47966,Zoho,ManageEngine,1/23/2023,2/13/2023,Known,
+CVE-2017-11357,Telerik,User Interface (UI) for ASP.NET AJAX,1/26/2023,2/16/2023,Known,CWE-20
+CVE-2023-22952,SugarCRM,Multiple Products,2/2/2023,2/23/2023,Unknown,CWE-20
+CVE-2022-21587,Oracle,E-Business Suite,2/2/2023,2/23/2023,Known,CWE-306
+CVE-2015-2291,Intel,Ethernet Diagnostics Driver for Windows,2/10/2023,3/3/2023,Known,CWE-20
+CVE-2023-0669,Fortra,GoAnywhere MFT,2/10/2023,3/3/2023,Known,CWE-502
+CVE-2022-24990,TerraMaster,TerraMaster OS,2/10/2023,3/3/2023,Known,CWE-306
+CVE-2023-21715,Microsoft,Office,2/14/2023,3/7/2023,Unknown,CWE-863
+CVE-2023-23529,Apple,Multiple Products,2/14/2023,3/7/2023,Unknown,CWE-843
+CVE-2023-21823,Microsoft,Windows,2/14/2023,3/7/2023,Unknown,CWE-190
+CVE-2023-23376,Microsoft,Windows,2/14/2023,3/7/2023,Known,CWE-122
+CVE-2022-46169,Cacti,Cacti,2/16/2023,3/9/2023,Unknown,CWE-74
+CVE-2022-40765,Mitel,MiVoice Connect,2/21/2023,3/14/2023,Known,CWE-77
+CVE-2022-41223,Mitel,MiVoice Connect,2/21/2023,3/14/2023,Known,CWE-94
+CVE-2022-47986,IBM,Aspera Faspex,2/21/2023,3/14/2023,Known,CWE-502
+CVE-2022-36537,ZK Framework,AuUploader,2/27/2023,3/20/2023,Known,CWE-441
+CVE-2022-35914,Teclib,GLPI,3/7/2023,3/28/2023,Unknown,CWE-74
+CVE-2022-33891,Apache,Spark,3/7/2023,3/28/2023,Unknown,CWE-78
+CVE-2022-28810,Zoho,ManageEngine,3/7/2023,3/28/2023,Unknown,"CWE-78, CWE-259"
+CVE-2020-5741,Plex,Media Server,3/10/2023,3/31/2023,Unknown,CWE-502
+CVE-2021-39144,XStream,XStream,3/10/2023,3/31/2023,Unknown,"CWE-94, CWE-502"
+CVE-2023-23397,Microsoft,Office,3/14/2023,4/4/2023,Unknown,CWE-294
+CVE-2022-41328,Fortinet,FortiOS,3/14/2023,4/4/2023,Unknown,CWE-22
+CVE-2023-24880,Microsoft,Windows,3/14/2023,4/4/2023,Known,CWE-863
+CVE-2023-26360,Adobe,ColdFusion,3/15/2023,4/5/2023,Unknown,CWE-284
+CVE-2022-3038,Google,Chromium Network Service,3/30/2023,4/20/2023,Unknown,CWE-416
+CVE-2023-0266,Linux,Kernel,3/30/2023,4/20/2023,Unknown,CWE-416
+CVE-2022-38181,Arm,Mali Graphics Processing Unit (GPU),3/30/2023,4/20/2023,Unknown,CWE-416
+CVE-2021-30900,Apple,"iOS, iPadOS, and macOS",3/30/2023,4/20/2023,Unknown,"CWE-20, CWE-787"
+CVE-2022-39197,Fortra,Cobalt Strike,3/30/2023,4/20/2023,Unknown,"CWE-20, CWE-79"
+CVE-2022-42948,Fortra,Cobalt Strike,3/30/2023,4/20/2023,Unknown,"CWE-79, CWE-116"
+CVE-2017-7494,Samba,Samba,3/30/2023,4/20/2023,Known,CWE-94
+CVE-2013-3163,Microsoft,Internet Explorer,3/30/2023,4/20/2023,Unknown,CWE-94
+CVE-2022-22706,Arm,Mali Graphics Processing Unit (GPU),3/30/2023,4/20/2023,Unknown,CWE-119
+CVE-2022-27926,Synacor,Zimbra Collaboration Suite (ZCS),4/3/2023,4/24/2023,Unknown,"CWE-79, CWE-138"
+CVE-2023-26083,Arm,Mali Graphics Processing Unit (GPU),4/7/2023,4/28/2023,Unknown,CWE-401
+CVE-2019-1388,Microsoft,Windows,4/7/2023,4/28/2023,Known,CWE-269
+CVE-2021-27878,Veritas,Backup Exec Agent,4/7/2023,4/28/2023,Known,CWE-287
+CVE-2021-27877,Veritas,Backup Exec Agent,4/7/2023,4/28/2023,Known,CWE-287
+CVE-2021-27876,Veritas,Backup Exec Agent,4/7/2023,4/28/2023,Known,CWE-287
+CVE-2023-28205,Apple,Multiple Products,4/10/2023,5/1/2023,Unknown,CWE-416
+CVE-2023-28206,Apple,"iOS, iPadOS, and macOS",4/10/2023,5/1/2023,Unknown,CWE-787
+CVE-2023-28252,Microsoft,Windows,4/11/2023,5/2/2023,Known,CWE-122
+CVE-2023-29492,Novi Survey,Novi Survey,4/13/2023,5/4/2023,Unknown,CWE-94
+CVE-2023-20963,Android,Framework,4/13/2023,5/4/2023,Unknown,CWE-295
+CVE-2023-2033,Google,Chromium V8,4/17/2023,5/8/2023,Unknown,CWE-843
+CVE-2019-8526,Apple,macOS,4/17/2023,5/8/2023,Unknown,CWE-416
+CVE-2017-6742,Cisco,IOS and IOS XE Software,4/19/2023,5/10/2023,Unknown,CWE-119
+CVE-2023-2136,Google,Chromium Skia,4/21/2023,5/12/2023,Unknown,CWE-190
+CVE-2023-27350,PaperCut,MF/NG,4/21/2023,5/12/2023,Known,CWE-284
+CVE-2023-28432,MinIO,MinIO,4/21/2023,5/12/2023,Unknown,CWE-200
+CVE-2023-21839,Oracle,WebLogic Server,5/1/2023,5/22/2023,Unknown,
+CVE-2021-45046,Apache,Log4j2,5/1/2023,5/22/2023,Known,CWE-917
+CVE-2023-1389,TP-Link,Archer AX21,5/1/2023,5/22/2023,Unknown,CWE-77
+CVE-2023-29336,Microsoft,Win32k,5/9/2023,5/30/2023,Unknown,CWE-416
+CVE-2016-8735,Apache,Tomcat,5/12/2023,6/2/2023,Unknown,CWE-284
+CVE-2016-3427,Oracle,Java SE and JRockit,5/12/2023,6/2/2023,Unknown,
+CVE-2015-5317,Jenkins,Jenkins User Interface (UI),5/12/2023,6/2/2023,Unknown,CWE-200
+CVE-2014-0196,Linux,Kernel,5/12/2023,6/2/2023,Unknown,CWE-362
+CVE-2023-25717,Ruckus Wireless,Multiple Products,5/12/2023,6/2/2023,Unknown,CWE-94
+CVE-2010-3904,Linux,Kernel,5/12/2023,6/2/2023,Unknown,CWE-20
+CVE-2021-3560,Red Hat,Polkit,5/12/2023,6/2/2023,Unknown,CWE-863
+CVE-2004-1464,Cisco,IOS,5/19/2023,6/9/2023,Unknown,
+CVE-2023-21492,Samsung,Mobile Devices,5/19/2023,6/9/2023,Unknown,CWE-532
+CVE-2016-6415,Cisco,"IOS, IOS XR, and IOS XE",5/19/2023,6/9/2023,Unknown,CWE-200
+CVE-2023-32409,Apple,Multiple Products,5/22/2023,6/12/2023,Unknown,
+CVE-2023-32373,Apple,Multiple Products,5/22/2023,6/12/2023,Unknown,CWE-416
+CVE-2023-28204,Apple,Multiple Products,5/22/2023,6/12/2023,Unknown,CWE-125
+CVE-2023-2868,Barracuda Networks,Email Security Gateway (ESG) Appliance,5/26/2023,6/16/2023,Unknown,CWE-20
+CVE-2023-28771,Zyxel,Multiple Firewalls,5/31/2023,6/21/2023,Unknown,CWE-78
+CVE-2023-34362,Progress,MOVEit Transfer,6/2/2023,6/23/2023,Known,CWE-89
+CVE-2023-33010,Zyxel,Multiple Firewalls,6/5/2023,6/26/2023,Unknown,CWE-120
+CVE-2023-33009,Zyxel,Multiple Firewalls,6/5/2023,6/26/2023,Unknown,CWE-120
+CVE-2023-3079,Google,Chromium V8,6/7/2023,6/28/2023,Unknown,CWE-843
+CVE-2023-27997,Fortinet,FortiOS and FortiProxy SSL-VPN,6/13/2023,7/4/2023,Known,CWE-122
+CVE-2023-20887,VMware,Aria Operations for Networks,6/22/2023,7/13/2023,Unknown,CWE-77
+CVE-2020-12641,Roundcube,Roundcube Webmail,6/22/2023,7/13/2023,Unknown,CWE-78
+CVE-2020-35730,Roundcube,Roundcube Webmail,6/22/2023,7/13/2023,Unknown,CWE-79
+CVE-2016-9079,Mozilla,"Firefox, Firefox ESR, and Thunderbird",6/22/2023,7/13/2023,Unknown,CWE-416
+CVE-2016-0165,Microsoft,Win32k,6/22/2023,7/13/2023,Unknown,CWE-264
+CVE-2021-44026,Roundcube,Roundcube Webmail,6/22/2023,7/13/2023,Unknown,CWE-89
+CVE-2023-27992,Zyxel,Multiple Network-Attached Storage (NAS) Devices,6/23/2023,7/14/2023,Unknown,CWE-78
+CVE-2023-20867,VMware,Tools,6/23/2023,7/14/2023,Known,CWE-287
+CVE-2023-32439,Apple,Multiple Products,6/23/2023,7/14/2023,Unknown,CWE-843
+CVE-2023-32435,Apple,Multiple Products,6/23/2023,7/14/2023,Unknown,CWE-787
+CVE-2023-32434,Apple,Multiple Products,6/23/2023,7/14/2023,Unknown,CWE-190
+CVE-2021-25487,Samsung,Mobile Devices,6/29/2023,7/20/2023,Unknown,CWE-125
+CVE-2019-20500,D-Link,DWL-2600AP Access Point,6/29/2023,7/20/2023,Unknown,CWE-78
+CVE-2021-25489,Samsung,Mobile Devices,6/29/2023,7/20/2023,Unknown,CWE-20
+CVE-2019-17621,D-Link,DIR-859 Router,6/29/2023,7/20/2023,Unknown,CWE-78
+CVE-2021-25395,Samsung,Mobile Devices,6/29/2023,7/20/2023,Unknown,CWE-362
+CVE-2021-25371,Samsung,Mobile Devices,6/29/2023,7/20/2023,Unknown,CWE-912
+CVE-2021-25394,Samsung,Mobile Devices,6/29/2023,7/20/2023,Unknown,CWE-416
+CVE-2021-25372,Samsung,Mobile Devices,6/29/2023,7/20/2023,Unknown,CWE-787
+CVE-2021-29256,Arm,Mali Graphics Processing Unit (GPU),7/7/2023,7/28/2023,Unknown,CWE-416
+CVE-2023-36874,Microsoft,Windows,7/11/2023,8/1/2023,Unknown,CWE-59
+CVE-2023-35311,Microsoft,Outlook,7/11/2023,8/1/2023,Unknown,CWE-367
+CVE-2023-32049,Microsoft,Windows,7/11/2023,8/1/2023,Unknown,
+CVE-2023-32046,Microsoft,Windows,7/11/2023,8/1/2023,Unknown,
+CVE-2022-31199,Netwrix,Auditor,7/11/2023,8/1/2023,Known,"CWE-502, CWE-122"
+CVE-2023-37450,Apple,Multiple Products,7/13/2023,8/3/2023,Unknown,
+CVE-2022-29303,SolarView,Compact,7/13/2023,8/3/2023,Unknown,CWE-78
+CVE-2023-36884,Microsoft,Windows,7/17/2023,8/29/2023,Known,CWE-362
+CVE-2023-3519,Citrix,NetScaler ADC and NetScaler Gateway,7/19/2023,8/9/2023,Known,CWE-94
+CVE-2023-29298,Adobe,ColdFusion,7/20/2023,8/10/2023,Unknown,CWE-284
+CVE-2023-38205,Adobe,ColdFusion,7/20/2023,8/10/2023,Unknown,CWE-284
+CVE-2023-35078,Ivanti,Endpoint Manager Mobile (EPMM),7/25/2023,8/15/2023,Known,CWE-287
+CVE-2023-38606,Apple,Multiple Products,7/26/2023,8/16/2023,Unknown,
+CVE-2023-37580,Synacor,Zimbra Collaboration Suite (ZCS),7/27/2023,8/17/2023,Unknown,CWE-79
+CVE-2023-35081,Ivanti,Endpoint Manager Mobile (EPMM),7/31/2023,8/21/2023,Unknown,CWE-22
+CVE-2017-18368,Zyxel,P660HN-T1A Routers,8/7/2023,8/28/2023,Unknown,CWE-78
+CVE-2023-38180,Microsoft,.NET Core and Visual Studio,8/9/2023,8/30/2023,Unknown,
+CVE-2023-24489,Citrix,Content Collaboration,8/16/2023,9/6/2023,Unknown,CWE-284
+CVE-2023-26359,Adobe,ColdFusion,8/21/2023,9/11/2023,Unknown,CWE-502
+CVE-2023-27532,Veeam,Backup & Replication,8/22/2023,9/12/2023,Known,CWE-306
+CVE-2023-38035,Ivanti,Sentry,8/22/2023,9/12/2023,Known,CWE-863
+CVE-2023-32315,Ignite Realtime,Openfire,8/24/2023,9/14/2023,Unknown,CWE-22
+CVE-2023-38831,RARLAB,WinRAR,8/24/2023,9/14/2023,Known,CWE-351
+CVE-2023-33246,Apache,RocketMQ,9/6/2023,9/27/2023,Unknown,CWE-94
+CVE-2023-41064,Apple,"iOS, iPadOS, and macOS",9/11/2023,10/2/2023,Unknown,CWE-120
+CVE-2023-41061,Apple,"iOS, iPadOS, and watchOS",9/11/2023,10/2/2023,Unknown,
+CVE-2023-36802,Microsoft,Streaming Service Proxy,9/12/2023,10/3/2023,Unknown,CWE-416
+CVE-2023-36761,Microsoft,Word,9/12/2023,10/3/2023,Unknown,CWE-668
+CVE-2023-20269,Cisco,Adaptive Security Appliance and Firepower Threat Defense,9/13/2023,10/4/2023,Known,CWE-288
+CVE-2023-35674,Android,Framework,9/13/2023,10/4/2023,Unknown,
+CVE-2023-4863,Google,Chromium WebP,9/13/2023,10/4/2023,Unknown,CWE-787
+CVE-2023-26369,Adobe,Acrobat and Reader,9/14/2023,10/5/2023,Unknown,CWE-787
+CVE-2021-3129,Laravel,Ignition,9/18/2023,10/9/2023,Known,
+CVE-2017-6884,Zyxel,EMG2926 Routers,9/18/2023,10/9/2023,Known,CWE-78
+CVE-2014-8361,Realtek,SDK,9/18/2023,10/9/2023,Unknown,CWE-20
+CVE-2022-22265,Samsung,Mobile Devices,9/18/2023,10/9/2023,Unknown,CWE-703
+CVE-2023-28434,MinIO,MinIO,9/19/2023,10/10/2023,Unknown,CWE-269
+CVE-2023-41179,Trend Micro,Apex One and Worry-Free Business Security,9/21/2023,10/12/2023,Unknown,
+CVE-2023-41991,Apple,Multiple Products,9/25/2023,10/16/2023,Unknown,CWE-295
+CVE-2023-41992,Apple,Multiple Products,9/25/2023,10/16/2023,Unknown,CWE-754
+CVE-2023-41993,Apple,Multiple Products,9/25/2023,10/16/2023,Unknown,CWE-754
+CVE-2018-14667,Red Hat,JBoss RichFaces Framework,9/28/2023,10/19/2023,Unknown,CWE-94
+CVE-2023-5217,Google,Chromium libvpx,10/2/2023,10/23/2023,Unknown,CWE-787
+CVE-2023-4211,Arm,Mali GPU Kernel Driver,10/3/2023,10/24/2023,Unknown,CWE-416
+CVE-2023-28229,Microsoft,Windows CNG Key Isolation Service,10/4/2023,10/25/2023,Unknown,CWE-591
+CVE-2023-42793,JetBrains,TeamCity,10/4/2023,10/25/2023,Known,CWE-288
+CVE-2023-42824,Apple,iOS and iPadOS,10/5/2023,10/26/2023,Unknown,
+CVE-2023-40044,Progress,WS_FTP Server,10/5/2023,10/26/2023,Known,CWE-502
+CVE-2023-22515,Atlassian,Confluence Data Center and Server,10/5/2023,10/13/2023,Known,
+CVE-2023-20109,Cisco,IOS and IOS XE,10/10/2023,10/31/2023,Unknown,CWE-787
+CVE-2023-21608,Adobe,Acrobat and Reader,10/10/2023,10/31/2023,Unknown,CWE-416
+CVE-2023-36563,Microsoft,WordPad,10/10/2023,10/31/2023,Unknown,CWE-20
+CVE-2023-41763,Microsoft,Skype for Business,10/10/2023,10/31/2023,Unknown,CWE-918
+CVE-2023-44487,IETF,HTTP/2,10/10/2023,10/31/2023,Unknown,CWE-400
+CVE-2023-20198,Cisco,IOS XE Web UI,10/16/2023,10/20/2023,Unknown,CWE-420
+CVE-2023-4966,Citrix,NetScaler ADC and NetScaler Gateway,10/18/2023,11/8/2023,Known,CWE-119
+CVE-2023-20273,Cisco,Cisco IOS XE Web UI,10/23/2023,10/27/2023,Unknown,CWE-78
+CVE-2023-5631,Roundcube,Webmail,10/26/2023,11/16/2023,Unknown,CWE-79
+CVE-2023-46747,F5,BIG-IP Configuration Utility,10/31/2023,11/21/2023,Known,CWE-288
+CVE-2023-46748,F5,BIG-IP Configuration Utility,10/31/2023,11/21/2023,Unknown,CWE-89
+CVE-2023-46604,Apache,ActiveMQ,11/2/2023,11/23/2023,Known,CWE-502
+CVE-2023-22518,Atlassian,Confluence Data Center and Server,11/7/2023,11/28/2023,Known,CWE-863
+CVE-2023-29552,IETF,Service Location Protocol (SLP),11/8/2023,11/29/2023,Unknown,
+CVE-2023-47246,SysAid,SysAid Server,11/13/2023,12/4/2023,Known,CWE-22
+CVE-2023-36844,Juniper,Junos OS,11/13/2023,11/17/2023,Unknown,CWE-473
+CVE-2023-36845,Juniper,Junos OS,11/13/2023,11/17/2023,Unknown,CWE-473
+CVE-2023-36846,Juniper,Junos OS,11/13/2023,11/17/2023,Unknown,CWE-306
+CVE-2023-36847,Juniper,Junos OS,11/13/2023,11/17/2023,Unknown,CWE-306
+CVE-2023-36851,Juniper,Junos OS,11/13/2023,11/17/2023,Unknown,CWE-306
+CVE-2023-36025,Microsoft,Windows,11/14/2023,12/5/2023,Unknown,
+CVE-2023-36033,Microsoft,Windows,11/14/2023,12/5/2023,Unknown,CWE-822
+CVE-2023-36036,Microsoft,Windows,11/14/2023,12/5/2023,Unknown,CWE-122
+CVE-2020-2551,Oracle,Fusion Middleware,11/16/2023,12/7/2023,Unknown,
+CVE-2023-1671,Sophos,Web Appliance,11/16/2023,12/7/2023,Unknown,CWE-77
+CVE-2023-36584,Microsoft,Windows,11/16/2023,12/7/2023,Unknown,
+CVE-2023-4911,GNU,GNU C Library,11/21/2023,12/12/2023,Unknown,CWE-122
+CVE-2023-49103,ownCloud,ownCloud graphapi,11/30/2023,12/21/2023,Unknown,
+CVE-2023-6345,Google,Chromium Skia,11/30/2023,12/21/2023,Unknown,CWE-190
+CVE-2023-42916,Apple,Multiple Products,12/4/2023,12/25/2023,Unknown,CWE-125
+CVE-2023-42917,Apple,Multiple Products,12/4/2023,12/25/2023,Unknown,CWE-787
+CVE-2023-33107,Qualcomm,Multiple Chipsets,12/5/2023,12/26/2023,Unknown,CWE-190
+CVE-2023-33106,Qualcomm,Multiple Chipsets,12/5/2023,12/26/2023,Unknown,CWE-823
+CVE-2022-22071,Qualcomm,Multiple Chipsets,12/5/2023,12/26/2023,Unknown,CWE-416
+CVE-2023-33063,Qualcomm,Multiple Chipsets,12/5/2023,12/26/2023,Unknown,CWE-416
+CVE-2023-41266,Qlik,Sense,12/7/2023,12/28/2023,Known,CWE-20
+CVE-2023-41265,Qlik,Sense,12/7/2023,12/28/2023,Known,CWE-444
+CVE-2023-6448,Unitronics,Vision PLC and HMI,12/11/2023,12/18/2023,Unknown,CWE-1188
+CVE-2023-47565,QNAP,VioStor NVR,12/21/2023,1/11/2024,Unknown,CWE-78
+CVE-2023-49897,FXC,"AE1021, AE1021PE",12/21/2023,1/11/2024,Unknown,CWE-78
+CVE-2023-7024,Google,Chromium WebRTC,1/2/2024,1/23/2024,Unknown,CWE-787
+CVE-2023-7101,Spreadsheet::ParseExcel,Spreadsheet::ParseExcel,1/2/2024,1/23/2024,Unknown,CWE-95
+CVE-2023-38203,Adobe,ColdFusion,1/8/2024,1/29/2024,Known,CWE-502
+CVE-2023-29300,Adobe,ColdFusion,1/8/2024,1/29/2024,Known,CWE-502
+CVE-2023-27524,Apache,Superset,1/8/2024,1/29/2024,Unknown,CWE-1188
+CVE-2023-41990,Apple,Multiple Products,1/8/2024,1/29/2024,Unknown,
+CVE-2016-20017,D-Link,DSL-2750B Devices,1/8/2024,1/29/2024,Unknown,CWE-77
+CVE-2023-23752,Joomla!,Joomla!,1/8/2024,1/29/2024,Unknown,CWE-284
+CVE-2023-29357,Microsoft,SharePoint Server,1/10/2024,1/31/2024,Known,CWE-303
+CVE-2023-46805,Ivanti,Connect Secure and Policy Secure,1/10/2024,1/22/2024,Known,CWE-287
+CVE-2024-21887,Ivanti,Connect Secure and Policy Secure,1/10/2024,1/22/2024,Known,CWE-77
+CVE-2018-15133,Laravel,Laravel Framework,1/16/2024,2/6/2024,Unknown,CWE-502
+CVE-2023-6548,Citrix,NetScaler ADC and NetScaler Gateway,1/17/2024,1/24/2024,Unknown,CWE-94
+CVE-2023-6549,Citrix,NetScaler ADC and NetScaler Gateway,1/17/2024,2/7/2024,Unknown,CWE-119
+CVE-2024-0519,Google,Chromium V8,1/17/2024,2/7/2024,Unknown,CWE-787
+CVE-2023-35082,Ivanti,Endpoint Manager Mobile (EPMM) and MobileIron Core,1/18/2024,2/8/2024,Known,CWE-287
+CVE-2023-34048,VMware,vCenter Server,1/22/2024,2/12/2024,Unknown,CWE-787
+CVE-2024-23222,Apple,Multiple Products,1/23/2024,2/13/2024,Unknown,CWE-843
+CVE-2023-22527,Atlassian,Confluence Data Center and Server,1/24/2024,2/14/2024,Known,CWE-74
+CVE-2024-21893,Ivanti,"Connect Secure, Policy Secure, and Neurons",1/31/2024,2/2/2024,Known,CWE-918
+CVE-2022-48618,Apple,Multiple Products,1/31/2024,2/21/2024,Unknown,CWE-367
+CVE-2023-4762,Google,Chromium V8,2/6/2024,2/27/2024,Unknown,CWE-843
+CVE-2024-21762,Fortinet,FortiOS,2/9/2024,2/16/2024,Known,CWE-787
+CVE-2023-43770,Roundcube,Webmail,2/12/2024,3/4/2024,Unknown,CWE-79
+CVE-2024-21412,Microsoft,Windows,2/13/2024,3/5/2024,Known,CWE-693
+CVE-2024-21351,Microsoft,Windows,2/13/2024,3/5/2024,Unknown,CWE-94
+CVE-2024-21410,Microsoft,Exchange Server,2/15/2024,3/7/2024,Unknown,CWE-287
+CVE-2020-3259,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),2/15/2024,3/7/2024,Known,CWE-200
+CVE-2024-1709,ConnectWise,ScreenConnect,2/22/2024,2/29/2024,Known,CWE-288
+CVE-2023-29360,Microsoft,Streaming Service,2/29/2024,3/21/2024,Unknown,CWE-822
+CVE-2024-21338,Microsoft,Windows,3/4/2024,3/25/2024,Known,CWE-822
+CVE-2021-36380,Sunhillo,SureLine,3/5/2024,3/26/2024,Unknown,CWE-78
+CVE-2023-21237,Android,Pixel,3/5/2024,3/26/2024,Unknown,CWE-200
+CVE-2024-23296,Apple,Multiple Products,3/6/2024,3/27/2024,Unknown,CWE-787
+CVE-2024-23225,Apple,Multiple Products,3/6/2024,3/27/2024,Unknown,CWE-787
+CVE-2024-27198,JetBrains,TeamCity,3/7/2024,3/28/2024,Known,CWE-288
+CVE-2019-7256,Nice,Linear eMerge E3-Series,3/25/2024,4/15/2024,Unknown,CWE-78
+CVE-2021-44529,Ivanti,Endpoint Manager Cloud Service Appliance (EPM CSA),3/25/2024,4/15/2024,Known,CWE-94
+CVE-2023-48788,Fortinet,FortiClient EMS,3/25/2024,4/15/2024,Known,CWE-89
+CVE-2023-24955,Microsoft,SharePoint Server,3/26/2024,4/16/2024,Known,CWE-94
+CVE-2024-29745,Android,Pixel,4/4/2024,4/25/2024,Unknown,CWE-908
+CVE-2024-29748,Android,Pixel,4/4/2024,4/25/2024,Unknown,CWE-280
+CVE-2024-3272,D-Link,Multiple NAS Devices,4/11/2024,5/2/2024,Unknown,CWE-798
+CVE-2024-3273,D-Link,Multiple NAS Devices,4/11/2024,5/2/2024,Unknown,CWE-77
+CVE-2024-3400,Palo Alto Networks,PAN-OS,4/12/2024,4/19/2024,Known,"CWE-20, CWE-77"
+CVE-2022-38028,Microsoft,Windows,4/23/2024,5/14/2024,Unknown,
+CVE-2024-20353,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),4/24/2024,5/1/2024,Unknown,CWE-835
+CVE-2024-20359,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),4/24/2024,5/1/2024,Unknown,CWE-94
+CVE-2024-4040,CrushFTP,CrushFTP,4/24/2024,5/1/2024,Unknown,CWE-1336
+CVE-2024-29988,Microsoft,SmartScreen Prompt,4/30/2024,5/21/2024,Unknown,CWE-693
+CVE-2023-7028,GitLab,GitLab CE/EE,5/1/2024,5/22/2024,Unknown,CWE-284
+CVE-2024-4671,Google,Chromium,5/13/2024,6/3/2024,Unknown,CWE-416
+CVE-2024-30051,Microsoft,DWM Core Library,5/14/2024,6/4/2024,Known,CWE-122
+CVE-2024-30040,Microsoft,Windows,5/14/2024,6/4/2024,Unknown,CWE-20
+CVE-2014-100005,D-Link,DIR-600 Router,5/16/2024,6/6/2024,Unknown,CWE-352
+CVE-2021-40655,D-Link,DIR-605 Router,5/16/2024,6/6/2024,Unknown,CWE-863
+CVE-2024-4761,Google,Chromium V8,5/16/2024,6/6/2024,Unknown,CWE-787
+CVE-2023-43208,NextGen Healthcare,Mirth Connect,5/20/2024,6/10/2024,Known,CWE-502
+CVE-2024-4947,Google,Chromium V8,5/20/2024,6/10/2024,Unknown,CWE-843
+CVE-2020-17519,Apache,Flink,5/23/2024,6/13/2024,Unknown,CWE-552
+CVE-2024-5274,Google,Chromium V8,5/28/2024,6/18/2024,Unknown,CWE-843
+CVE-2024-4978,Justice AV Solutions,Viewer,5/29/2024,6/19/2024,Unknown,CWE-506
+CVE-2024-24919,Check Point,Quantum Security Gateways,5/30/2024,6/20/2024,Known,CWE-200
+CVE-2024-1086,Linux,Kernel,5/30/2024,6/20/2024,Known,CWE-416
+CVE-2017-3506,Oracle,WebLogic Server,6/3/2024,6/24/2024,Unknown,CWE-78
+CVE-2024-4610,Arm,Mali GPU Kernel Driver,6/12/2024,7/3/2024,Unknown,CWE-416
+CVE-2024-4577,PHP Group,PHP,6/12/2024,7/3/2024,Known,CWE-78
+CVE-2024-32896,Android,Pixel,6/13/2024,7/4/2024,Unknown,CWE-783
+CVE-2024-26169,Microsoft,Windows,6/13/2024,7/4/2024,Known,CWE-269
+CVE-2024-4358,Progress,Telerik Report Server,6/13/2024,7/4/2024,Unknown,CWE-290
+CVE-2022-24816,OSGeo,JAI-EXT,6/26/2024,7/17/2024,Unknown,CWE-94
+CVE-2022-2586,Linux,Kernel,6/26/2024,7/17/2024,Unknown,CWE-416
+CVE-2020-13965,Roundcube,Webmail,6/26/2024,7/17/2024,Unknown,CWE-80
+CVE-2024-20399,Cisco,NX-OS,7/2/2024,7/23/2024,Unknown,CWE-78
+CVE-2024-38112,Microsoft,Windows,7/9/2024,7/30/2024,Unknown,CWE-451
+CVE-2024-38080,Microsoft,Windows,7/9/2024,7/30/2024,Unknown,CWE-190
+CVE-2024-23692,Rejetto,HTTP File Server,7/9/2024,7/30/2024,Known,CWE-1336
+CVE-2024-36401,OSGeo,GeoServer,7/15/2024,8/5/2024,Unknown,CWE-95
+CVE-2022-22948,VMware,vCenter Server,7/17/2024,8/7/2024,Unknown,CWE-276
+CVE-2024-34102,Adobe,Commerce and Magento Open Source,7/17/2024,8/7/2024,Unknown,CWE-611
+CVE-2024-28995,SolarWinds,Serv-U,7/17/2024,8/7/2024,Unknown,CWE-22
+CVE-2012-4792,Microsoft,Internet Explorer,7/23/2024,8/13/2024,Unknown,CWE-416
+CVE-2024-39891,Twilio,Authy,7/23/2024,8/13/2024,Unknown,CWE-203
+CVE-2024-4879,ServiceNow,"Utah, Vancouver, and Washington DC Now Platform",7/29/2024,8/19/2024,Unknown,CWE-1287
+CVE-2024-5217,ServiceNow,"Utah, Vancouver, and Washington DC Now Platform",7/29/2024,8/19/2024,Unknown,CWE-184
+CVE-2023-45249,Acronis,Cyber Infrastructure (ACI),7/29/2024,8/19/2024,Unknown,CWE-1393
+CVE-2024-37085,VMware,ESXi,7/30/2024,8/20/2024,Known,CWE-305
+CVE-2018-0824,Microsoft,Windows,8/5/2024,8/26/2024,Unknown,CWE-502
+CVE-2024-36971,Android,Kernel,8/7/2024,8/28/2024,Unknown,CWE-416
+CVE-2024-32113,Apache,OFBiz,8/7/2024,8/28/2024,Unknown,CWE-22
+CVE-2024-38107,Microsoft,Windows,8/13/2024,9/3/2024,Unknown,CWE-416
+CVE-2024-38106,Microsoft,Windows,8/13/2024,9/3/2024,Unknown,CWE-591
+CVE-2024-38193,Microsoft,Windows,8/13/2024,9/3/2024,Unknown,CWE-416
+CVE-2024-38178,Microsoft,Windows,8/13/2024,9/3/2024,Unknown,CWE-843
+CVE-2024-38189,Microsoft,Project,8/13/2024,9/3/2024,Unknown,CWE-20
+CVE-2024-38213,Microsoft,Windows,8/13/2024,9/3/2024,Unknown,CWE-693
+CVE-2024-28986,SolarWinds,Web Help Desk,8/15/2024,9/5/2024,Unknown,CWE-502
+CVE-2024-23897,Jenkins,Jenkins Command Line Interface (CLI),8/19/2024,9/9/2024,Known,CWE-27
+CVE-2021-33044,Dahua,IP Camera Firmware,8/21/2024,9/11/2024,Unknown,CWE-287
+CVE-2021-33045,Dahua,IP Camera Firmware,8/21/2024,9/11/2024,Unknown,CWE-287
+CVE-2022-0185,Linux,Kernel,8/21/2024,9/11/2024,Unknown,CWE-190
+CVE-2021-31196,Microsoft,Exchange Server,8/21/2024,9/11/2024,Unknown,
+CVE-2024-39717,Versa,Director,8/23/2024,9/13/2024,Unknown,CWE-434
+CVE-2024-7971,Google,Chromium V8,8/26/2024,9/16/2024,Unknown,CWE-843
+CVE-2024-38856,Apache,OFBiz,8/27/2024,9/17/2024,Unknown,CWE-863
+CVE-2024-7965,Google,Chromium V8,8/28/2024,9/18/2024,Unknown,CWE-358
+CVE-2021-20124,DrayTek,VigorConnect,9/3/2024,9/24/2024,Unknown,CWE-22
+CVE-2021-20123,DrayTek,VigorConnect,9/3/2024,9/24/2024,Unknown,CWE-22
+CVE-2024-7262,Kingsoft,WPS Office,9/3/2024,9/24/2024,Unknown,CWE-22
+CVE-2024-40766,SonicWall,SonicOS,9/9/2024,9/30/2024,Known,CWE-284
+CVE-2016-3714,ImageMagick,ImageMagick,9/9/2024,9/30/2024,Unknown,CWE-20
+CVE-2017-1000253,Linux,Kernel,9/9/2024,9/30/2024,Known,CWE-119
+CVE-2024-38217,Microsoft,Windows,9/10/2024,10/1/2024,Unknown,CWE-693
+CVE-2024-38226,Microsoft,Publisher,9/10/2024,10/1/2024,Unknown,CWE-693
+CVE-2024-38014,Microsoft,Windows,9/10/2024,10/1/2024,Unknown,CWE-269
+CVE-2024-8190,Ivanti,Cloud Services Appliance,9/13/2024,10/4/2024,Unknown,CWE-78
+CVE-2024-6670,Progress,WhatsUp Gold,9/16/2024,10/7/2024,Known,CWE-89
+CVE-2024-43461,Microsoft,Windows,9/16/2024,10/7/2024,Unknown,CWE-451
+CVE-2014-0497,Adobe,Flash Player,9/17/2024,10/8/2024,Unknown,CWE-191
+CVE-2013-0643,Adobe,Flash Player,9/17/2024,10/8/2024,Unknown,CWE-264
+CVE-2013-0648,Adobe,Flash Player,9/17/2024,10/8/2024,Unknown,
+CVE-2014-0502,Adobe,Flash Player,9/17/2024,10/8/2024,Unknown,CWE-399
+CVE-2022-21445,Oracle,ADF Faces,9/18/2024,10/9/2024,Unknown,CWE-502
+CVE-2020-14644,Oracle,WebLogic Server,9/18/2024,10/9/2024,Unknown,
+CVE-2024-27348,Apache,HugeGraph-Server,9/18/2024,10/9/2024,Unknown,CWE-284
+CVE-2020-0618,Microsoft,SQL Server,9/18/2024,10/9/2024,Known,CWE-502
+CVE-2024-8963,Ivanti,Cloud Services Appliance (CSA),9/19/2024,10/10/2024,Unknown,CWE-22
+CVE-2024-7593,Ivanti,Virtual Traffic Manager,9/24/2024,10/15/2024,Unknown,"CWE-287, CWE-303"
+CVE-2023-25280,D-Link,DIR-820 Router,9/30/2024,10/21/2024,Unknown,CWE-78
+CVE-2020-15415,DrayTek,Multiple Vigor Routers,9/30/2024,10/21/2024,Unknown,CWE-78
+CVE-2019-0344,SAP,Commerce Cloud,9/30/2024,10/21/2024,Unknown,CWE-502
+CVE-2024-29824,Ivanti,Endpoint Manager (EPM),10/2/2024,10/23/2024,Unknown,CWE-89
+CVE-2024-45519,Synacor,Zimbra Collaboration Suite (ZCS),10/3/2024,10/24/2024,Unknown,CWE-284
+CVE-2024-43573,Microsoft,Windows,10/8/2024,10/29/2024,Unknown,CWE-79
+CVE-2024-43047,Qualcomm,Multiple Chipsets,10/8/2024,10/29/2024,Unknown,CWE-416
+CVE-2024-43572,Microsoft,Windows,10/8/2024,10/29/2024,Unknown,CWE-707
+CVE-2024-9380,Ivanti,Cloud Services Appliance (CSA),10/9/2024,10/30/2024,Unknown,CWE-77
+CVE-2024-23113,Fortinet,Multiple Products,10/9/2024,10/30/2024,Unknown,CWE-134
+CVE-2024-9379,Ivanti,Cloud Services Appliance (CSA),10/9/2024,10/30/2024,Unknown,CWE-89
+CVE-2024-30088,Microsoft,Windows,10/15/2024,11/5/2024,Known,CWE-367
+CVE-2024-9680,Mozilla,Firefox,10/15/2024,11/5/2024,Known,CWE-416
+CVE-2024-28987,SolarWinds,Web Help Desk,10/15/2024,11/5/2024,Unknown,CWE-798
+CVE-2024-40711,Veeam,Backup & Replication,10/17/2024,11/7/2024,Known,CWE-502
+CVE-2024-9537,ScienceLogic,SL1,10/21/2024,11/11/2024,Unknown,
+CVE-2024-38094,Microsoft,SharePoint,10/22/2024,11/12/2024,Known,CWE-502
+CVE-2024-47575,Fortinet,FortiManager,10/23/2024,11/13/2024,Unknown,CWE-306
+CVE-2024-20481,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),10/24/2024,11/14/2024,Unknown,CWE-772
+CVE-2024-37383,Roundcube,Webmail,10/24/2024,11/14/2024,Unknown,CWE-79
+CVE-2024-8957,PTZOptics,PT30X-SDI/NDI Cameras,11/4/2024,11/25/2024,Unknown,CWE-78
+CVE-2024-8956,PTZOptics,PT30X-SDI/NDI Cameras,11/4/2024,11/25/2024,Unknown,CWE-287
+CVE-2019-16278,Nostromo,nhttpd,11/7/2024,11/28/2024,Unknown,CWE-22
+CVE-2024-43093,Android,Framework,11/7/2024,11/28/2024,Unknown,
+CVE-2024-5910,Palo Alto Networks,Expedition,11/7/2024,11/28/2024,Unknown,CWE-306
+CVE-2024-51567,CyberPersons,CyberPanel,11/7/2024,11/28/2024,Known,CWE-276
+CVE-2024-49039,Microsoft,Windows,11/12/2024,12/3/2024,Known,CWE-287
+CVE-2024-43451,Microsoft,Windows,11/12/2024,12/3/2024,Unknown,CWE-73
+CVE-2021-41277,Metabase,Metabase,11/12/2024,12/3/2024,Unknown,CWE-200
+CVE-2014-2120,Cisco,Adaptive Security Appliance (ASA),11/12/2024,12/3/2024,Unknown,CWE-79
+CVE-2021-26086,Atlassian,Jira Server and Data Center,11/12/2024,12/3/2024,Unknown,CWE-22
+CVE-2024-9463,Palo Alto Networks,Expedition,11/14/2024,12/5/2024,Unknown,CWE-78
+CVE-2024-9465,Palo Alto Networks,Expedition,11/14/2024,12/5/2024,Unknown,CWE-89
+CVE-2024-1212,Progress,Kemp LoadMaster,11/18/2024,12/9/2024,Unknown,CWE-78
+CVE-2024-0012,Palo Alto Networks,PAN-OS,11/18/2024,12/9/2024,Known,CWE-306
+CVE-2024-9474,Palo Alto Networks,PAN-OS,11/18/2024,12/9/2024,Known,CWE-77
+CVE-2024-38812,VMware,vCenter Server,11/20/2024,12/11/2024,Unknown,CWE-122
+CVE-2024-38813,VMware,vCenter Server,11/20/2024,12/11/2024,Unknown,"CWE-250, CWE-273"
+CVE-2024-21287,Oracle,Agile Product Lifecycle Management (PLM),11/21/2024,12/12/2024,Unknown,CWE-863
+CVE-2024-44308,Apple,Multiple Products,11/21/2024,12/12/2024,Unknown,
+CVE-2024-44309,Apple,Multiple Products,11/21/2024,12/12/2024,Unknown,CWE-79
+CVE-2023-28461,Array Networks,AG/vxAG ArrayOS,11/25/2024,12/16/2024,Known,CWE-306
+CVE-2023-45727,North Grid,Proself,12/3/2024,12/24/2024,Unknown,CWE-611
+CVE-2024-11680,ProjectSend,ProjectSend,12/3/2024,12/24/2024,Unknown,CWE-287
+CVE-2024-11667,Zyxel,Multiple Firewalls,12/3/2024,12/24/2024,Known,CWE-22
+CVE-2024-51378,CyberPersons,CyberPanel,12/4/2024,12/25/2024,Known,CWE-276
+CVE-2024-49138,Microsoft,Windows,12/10/2024,12/31/2024,Unknown,CWE-122
+CVE-2024-50623,Cleo,Multiple Products,12/13/2024,1/3/2025,Known,CWE-434
+CVE-2024-20767,Adobe,ColdFusion,12/16/2024,1/6/2025,Unknown,CWE-284
+CVE-2024-35250,Microsoft,Windows,12/16/2024,1/6/2025,Unknown,CWE-822
+CVE-2024-55956,Cleo,Multiple Products,12/17/2024,1/7/2025,Known,CWE-276
+CVE-2021-40407,Reolink,RLC-410W IP Camera,12/18/2024,1/8/2025,Unknown,CWE-78
+CVE-2019-11001,Reolink,Multiple IP Cameras,12/18/2024,1/8/2025,Unknown,CWE-78
+CVE-2022-23227,NUUO,NVRmini2 Devices,12/18/2024,1/8/2025,Unknown,CWE-306
+CVE-2018-14933,NUUO,NVRmini Devices,12/18/2024,1/8/2025,Unknown,CWE-78
+CVE-2024-12356,BeyondTrust,Privileged Remote Access (PRA) and Remote Support (RS),12/19/2024,12/27/2024,Unknown,CWE-77
+CVE-2021-44207,Acclaim Systems,USAHERDS,12/23/2024,1/13/2025,Unknown,CWE-798
+CVE-2024-3393,Palo Alto Networks,PAN-OS,12/30/2024,1/20/2025,Unknown,CWE-754
+CVE-2024-41713,Mitel,MiCollab,1/7/2025,1/28/2025,Known,CWE-22
+CVE-2024-55550,Mitel,MiCollab,1/7/2025,1/28/2025,Known,CWE-22
+CVE-2020-2883,Oracle,WebLogic Server,1/7/2025,1/28/2025,Unknown,
+CVE-2025-0282,Ivanti,"Connect Secure, Policy Secure, and ZTA Gateways",1/8/2025,1/15/2025,Known,CWE-121
+CVE-2024-12686,BeyondTrust,Privileged Remote Access (PRA) and Remote Support (RS),1/13/2025,2/3/2025,Unknown,CWE-78
+CVE-2023-48365,Qlik,Sense,1/13/2025,2/3/2025,Known,CWE-444
+CVE-2025-21335,Microsoft,Windows,1/14/2025,2/4/2025,Unknown,CWE-416
+CVE-2025-21333,Microsoft,Windows,1/14/2025,2/4/2025,Unknown,CWE-122
+CVE-2024-55591,Fortinet,FortiOS and FortiProxy,1/14/2025,1/21/2025,Known,CWE-288
+CVE-2025-21334,Microsoft,Windows,1/14/2025,2/4/2025,Unknown,CWE-416
+CVE-2024-50603,Aviatrix,Controllers,1/16/2025,2/6/2025,Unknown,CWE-78
+CVE-2020-11023,JQuery,JQuery,1/23/2025,2/13/2025,Unknown,CWE-79
+CVE-2025-23006,SonicWall,SMA1000 Appliances,1/24/2025,2/14/2025,Known,CWE-502
+CVE-2025-24085,Apple,Multiple Products,1/29/2025,2/19/2025,Unknown,CWE-416
+CVE-2024-45195,Apache,OFBiz,2/4/2025,2/25/2025,Unknown,CWE-425
+CVE-2024-29059,Microsoft,.NET Framework,2/4/2025,2/25/2025,Unknown,CWE-209
+CVE-2018-9276,Paessler,PRTG Network Monitor,2/4/2025,2/25/2025,Unknown,CWE-78
+CVE-2018-19410,Paessler,PRTG Network Monitor,2/4/2025,2/25/2025,Unknown,
+CVE-2024-53104,Linux,Kernel,2/5/2025,2/26/2025,Unknown,CWE-787
+CVE-2020-15069,Sophos,XG Firewall,2/6/2025,2/27/2025,Unknown,CWE-120
+CVE-2020-29574,Sophos,CyberoamOS,2/6/2025,2/27/2025,Known,CWE-89
+CVE-2024-21413,Microsoft,Office Outlook,2/6/2025,2/27/2025,Unknown,CWE-20
+CVE-2025-0411,7-Zip,7-Zip,2/6/2025,2/27/2025,Unknown,CWE-693
+CVE-2022-23748,Audinate,Dante Discovery,2/6/2025,2/27/2025,Unknown,CWE-114
+CVE-2025-0994,Trimble,Cityworks,2/7/2025,2/28/2025,Unknown,CWE-502
+CVE-2025-21391,Microsoft,Windows,2/11/2025,3/4/2025,Unknown,CWE-59
+CVE-2025-21418,Microsoft,Windows,2/11/2025,3/4/2025,Unknown,CWE-122
+CVE-2024-40890,Zyxel,DSL CPE Devices,2/11/2025,3/4/2025,Unknown,CWE-78
+CVE-2024-40891,Zyxel,DSL CPE Devices,2/11/2025,3/4/2025,Unknown,CWE-78
+CVE-2024-41710,Mitel,SIP Phones,2/12/2025,3/5/2025,Unknown,CWE-88
+CVE-2025-24200,Apple,iOS and iPadOS,2/12/2025,3/5/2025,Unknown,CWE-863
+CVE-2024-57727,SimpleHelp,SimpleHelp,2/13/2025,3/6/2025,Known,CWE-22
+CVE-2024-53704,SonicWall,SonicOS,2/18/2025,3/11/2025,Known,CWE-287
+CVE-2025-0108,Palo Alto Networks,PAN-OS,2/18/2025,3/11/2025,Unknown,CWE-306
+CVE-2025-0111,Palo Alto Networks,PAN-OS,2/20/2025,3/13/2025,Unknown,CWE-73
+CVE-2025-23209,Craft CMS,Craft CMS,2/20/2025,3/13/2025,Unknown,CWE-94
+CVE-2025-24989,Microsoft,Power Pages,2/21/2025,3/14/2025,Unknown,CWE-284
+CVE-2024-20953,Oracle,Agile Product Lifecycle Management (PLM),2/24/2025,3/17/2025,Unknown,CWE-502
+CVE-2017-3066,Adobe,ColdFusion,2/24/2025,3/17/2025,Unknown,CWE-502
+CVE-2023-34192,Synacor,Zimbra Collaboration Suite (ZCS),2/25/2025,3/18/2025,Unknown,CWE-79
+CVE-2024-49035,Microsoft,Partner Center,2/25/2025,3/18/2025,Unknown,CWE-269
+CVE-2022-43939,Hitachi Vantara,Pentaho Business Analytics (BA) Server,3/3/2025,3/24/2025,Unknown,CWE-647
+CVE-2022-43769,Hitachi Vantara,Pentaho Business Analytics (BA) Server,3/3/2025,3/24/2025,Unknown,CWE-74
+CVE-2018-8639,Microsoft,Windows,3/3/2025,3/24/2025,Known,CWE-404
+CVE-2024-4885,Progress,WhatsUp Gold,3/3/2025,3/24/2025,Unknown,CWE-22
+CVE-2023-20118,Cisco,Small Business RV Series Routers,3/3/2025,3/24/2025,Unknown,CWE-77
+CVE-2024-50302,Linux,Kernel,3/4/2025,3/25/2025,Unknown,CWE-908
+CVE-2025-22224,VMware,ESXi and Workstation,3/4/2025,3/25/2025,Unknown,CWE-367
+CVE-2025-22225,VMware,ESXi,3/4/2025,3/25/2025,Known,CWE-123
+CVE-2025-22226,VMware,"ESXi, Workstation, and Fusion",3/4/2025,3/25/2025,Unknown,CWE-125
+CVE-2024-13159,Ivanti,Endpoint Manager (EPM),3/10/2025,3/31/2025,Unknown,CWE-36
+CVE-2024-13161,Ivanti,Endpoint Manager (EPM),3/10/2025,3/31/2025,Unknown,CWE-36
+CVE-2025-25181,Advantive,VeraCore,3/10/2025,3/31/2025,Unknown,CWE-89
+CVE-2024-57968,Advantive,VeraCore,3/10/2025,3/31/2025,Unknown,CWE-434
+CVE-2024-13160,Ivanti,Endpoint Manager (EPM),3/10/2025,3/31/2025,Unknown,CWE-36
+CVE-2025-26633,Microsoft,Windows,3/11/2025,4/1/2025,Known,CWE-707
+CVE-2025-24983,Microsoft,Windows,3/11/2025,4/1/2025,Unknown,CWE-416
+CVE-2025-24984,Microsoft,Windows,3/11/2025,4/1/2025,Unknown,CWE-532
+CVE-2025-24985,Microsoft,Windows,3/11/2025,4/1/2025,Unknown,"CWE-190, CWE-122"
+CVE-2025-24991,Microsoft,Windows,3/11/2025,4/1/2025,Unknown,CWE-125
+CVE-2025-24993,Microsoft,Windows,3/11/2025,4/1/2025,Unknown,CWE-122
+CVE-2025-24201,Apple,Multiple Products,3/13/2025,4/3/2025,Unknown,CWE-787
+CVE-2025-21590,Juniper,Junos OS,3/13/2025,4/3/2025,Unknown,CWE-653
+CVE-2025-24472,Fortinet,FortiOS and FortiProxy,3/18/2025,4/8/2025,Known,CWE-288
+CVE-2025-30066,tj-actions,changed-files GitHub Action,3/18/2025,4/8/2025,Unknown,CWE-506
+CVE-2017-12637,SAP,NetWeaver,3/19/2025,4/9/2025,Unknown,CWE-22
+CVE-2024-48248,NAKIVO,Backup and Replication,3/19/2025,4/9/2025,Unknown,CWE-36
+CVE-2025-1316,Edimax,IC-7100 IP Camera,3/19/2025,4/9/2025,Unknown,CWE-78
+CVE-2025-30154,reviewdog,action-setup GitHub Action,3/24/2025,4/14/2025,Unknown,CWE-506
+CVE-2019-9875,Sitecore,CMS and Experience Platform (XP),3/26/2025,4/16/2025,Unknown,CWE-502
+CVE-2019-9874,Sitecore,CMS and Experience Platform (XP),3/26/2025,4/16/2025,Unknown,CWE-502
+CVE-2025-2783,Google,Chromium Mojo,3/27/2025,4/17/2025,Unknown,
+CVE-2024-20439,Cisco,Smart Licensing Utility,3/31/2025,4/21/2025,Unknown,CWE-912
+CVE-2025-24813,Apache,Tomcat,4/1/2025,4/22/2025,Unknown,"CWE-44, CWE-502"
+CVE-2025-22457,Ivanti,"Connect Secure, Policy Secure, and ZTA Gateways",4/4/2025,4/11/2025,Known,CWE-121
+CVE-2025-31161,CrushFTP,CrushFTP,4/7/2025,4/28/2025,Known,CWE-305
+CVE-2025-30406,Gladinet,CentreStack,4/8/2025,4/29/2025,Unknown,CWE-321
+CVE-2025-29824,Microsoft,Windows,4/8/2025,4/29/2025,Known,CWE-416
+CVE-2024-53197,Linux,Kernel,4/9/2025,4/30/2025,Unknown,CWE-787
+CVE-2024-53150,Linux,Kernel,4/9/2025,4/30/2025,Unknown,CWE-125
+CVE-2021-20035,SonicWall,SMA100 Appliances,4/16/2025,5/7/2025,Unknown,CWE-78
+CVE-2025-31201,Apple,Multiple Products,4/17/2025,5/8/2025,Unknown,
+CVE-2025-24054,Microsoft,Windows,4/17/2025,5/8/2025,Unknown,CWE-73
+CVE-2025-31200,Apple,Multiple Products,4/17/2025,5/8/2025,Unknown,
+CVE-2025-3928,Commvault,Web Server,4/28/2025,5/19/2025,Unknown,
+CVE-2025-42599,Qualitia,Active! Mail,4/28/2025,5/19/2025,Unknown,CWE-121
+CVE-2025-1976,Broadcom,Brocade Fabric OS,4/28/2025,5/19/2025,Unknown,CWE-94
+CVE-2025-31324,SAP,NetWeaver,4/29/2025,5/20/2025,Known,CWE-434
+CVE-2023-44221,SonicWall,SMA100 Appliances,5/1/2025,5/22/2025,Unknown,CWE-78
+CVE-2024-38475,Apache,HTTP Server,5/1/2025,5/22/2025,Unknown,CWE-116
+CVE-2024-58136,Yiiframework,Yii,5/2/2025,5/23/2025,Unknown,CWE-424
+CVE-2025-34028,Commvault,Command Center,5/2/2025,5/23/2025,Unknown,CWE-22
+CVE-2025-3248,Langflow,Langflow,5/5/2025,5/26/2025,Known,CWE-306
+CVE-2025-27363,FreeType,FreeType,5/6/2025,5/27/2025,Unknown,CWE-787
+CVE-2024-6047,GeoVision,Multiple Devices,5/7/2025,5/28/2025,Unknown,CWE-78
+CVE-2024-11120,GeoVision,Multiple Devices,5/7/2025,5/28/2025,Unknown,CWE-78
+CVE-2025-47729,TeleMessage,TM SGNL,5/12/2025,6/2/2025,Unknown,CWE-912
+CVE-2025-32701,Microsoft,Windows,5/13/2025,6/3/2025,Unknown,CWE-416
+CVE-2025-32706,Microsoft,Windows,5/13/2025,6/3/2025,Unknown,CWE-122
+CVE-2025-30397,Microsoft,Windows,5/13/2025,6/3/2025,Unknown,CWE-843
+CVE-2025-32709,Microsoft,Windows,5/13/2025,6/3/2025,Unknown,CWE-416
+CVE-2025-30400,Microsoft,Windows,5/13/2025,6/3/2025,Unknown,CWE-416
+CVE-2025-32756,Fortinet,Multiple Products,5/14/2025,6/4/2025,Unknown,CWE-124
+CVE-2024-12987,DrayTek,Vigor Routers,5/15/2025,6/5/2025,Unknown,CWE-78
+CVE-2025-42999,SAP,NetWeaver,5/15/2025,6/5/2025,Known,CWE-502
+CVE-2023-38950,ZKTeco,BioTime,5/19/2025,6/9/2025,Unknown,CWE-22
+CVE-2024-27443,Synacor,Zimbra Collaboration Suite (ZCS),5/19/2025,6/9/2025,Unknown,CWE-79
+CVE-2025-4428,Ivanti,Endpoint Manager Mobile (EPMM),5/19/2025,6/9/2025,Unknown,CWE-94
+CVE-2025-4427,Ivanti,Endpoint Manager Mobile (EPMM),5/19/2025,6/9/2025,Unknown,CWE-288
+CVE-2024-11182,MDaemon,Email Server,5/19/2025,6/9/2025,Unknown,CWE-79
+CVE-2025-27920,Srimax,Output Messenger,5/19/2025,6/9/2025,Unknown,CWE-22
+CVE-2025-4632,Samsung,MagicINFO 9 Server,5/22/2025,6/12/2025,Unknown,CWE-22
+CVE-2023-39780,ASUS,RT-AX55 Routers,6/2/2025,6/23/2025,Unknown,CWE-78
+CVE-2024-56145,Craft CMS,Craft CMS,6/2/2025,6/23/2025,Unknown,CWE-94
+CVE-2025-35939,Craft CMS,Craft CMS,6/2/2025,6/23/2025,Unknown,CWE-472
+CVE-2025-3935,ConnectWise,ScreenConnect,6/2/2025,6/23/2025,Unknown,CWE-287
+CVE-2021-32030,ASUS,Routers,6/2/2025,6/23/2025,Unknown,CWE-287
+CVE-2025-27038,Qualcomm,Multiple Chipsets,6/3/2025,6/24/2025,Unknown,CWE-416
+CVE-2025-21480,Qualcomm,Multiple Chipsets,6/3/2025,6/24/2025,Unknown,CWE-863
+CVE-2025-21479,Qualcomm,Multiple Chipsets,6/3/2025,6/24/2025,Unknown,CWE-863
+CVE-2025-5419,Google,Chromium V8,6/5/2025,6/26/2025,Unknown,"CWE-125, CWE-787"
+CVE-2024-42009,Roundcube,Webmail,6/9/2025,6/30/2025,Unknown,CWE-79
+CVE-2025-32433,Erlang,Erlang/OTP,6/9/2025,6/30/2025,Unknown,CWE-306
+CVE-2025-24016,Wazuh,Wazuh Server,6/10/2025,7/1/2025,Unknown,CWE-502
+CVE-2025-33053,Microsoft,Windows,6/10/2025,7/1/2025,Unknown,CWE-73
+CVE-2025-43200,Apple,Multiple Products,6/16/2025,7/7/2025,Unknown,
+CVE-2023-33538,TP-Link,Multiple Routers,6/16/2025,7/7/2025,Unknown,CWE-77
+CVE-2023-0386,Linux,Kernel,6/17/2025,7/8/2025,Unknown,CWE-282
+CVE-2024-54085,AMI,MegaRAC SPx,6/25/2025,7/16/2025,Unknown,CWE-290
+CVE-2024-0769,D-Link,DIR-859 Router,6/25/2025,7/16/2025,Unknown,CWE-22
+CVE-2019-6693,Fortinet,FortiOS,6/25/2025,7/16/2025,Known,CWE-798
+CVE-2025-6543,Citrix,NetScaler ADC and Gateway,6/30/2025,7/21/2025,Unknown,CWE-119
+CVE-2025-48927,TeleMessage,TM SGNL,7/1/2025,7/22/2025,Unknown,CWE-1188
+CVE-2025-48928,TeleMessage,TM SGNL,7/1/2025,7/22/2025,Unknown,CWE-528
+CVE-2025-6554,Google,Chromium V8,7/2/2025,7/23/2025,Unknown,CWE-843
+CVE-2019-9621,Synacor,Zimbra Collaboration Suite (ZCS),7/7/2025,7/28/2025,Unknown,"CWE-918, CWE-807"
+CVE-2019-5418,Rails,Ruby on Rails,7/7/2025,7/28/2025,Unknown,CWE-22
+CVE-2014-3931,Looking Glass,Multi-Router Looking Glass (MRLG),7/7/2025,7/28/2025,Unknown,CWE-119
+CVE-2016-10033,PHP,PHPMailer,7/7/2025,7/28/2025,Unknown,"CWE-77, CWE-88"
+CVE-2025-5777,Citrix,NetScaler ADC and Gateway,7/10/2025,7/11/2025,Known,CWE-125
+CVE-2025-47812,Wing FTP Server,Wing FTP Server,7/14/2025,8/4/2025,Unknown,CWE-158
+CVE-2025-25257,Fortinet,FortiWeb,7/18/2025,8/8/2025,Unknown,CWE-89
+CVE-2025-53770,Microsoft,SharePoint,7/20/2025,7/21/2025,Known,CWE-502
+CVE-2025-49706,Microsoft,SharePoint,7/22/2025,7/23/2025,Known,CWE-287
+CVE-2025-49704,Microsoft,SharePoint,7/22/2025,7/23/2025,Known,CWE-94
+CVE-2025-54309,CrushFTP,CrushFTP,7/22/2025,8/12/2025,Known,CWE-420
+CVE-2025-6558,Google,Chromium,7/22/2025,8/12/2025,Unknown,CWE-20
+CVE-2025-2776,SysAid,SysAid On-Prem,7/22/2025,8/12/2025,Unknown,CWE-611
+CVE-2025-2775,SysAid,SysAid On-Prem,7/22/2025,8/12/2025,Unknown,CWE-611
+CVE-2023-2533,PaperCut,NG/MF,7/28/2025,8/18/2025,Unknown,CWE-352
+CVE-2025-20281,Cisco,Identity Services Engine,7/28/2025,8/18/2025,Unknown,CWE-74
+CVE-2025-20337,Cisco,Identity Services Engine,7/28/2025,8/18/2025,Unknown,CWE-74
+CVE-2020-25079,D-Link,DCS-2530L and DCS-2670L Devices,8/5/2025,8/26/2025,Unknown,CWE-77
+CVE-2022-40799,D-Link,DNR-322L,8/5/2025,8/26/2025,Unknown,CWE-494
+CVE-2020-25078,D-Link,DCS-2530L and DCS-2670L Devices,8/5/2025,8/26/2025,Unknown,
+CVE-2025-8088,RARLAB,WinRAR,8/12/2025,9/2/2025,Known,CWE-35
+CVE-2013-3893,Microsoft,Internet Explorer,8/12/2025,9/2/2025,Unknown,CWE-399
+CVE-2007-0671,Microsoft,Office,8/12/2025,9/2/2025,Unknown,
+CVE-2025-8875,N-able,N-Central,8/13/2025,8/20/2025,Unknown,
+CVE-2025-8876,N-able,N-Central,8/13/2025,8/20/2025,Unknown,
+CVE-2025-54948,Trend Micro,Apex One,8/18/2025,9/8/2025,Unknown,CWE-78
+CVE-2025-43300,Apple,"iOS, iPadOS, and macOS",8/21/2025,9/11/2025,Unknown,CWE-787
+CVE-2024-8069,Citrix,Session Recording,8/25/2025,9/15/2025,Unknown,CWE-502
+CVE-2024-8068,Citrix,Session Recording,8/25/2025,9/15/2025,Unknown,CWE-269
+CVE-2025-48384,Git,Git,8/25/2025,9/15/2025,Unknown,"CWE-59, CWE-436"
+CVE-2025-7775,Citrix,NetScaler,8/26/2025,8/28/2025,Unknown,CWE-119
+CVE-2025-57819,Sangoma,FreePBX,8/29/2025,9/19/2025,Unknown,"CWE-89, CWE-288"
+CVE-2020-24363,TP-Link,TL-WA855RE,9/2/2025,9/23/2025,Unknown,CWE-306
+CVE-2025-55177,Meta Platforms,WhatsApp,9/2/2025,9/23/2025,Unknown,CWE-863
+CVE-2025-9377,TP-Link,Multiple Routers,9/3/2025,9/24/2025,Unknown,CWE-78
+CVE-2023-50224,TP-Link,TL-WR841N,9/3/2025,9/24/2025,Unknown,CWE-290
+CVE-2025-53690,Sitecore,Multiple Products,9/4/2025,9/25/2025,Unknown,CWE-502
+CVE-2025-48543,Android,Runtime,9/4/2025,9/25/2025,Unknown,
+CVE-2025-38352,Linux,Kernel,9/4/2025,9/25/2025,Unknown,CWE-367
+CVE-2025-5086,Dassault Systèmes,DELMIA Apriso,9/11/2025,10/2/2025,Unknown,CWE-502
+CVE-2025-10585,Google,Chromium V8,9/23/2025,10/14/2025,Unknown,CWE-843
+CVE-2025-20333,Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,9/25/2025,9/26/2025,Unknown,CWE-120
+CVE-2025-20362,Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,9/25/2025,9/26/2025,Unknown,CWE-862
+CVE-2025-32463,Sudo,Sudo,9/29/2025,10/20/2025,Unknown,CWE-829
+CVE-2025-59689,Libraesva,Email Security Gateway,9/29/2025,10/20/2025,Unknown,CWE-77
+CVE-2025-20352,Cisco,IOS and IOS XE,9/29/2025,10/20/2025,Unknown,CWE-121
+CVE-2021-21311,Adminer,Adminer,9/29/2025,10/20/2025,Unknown,CWE-918
+CVE-2025-10035,Fortra,GoAnywhere MFT,9/29/2025,10/20/2025,Known,"CWE-502, CWE-77"
+CVE-2025-4008,Smartbedded,Meteobridge,10/2/2025,10/23/2025,Unknown,"CWE-306, CWE-77"
+CVE-2025-21043,Samsung,Mobile Devices,10/2/2025,10/23/2025,Unknown,CWE-787
+CVE-2015-7755,Juniper,ScreenOS,10/2/2025,10/23/2025,Unknown,CWE-287
+CVE-2017-1000353,Jenkins,Jenkins,10/2/2025,10/23/2025,Unknown,
+CVE-2014-6278,GNU,GNU Bash,10/2/2025,10/23/2025,Unknown,CWE-78
+CVE-2010-3962,Microsoft,Internet Explorer,10/6/2025,10/27/2025,Unknown,
+CVE-2021-43226,Microsoft,Windows,10/6/2025,10/27/2025,Known,
+CVE-2021-22555,Linux,Kernel,10/6/2025,10/27/2025,Unknown,CWE-787
+CVE-2011-3402,Microsoft,Windows,10/6/2025,10/27/2025,Unknown,
+CVE-2010-3765,Mozilla,Multiple Products,10/6/2025,10/27/2025,Unknown,
+CVE-2025-61882,Oracle,E-Business Suite,10/6/2025,10/27/2025,Known,
+CVE-2013-3918,Microsoft,Windows,10/6/2025,10/27/2025,Unknown,
+CVE-2025-27915,Synacor,Zimbra Collaboration Suite (ZCS),10/7/2025,10/28/2025,Unknown,CWE-79
+CVE-2021-43798,Grafana Labs,Grafana,10/9/2025,10/30/2025,Unknown,CWE-22
+CVE-2025-24990,Microsoft,Windows,10/14/2025,11/4/2025,Unknown,CWE-822
+CVE-2025-47827,IGEL,IGEL OS,10/14/2025,11/4/2025,Unknown,CWE-324
+CVE-2016-7836,SKYSEA,Client View,10/14/2025,11/4/2025,Unknown,CWE-287
+CVE-2025-59230,Microsoft,Windows,10/14/2025,11/4/2025,Unknown,CWE-284
+CVE-2025-54253,Adobe,Experience Manager (AEM) Forms,10/15/2025,11/5/2025,Unknown,
+CVE-2025-61884,Oracle,E-Business Suite,10/20/2025,11/10/2025,Known,CWE-918
+CVE-2025-33073,Microsoft,Windows,10/20/2025,11/10/2025,Unknown,CWE-284
+CVE-2025-2747,Kentico,Xperience CMS,10/20/2025,11/10/2025,Unknown,CWE-288
+CVE-2025-2746,Kentico,Xperience CMS,10/20/2025,11/10/2025,Unknown,CWE-288
+CVE-2022-48503,Apple,Multiple Products,10/20/2025,11/10/2025,Unknown,
+CVE-2025-61932,Motex,LANSCOPE Endpoint Manager,10/22/2025,11/12/2025,Unknown,CWE-940
+CVE-2025-54236,Adobe,Commerce and Magento,10/24/2025,11/14/2025,Unknown,CWE-20
+CVE-2025-59287,Microsoft,Windows,10/24/2025,11/14/2025,Unknown,CWE-502
+CVE-2025-6205,Dassault Systèmes,DELMIA Apriso,10/28/2025,11/18/2025,Unknown,CWE-862
+CVE-2025-6204,Dassault Systèmes,DELMIA Apriso,10/28/2025,11/18/2025,Unknown,CWE-94
+CVE-2025-24893,XWiki,Platform,10/30/2025,11/20/2025,Unknown,CWE-95
+CVE-2025-41244,Broadcom,VMware Aria Operations and VMware Tools,10/30/2025,11/20/2025,Unknown,CWE-267
+CVE-2025-11371,Gladinet,CentreStack and Triofox,11/4/2025,11/25/2025,Unknown,CWE-552
+CVE-2025-48703,CWP,Control Web Panel,11/4/2025,11/25/2025,Unknown,CWE-78
+CVE-2025-21042,Samsung,Mobile Devices,11/10/2025,12/1/2025,Unknown,CWE-787
+CVE-2025-9242,WatchGuard,Firebox,11/12/2025,12/3/2025,Unknown,CWE-787
+CVE-2025-62215,Microsoft,Windows,11/12/2025,12/3/2025,Unknown,CWE-362
+CVE-2025-12480,Gladinet,Triofox,11/12/2025,12/3/2025,Unknown,CWE-284
+CVE-2025-64446,Fortinet,FortiWeb,11/14/2025,11/21/2025,Unknown,CWE-23
+CVE-2025-58034,Fortinet,FortiWeb,11/18/2025,11/25/2025,Unknown,CWE-78
+CVE-2025-13223,Google,Chromium V8,11/19/2025,12/10/2025,Unknown,CWE-843
+CVE-2025-61757,Oracle,Fusion Middleware,11/21/2025,12/12/2025,Unknown,CWE-306
+CVE-2021-26829,OpenPLC,ScadaBR,11/28/2025,12/19/2025,Unknown,CWE-79
+CVE-2025-48633,Android,Framework,12/2/2025,12/23/2025,Unknown,
+CVE-2025-48572,Android,Framework,12/2/2025,12/23/2025,Unknown,
+CVE-2021-26828,OpenPLC,ScadaBR,12/3/2025,12/24/2025,Unknown,CWE-434
+CVE-2025-55182,Meta,React Server Components,12/5/2025,12/12/2025,Known,
+CVE-2025-66644,Array Networks,ArrayOS AG,12/8/2025,12/29/2025,Unknown,CWE-78
+CVE-2022-37055,D-Link,Routers,12/8/2025,12/29/2025,Unknown,CWE-120
+CVE-2025-62221,Microsoft,Windows,12/9/2025,12/30/2025,Unknown,CWE-416
+CVE-2025-6218,RARLAB,WinRAR,12/9/2025,12/30/2025,Unknown,CWE-22
+CVE-2025-58360,OSGeo,GeoServer,12/11/2025,1/1/2026,Unknown,CWE-611
+CVE-2025-14174,Google,Chromium,12/12/2025,1/2/2026,Unknown,
+CVE-2018-4063,Sierra Wireless,AirLink ALEOS,12/12/2025,1/2/2026,Unknown,CWE-434
+CVE-2025-43529,Apple,Multiple Products,12/15/2025,1/5/2026,Unknown,CWE-416
+CVE-2025-14611,Gladinet,CentreStack and Triofox,12/15/2025,1/5/2026,Unknown,CWE-798
+CVE-2025-59718,Fortinet,Multiple Products,12/16/2025,12/23/2025,Unknown,CWE-347
+CVE-2025-40602,SonicWall,SMA1000 appliance,12/17/2025,12/24/2025,Unknown,"CWE-862, CWE-250"
+CVE-2025-20393,Cisco,Multiple Products,12/17/2025,12/24/2025,Unknown,CWE-20
+CVE-2025-59374,ASUS,Live Update,12/17/2025,1/7/2026,Unknown,CWE-506
+CVE-2025-14733,WatchGuard,Firebox,12/19/2025,12/26/2025,Known,CWE-787
+CVE-2023-52163,Digiever,DS-2105 Pro,12/22/2025,1/12/2026,Unknown,CWE-862
+CVE-2025-14847,MongoDB,MongoDB and MongoDB Server,12/29/2025,1/19/2026,Unknown,CWE-130
+CVE-2025-37164,Hewlett Packard Enterprise (HPE),OneView,1/7/2026,1/28/2026,Unknown,CWE-94
+CVE-2009-0556,Microsoft,Office,1/7/2026,1/28/2026,Unknown,CWE-94
+CVE-2025-8110,Gogs,Gogs,1/12/2026,2/2/2026,Unknown,CWE-22
+CVE-2026-20805,Microsoft,Windows,1/13/2026,2/3/2026,Unknown,CWE-200
+CVE-2026-20045,Cisco,Unified Communications Manager,1/21/2026,2/11/2026,Unknown,CWE-94
+CVE-2025-34026,Versa,Concerto,1/22/2026,2/12/2026,Unknown,CWE-288
+CVE-2025-68645,Synacor,Zimbra Collaboration Suite (ZCS),1/22/2026,2/12/2026,Unknown,CWE-98
+CVE-2025-54313,Prettier,eslint-config-prettier,1/22/2026,2/12/2026,Unknown,CWE-506
+CVE-2025-31125,Vite,Vitejs,1/22/2026,2/12/2026,Unknown,"CWE-200, CWE-284"
+CVE-2024-37079,Broadcom,VMware vCenter Server,1/23/2026,2/13/2026,Unknown,CWE-787
+CVE-2026-21509,Microsoft,Office,1/26/2026,2/16/2026,Unknown,CWE-807
+CVE-2026-24061,GNU,InetUtils,1/26/2026,2/16/2026,Unknown,CWE-88
+CVE-2026-23760,SmarterTools,SmarterMail,1/26/2026,2/16/2026,Known,CWE-288
+CVE-2025-52691,SmarterTools,SmarterMail,1/26/2026,2/16/2026,Known,CWE-434
+CVE-2018-14634,Linux,Kernel,1/26/2026,2/16/2026,Unknown,CWE-190
+CVE-2026-24858,Fortinet,Multiple Products,1/27/2026,1/30/2026,Unknown,CWE-288
+CVE-2026-1281,Ivanti,Endpoint Manager Mobile (EPMM),1/29/2026,2/1/2026,Unknown,CWE-94
+CVE-2021-39935,GitLab,Community and Enterprise Editions,2/3/2026,2/24/2026,Unknown,CWE-918
+CVE-2025-40551,SolarWinds,Web Help Desk,2/3/2026,2/6/2026,Unknown,CWE-502
+CVE-2019-19006,Sangoma,FreePBX,2/3/2026,2/24/2026,Unknown,CWE-287
+CVE-2025-64328,Sangoma,FreePBX,2/3/2026,2/24/2026,Unknown,CWE-78
+CVE-2025-11953,React Native Community,CLI,2/5/2026,2/26/2026,Unknown,CWE-78
+CVE-2026-24423,SmarterTools,SmarterMail,2/5/2026,2/26/2026,Known,CWE-306
+CVE-2026-21513,Microsoft,Windows,2/10/2026,3/3/2026,Unknown,CWE-693
+CVE-2026-21525,Microsoft,Windows,2/10/2026,3/3/2026,Unknown,CWE-476
+CVE-2026-21514,Microsoft,Office,2/10/2026,3/3/2026,Unknown,CWE-807
+CVE-2026-21533,Microsoft,Windows,2/10/2026,3/3/2026,Unknown,CWE-269
+CVE-2026-21519,Microsoft,Windows,2/10/2026,3/3/2026,Unknown,CWE-843
+CVE-2026-21510,Microsoft,Windows,2/10/2026,3/3/2026,Unknown,CWE-693
+CVE-2025-40536,SolarWinds,Web Help Desk,2/12/2026,2/15/2026,Unknown,CWE-693
+CVE-2025-15556,Notepad++,Notepad++,2/12/2026,3/5/2026,Unknown,CWE-494
+CVE-2024-43468,Microsoft,Configuration Manager,2/12/2026,3/5/2026,Unknown,CWE-89
+CVE-2026-20700,Apple,Multiple Products,2/12/2026,3/5/2026,Unknown,CWE-119
+CVE-2026-1731,BeyondTrust,Remote Support (RS) and Privileged Remote Access (PRA),2/13/2026,2/16/2026,Known,CWE-78
+CVE-2026-2441,Google,Chromium,2/17/2026,3/10/2026,Unknown,CWE-416
+CVE-2008-0015,Microsoft,Windows,2/17/2026,3/10/2026,Unknown,
+CVE-2024-7694,TeamT5,ThreatSonar Anti-Ransomware,2/17/2026,3/10/2026,Unknown,CWE-434
+CVE-2020-7796,Synacor,Zimbra Collaboration Suite,2/17/2026,3/10/2026,Unknown,CWE-918
+CVE-2026-22769,Dell,RecoverPoint for Virtual Machines (RP4VMs),2/18/2026,2/21/2026,Unknown,CWE-798
+CVE-2021-22175,GitLab,GitLab,2/18/2026,3/11/2026,Unknown,CWE-918
+CVE-2025-68461,Roundcube,Webmail,2/20/2026,3/13/2026,Unknown,CWE-79
+CVE-2025-49113,Roundcube,Webmail,2/20/2026,3/13/2026,Unknown,CWE-502
+CVE-2026-25108,Soliton Systems K.K,FileZen,2/24/2026,3/17/2026,Unknown,CWE-78
+CVE-2026-20127,Cisco,Catalyst SD-WAN Controller and Manager,2/25/2026,2/27/2026,Unknown,CWE-287
+CVE-2022-20775,Cisco,SD-WAN,2/25/2026,2/27/2026,Unknown,"CWE-25, CWE-282"
+CVE-2026-21385,Qualcomm,Multiple Chipsets,3/3/2026,3/24/2026,Unknown,CWE-190
+CVE-2026-22719,Broadcom,VMware Aria Operations,3/3/2026,3/24/2026,Unknown,CWE-77
+CVE-2023-41974,Apple,iOS and iPadOS,3/5/2026,3/26/2026,Unknown,CWE-416
+CVE-2021-30952,Apple,Multiple Products,3/5/2026,3/26/2026,Unknown,CWE-190
+CVE-2023-43000,Apple,Multiple Products,3/5/2026,3/26/2026,Unknown,CWE-416
+CVE-2021-22681,Rockwell,Multiple Products,3/5/2026,3/26/2026,Unknown,CWE-522
+CVE-2017-7921,Hikvision,Multiple Products,3/5/2026,3/26/2026,Unknown,CWE-287
+CVE-2021-22054,Omnissa,Workspace One UEM,3/9/2026,3/23/2026,Unknown,CWE-918
+CVE-2026-1603,Ivanti,Endpoint Manager (EPM),3/9/2026,3/23/2026,Unknown,CWE-288
+CVE-2025-26399,SolarWinds,Web Help Desk,3/9/2026,3/12/2026,Known,CWE-502
+CVE-2025-68613,n8n,n8n,3/11/2026,3/25/2026,Unknown,CWE-913
+CVE-2026-3909,Google,Skia,3/13/2026,3/27/2026,Unknown,CWE-787
+CVE-2026-3910,Google,Chromium V8,3/13/2026,3/27/2026,Unknown,CWE-119
+CVE-2025-47813,Wing FTP Server,Wing FTP Server,3/16/2026,3/30/2026,Unknown,CWE-209
+CVE-2026-20963,Microsoft,SharePoint,3/18/2026,3/21/2026,Unknown,CWE-502
+CVE-2025-66376,Synacor,Zimbra Collaboration Suite (ZCS),3/18/2026,4/1/2026,Unknown,CWE-79
+CVE-2026-20131,Cisco,Secure Firewall Management Center (FMC),3/19/2026,3/22/2026,Known,CWE-502
+CVE-2025-54068,Laravel,Livewire,3/20/2026,4/3/2026,Unknown,CWE-94
+CVE-2025-32432,Craft CMS,Craft CMS,3/20/2026,4/3/2026,Unknown,CWE-94
+CVE-2025-43520,Apple,Multiple Products,3/20/2026,4/3/2026,Unknown,CWE-120
+CVE-2025-31277,Apple,Multiple Products,3/20/2026,4/3/2026,Unknown,CWE-119
+CVE-2025-43510,Apple,Multiple Products,3/20/2026,4/3/2026,Unknown,CWE-667
+CVE-2026-33017,Langflow,Langflow,3/25/2026,4/8/2026,Unknown,"CWE-94, CWE-95, CWE-306"
+CVE-2026-33634,Aquasecurity,Trivy,3/26/2026,4/9/2026,Unknown,CWE-506
+CVE-2025-53521,F5,BIG-IP,3/27/2026,3/30/2026,Unknown,CWE-121
+CVE-2026-3055,Citrix,NetScaler,3/30/2026,4/2/2026,Unknown,CWE-125
+CVE-2026-5281,Google,Dawn,4/1/2026,4/15/2026,Unknown,CWE-416
+CVE-2026-3502,TrueConf,Client,4/2/2026,4/16/2026,Unknown,CWE-494
+CVE-2026-35616,Fortinet,FortiClient EMS,4/6/2026,4/9/2026,Unknown,CWE-284
+CVE-2026-1340,Ivanti,Endpoint Manager Mobile (EPMM),4/8/2026,4/11/2026,Unknown,CWE-94
+CVE-2012-1854,Microsoft,Visual Basic for Applications (VBA),4/13/2026,4/27/2026,Unknown,CWE-426
+CVE-2023-21529,Microsoft,Exchange Server,4/13/2026,4/27/2026,Known,CWE-502
+CVE-2025-60710,Microsoft,Windows,4/13/2026,4/27/2026,Known,CWE-59
+CVE-2020-9715,Adobe,Acrobat,4/13/2026,4/27/2026,Unknown,CWE-416
+CVE-2023-36424,Microsoft,Windows,4/13/2026,4/27/2026,Unknown,CWE-125
+CVE-2026-21643,Fortinet,FortiClient EMS,4/13/2026,4/16/2026,Unknown,CWE-89
+CVE-2026-34621,Adobe,Acrobat and Reader,4/13/2026,4/27/2026,Unknown,CWE-1321
+CVE-2026-32201,Microsoft,SharePoint Server,4/14/2026,4/28/2026,Unknown,CWE-20
+CVE-2009-0238,Microsoft,Office,4/14/2026,4/28/2026,Unknown,CWE-94
+CVE-2026-34197,Apache,ActiveMQ,4/16/2026,4/30/2026,Unknown,"CWE-20, CWE-94"
+CVE-2024-27199,JetBrains,TeamCity,4/20/2026,5/4/2026,Known,CWE-23
+CVE-2025-32975,Quest,KACE Systems Management Appliance (SMA),4/20/2026,5/4/2026,Unknown,CWE-287
+CVE-2026-20128,Cisco,Catalyst SD-WAN Manager,4/20/2026,4/23/2026,Unknown,CWE-257
+CVE-2025-48700,Synacor,Zimbra Collaboration Suite (ZCS),4/20/2026,4/23/2026,Unknown,CWE-79
+CVE-2023-27351,PaperCut,NG/MF,4/20/2026,5/4/2026,Known,CWE-287
+CVE-2025-2749,Kentico,Kentico Xperience,4/20/2026,5/4/2026,Unknown,"CWE-22, CWE-434"
+CVE-2026-20133,Cisco,Catalyst SD-WAN Manager,4/20/2026,4/23/2026,Unknown,CWE-200
+CVE-2026-20122,Cisco,Catalyst SD-WAN Manger,4/20/2026,4/23/2026,Unknown,CWE-648
+CVE-2026-33825,Microsoft,Defender,4/22/2026,5/6/2026,Known,CWE-1220
+CVE-2026-39987,Marimo,Marimo,4/23/2026,5/7/2026,Unknown,CWE-306
+CVE-2025-29635,D-Link,DIR-823X,4/24/2026,5/8/2026,Unknown,CWE-77
+CVE-2024-7399,Samsung,MagicINFO 9 Server,4/24/2026,5/8/2026,Unknown,"CWE-22, CWE-434"
+CVE-2024-57726,SimpleHelp,SimpleHelp,4/24/2026,5/8/2026,Known,CWE-862
+CVE-2024-57728,SimpleHelp,SimpleHelp,4/24/2026,5/8/2026,Known,CWE-22
+CVE-2026-32202,Microsoft,Windows,4/28/2026,5/12/2026,Unknown,CWE-693
+CVE-2024-1708,ConnectWise,ScreenConnect,4/28/2026,5/12/2026,Known,CWE-22
+CVE-2026-41940,WebPros,cPanel & WHM and WP2 (WordPress Squared),4/30/2026,5/3/2026,Known,CWE-306
+CVE-2026-31431,Linux,Kernel,5/1/2026,5/15/2026,Unknown,CWE-669
+CVE-2026-0300,Palo Alto Networks,PAN-OS,5/6/2026,5/9/2026,Unknown,CWE-787
+CVE-2026-6973,Ivanti,Endpoint Manager Mobile (EPMM),5/7/2026,5/10/2026,Unknown,CWE-20
+CVE-2026-42208,BerriAI,LiteLLM,5/8/2026,5/11/2026,Unknown,CWE-89
+CVE-2026-20182,Cisco,Catalyst SD-WAN,5/14/2026,5/17/2026,Unknown,CWE-287
+CVE-2026-42897,Microsoft,Microsoft,5/15/2026,5/29/2026,Unknown,CWE-79
+CVE-2008-4250,Microsoft,Windows,5/20/2026,6/3/2026,Unknown,CWE-94
+CVE-2009-1537,Microsoft,DirectX,5/20/2026,6/3/2026,Unknown,
+CVE-2009-3459,Adobe,Acrobat and Reader,5/20/2026,6/3/2026,Unknown,CWE-119
+CVE-2010-0806,Microsoft,Internet Explorer,5/20/2026,6/3/2026,Unknown,CWE-399
+CVE-2026-41091,Microsoft,Defender,5/20/2026,6/3/2026,Unknown,CWE-59
+CVE-2010-0249,Microsoft,Internet Explorer,5/20/2026,6/3/2026,Unknown,CWE-416
+CVE-2026-45498,Microsoft,Defender,5/20/2026,6/3/2026,Unknown,
+CVE-2025-34291,Langflow,Langflow,5/21/2026,6/4/2026,Unknown,CWE-346
+CVE-2026-34926,Trend Micro,Apex One,5/21/2026,6/4/2026,Unknown,CWE-23
+CVE-2026-9082,Drupal,Core,5/22/2026,5/27/2026,Unknown,CWE-89
+CVE-2026-48172,LiteSpeed,cPanel Plugin,5/26/2026,5/29/2026,Unknown,CWE-266
+CVE-2026-8398,Daemon,Daemon Tools Lite,5/27/2026,5/30/2026,Unknown,CWE-506
+CVE-2026-45321,TanStack,TanStack,5/27/2026,6/10/2026,Known,
+CVE-2026-48027,Nx,Nx Console,5/27/2026,6/10/2026,Known,CWE-506
+CVE-2026-0257,Palo Alto Networks,PAN-OS,5/29/2026,6/1/2026,Known,CWE-565
+CVE-2024-21182,Oracle,WebLogic Server,6/1/2026,6/4/2026,Unknown,
+CVE-2022-0492,Linux,Kernel,6/2/2026,6/5/2026,Unknown,"CWE-287, CWE-862"
+CVE-2025-48595,Android,Framework,6/2/2026,6/5/2026,Unknown,CWE-190
+CVE-2026-45247,Mirasvit,Mirasvit Full Page Cache Warmer,6/3/2026,6/6/2026,Unknown,CWE-502
+CVE-2026-28318,SolarWinds,Serv-U,6/5/2026,6/19/2026,Unknown,CWE-400
+CVE-2026-50751,Check Point,Security Gateway,6/8/2026,6/11/2026,Known,CWE-287
+CVE-2026-42271,BerriAI,LiteLLM,6/8/2026,6/22/2026,Unknown,"CWE-78, CWE-77"
+CVE-2026-20245,Cisco,Catalyst SD-WAN Manager,6/9/2026,6/23/2026,Unknown,CWE-116
+CVE-2026-7473,Arista,Extensible Operating System,6/9/2026,6/23/2026,Unknown,CWE-1023
+CVE-2026-11645,Google,Chromium V8,6/9/2026,6/23/2026,Unknown,"CWE-787, CWE-125"
+CVE-2026-10520,Ivanti,Sentry,6/11/2026,6/14/2026,Unknown,CWE-78
+CVE-2026-35273,Oracle,PeopleSoft Enterprise PeopleTools,6/12/2026,6/15/2026,Known,CWE-306
+CVE-2026-20262,Cisco,Catalyst SD-WAN Manager,6/15/2026,6/29/2026,Unknown,CWE-22
+CVE-2026-54420,LiteSpeed,cPanel Plugin,6/15/2026,6/18/2026,Unknown,CWE-61
+CVE-2026-48907,Widget Factory,Joomla Content Editor,6/16/2026,6/19/2026,Unknown,CWE-284
+CVE-2026-20253,Splunk,Enterprise,6/18/2026,6/21/2026,Unknown,CWE-306
+CVE-2025-67038,Lantronix,EDS5000,6/23/2026,6/26/2026,Unknown,"CWE-78, CWE-94"
+CVE-2026-34908,Ubiquiti,UniFi OS,6/23/2026,6/26/2026,Unknown,CWE-284
+CVE-2026-34909,Ubiquiti,UniFi OS,6/23/2026,6/26/2026,Unknown,CWE-22
+CVE-2026-34910,Ubiquiti,UniFi OS,6/23/2026,6/26/2026,Unknown,CWE-20
+CVE-2026-20230,Cisco,Unified Communications Manager,6/25/2026,6/28/2026,Unknown,CWE-918
+CVE-2026-12569,PTC,Windchill and FlexPLM,6/25/2026,6/28/2026,Known,"CWE-20, CWE-502"
+CVE-2026-48558,SimpleHelp,SimpleHelp,6/29/2026,7/2/2026,Unknown,CWE-347
+CVE-2026-45659,Microsoft,SharePoint Server,7/1/2026,7/4/2026,Known,CWE-502
+CVE-2026-48282,Adobe,ColdFusion,7/7/2026,7/10/2026,Unknown,CWE-22
+CVE-2026-56290,Joomlack,Page Builder,7/7/2026,7/10/2026,Unknown,CWE-284
+CVE-2026-55255,Langflow,Langflow,7/7/2026,7/10/2026,Unknown,CWE-639
+CVE-2026-48908,JoomShaper,SP Page Builder,7/7/2026,7/10/2026,Unknown,CWE-434
+CVE-2026-48939,iCagenda,iCagenda,7/10/2026,7/13/2026,Unknown,CWE-434
+CVE-2026-56291,Balbooa,Forms,7/10/2026,7/13/2026,Unknown,CWE-434
+CVE-2008-4128,Cisco,IOS,7/13/2026,7/16/2026,Unknown,CWE-352
+CVE-2026-15409,SonicWall,SMA1000 Appliances,7/14/2026,7/17/2026,Known,CWE-918
+CVE-2026-56164,Microsoft,SharePoint Server,7/14/2026,7/17/2026,Unknown,CWE-306
+CVE-2026-56155,Microsoft,Active Directory Federation Services,7/14/2026,7/28/2026,Unknown,CWE-1220
+CVE-2026-15410,SonicWall,SMA1000 Appliances,7/14/2026,7/17/2026,Known,CWE-94
+CVE-2023-4346,KNX Association,KNX Protocol Connection Authorization Option 1,7/15/2026,7/29/2026,Unknown,CWE-645
+CVE-2026-46817,Oracle,E-Business Suite,7/15/2026,7/18/2026,Unknown,"CWE-269, CWE-287, CWE-306"
+CVE-2026-39808,Fortinet,FortiSandbox,7/16/2026,7/19/2026,Unknown,CWE-78
+CVE-2026-25089,Fortinet,FortiSandbox,7/16/2026,7/19/2026,Unknown,CWE-78
+CVE-2026-58644,Microsoft,SharePoint,7/16/2026,7/19/2026,Unknown,CWE-502
+CVE-2026-63030,WordPress,Core,7/21/2026,7/24/2026,Unknown,CWE-436
+CVE-2026-60137,WordPress,Core,7/21/2026,8/4/2026,Unknown,CWE-89
+CVE-2021-27137,DD-WRT,DD-WRT,7/21/2026,7/24/2026,Unknown,CWE-121
+CVE-2026-0770,Langflow,Langflow,7/21/2026,7/24/2026,Unknown,CWE-829
+CVE-2026-16232,Check Point,SmartConsole,7/22/2026,7/25/2026,Unknown,CWE-287
+CVE-2026-50522,Microsoft,SharePoint,7/22/2026,7/25/2026,Unknown,CWE-502
+CVE-2026-16812,Arista,VeloCloud Orchestrator,7/27/2026,7/30/2026,Unknown,CWE-78
+CVE-2025-68686,Fortinet,FortiOS,7/27/2026,8/10/2026,Unknown,CWE-200
+CVE-2026-20316,Cisco,Secure Firewall Management Center (FMC),7/29/2026,8/1/2026,Known,CWE-259
+CVE-2026-18577,N-able,N-central,8/3/2026,8/6/2026,Unknown,CWE-288
+CVE-2026-9198,IBM,Langflow,8/4/2026,8/7/2026,Unknown,CWE-94
+CVE-2026-34486,Apache,Tomcat,8/4/2026,8/7/2026,Unknown,CWE-311
+CVE-2026-18556,N-able,N-central,8/4/2026,8/7/2026,Unknown,CWE-288
+CVE-2026-63077,JetBrains,TeamCity,8/5/2026,8/8/2026,Known,CWE-502
+CVE-2026-8037,Progress,LoadMaster,8/7/2026,8/10/2026,Unknown,CWE-77
+CVE-2026-20349,Cisco,Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD),8/11/2026,8/14/2026,Unknown,CWE-244
+CVE-2026-72898,Metabase,Metabase,8/11/2026,8/14/2026,Known,CWE-89
+CVE-2026-68820,Microsoft,Windows Ancillary Function Driver for WinSock,8/11/2026,8/25/2026,Unknown,CWE-416
+CVE-2025-62593,Ray-Project,Ray,8/17/2026,8/20/2026,Unknown,"CWE-94, CWE-352"
+CVE-2026-65400,Apple,macOS,8/18/2026,8/21/2026,Unknown,CWE-287
+CVE-2026-55040,Microsoft,SharePoint,8/18/2026,8/21/2026,Unknown,CWE-1390
+CVE-2026-59310,Broadcom,VMware vCenter,8/18/2026,8/21/2026,Known,CWE-22
+CVE-2026-33824,Microsoft,Internet Key Exchange (IKE) Service Extensions,8/18/2026,8/21/2026,Unknown,CWE-415
+CVE-2026-64849,MLflow,MLflow,8/19/2026,9/2/2026,Unknown,CWE-918
+CVE-2026-72529,TrueConf,Server,8/20/2026,8/23/2026,Unknown,CWE-306
+CVE-2026-72530,TrueConf,Server,8/20/2026,9/3/2026,Unknown,CWE-94
+CVE-2026-73570,Synacor,Zimbra Collaboration Suite (ZCS),8/21/2026,8/24/2026,Unknown,CWE-78
+CVE-2026-21962,Oracle,HTTP Server and Oracle Weblogic Server Proxy Plug-in,8/24/2026,8/27/2026,Unknown,CWE-284
+CVE-2026-60004,Gitea,Gitea,8/25/2026,8/28/2026,Unknown,CWE-94
+CVE-2021-23758,Ajax.NET Professional,Ajax.NET Professional,8/26/2026,9/9/2026,Unknown,CWE-502
+CVE-2015-3246,Red Hat,Libuser,8/26/2026,9/9/2026,Unknown,
+CVE-2015-5287,Red Hat,Automatic Bug Reporting Tool,8/26/2026,9/9/2026,Unknown,
+CVE-2026-8452,Citrix,NetScaler ADC and NetScaler Gateway,8/26/2026,8/29/2026,Unknown,CWE-119
+CVE-2022-0995,Linux,Kernel,8/26/2026,8/29/2026,Unknown,CWE-787
+CVE-2019-1068,Microsoft,SQL Server,8/26/2026,8/29/2026,Unknown,
+CVE-2026-66384,JFrog,Artifactory,8/27/2026,9/10/2026,Unknown,CWE-22
+CVE-2026-53362,Linux,Kernel,8/27/2026,8/30/2026,Unknown,
+CVE-2023-49105,ownCloud,ownCloud,8/27/2026,8/30/2026,Unknown,CWE-287
+CVE-2026-81578,PaperCut,NG/MF,8/31/2026,9/14/2026,Unknown,CWE-306
+CVE-2026-82078,PaperCut,NG/MF,8/31/2026,9/14/2026,Unknown,CWE-470
+CVE-2026-48710,Kludex,Starlette,9/2/2026,9/16/2026,Unknown,CWE-444
+CVE-2026-49869,Kestra,Kestra OSS,9/2/2026,9/5/2026,Unknown,"CWE-78, CWE-184, CWE-287, CWE-918"
+CVE-2026-59822,BerriAI,LiteLLM,9/2/2026,9/16/2026,Unknown,"CWE-287, CWE-306"
+CVE-2026-9586,Sangoma,Switchvox,9/2/2026,9/5/2026,Unknown,CWE-89
+CVE-2026-83548,SonicWall,SMA1000 Appliances,9/2/2026,9/5/2026,Unknown,"CWE-918, CWE-441"
+CVE-2026-83549,SonicWall,SMA1000 Appliances,9/2/2026,9/5/2026,Unknown,CWE-78
+CVE-2026-82329,JFrog,Artifactory,9/2/2026,9/5/2026,Unknown,CWE-287
+CVE-2026-85046,Google,Chromium V8,9/4/2026,9/18/2026,Unknown,CWE-843
+CVE-2026-85880,Microsoft,Windows,9/8/2026,9/22/2026,Unknown,"CWE-122, CWE-908"
+CVE-2026-86218,N-able,N-central,9/8/2026,9/11/2026,Unknown,CWE-96
+CVE-2026-81963,Microsoft,Windows,9/8/2026,9/22/2026,Unknown,"CWE-59, CWE-284"
+CVE-2026-75650,Adobe,Commerce and Magento,9/8/2026,9/11/2026,Unknown,CWE-1336
+CVE-2026-20079,Cisco,Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management,9/9/2026,9/12/2026,Unknown,CWE-288
+CVE-2026-87491,Google,Chromium V8,9/9/2026,9/23/2026,Unknown,CWE-787
+CVE-2025-25249,Fortinet,Multiple Products,9/9/2026,9/12/2026,Unknown,"CWE-122, CWE-787"
+CVE-2026-19490,Citrix,NetScaler,9/9/2026,9/12/2026,Unknown,CWE-288
+CVE-2026-67277,MikroTik,RouterOS,9/10/2026,9/13/2026,Unknown,CWE-306
+CVE-2026-86060,MikroTik,RouterOS,9/10/2026,9/13/2026,Unknown,CWE-88
+CVE-2026-84869,ConnectWise,ScreenConnect,9/11/2026,9/14/2026,Unknown,"CWE-269, CWE-862"
+CVE-2026-42016,JFrog,Artifactory,9/11/2026,9/25/2026,Unknown,CWE-863
+CVE-2026-85706,GitLab,Community Edition and Enterprise Edition,9/11/2026,9/14/2026,Unknown,CWE-35
+CVE-2026-42018,JFrog,Artifactory,9/11/2026,9/25/2026,Unknown,CWE-287
+CVE-2026-76461,Cisco,Secure Email Gateway,9/14/2026,9/17/2026,Unknown,CWE-89
+CVE-2026-87886,Acronis,Backup,9/16/2026,9/19/2026,Unknown,CWE-276
+CVE-2026-76460,Cisco,Identity Services Engine,9/16/2026,9/19/2026,Unknown,CWE-648
+CVE-2026-58704,Google,Pixel,9/16/2026,9/19/2026,Unknown,CWE-693
+CVE-2025-39682,Linux,Kernel,9/18/2026,9/21/2026,Unknown,CWE-754
+CVE-2026-53266,Linux,Kernel,9/18/2026,9/21/2026,Unknown,CWE-787
+CVE-2025-39964,Linux,Kernel,9/18/2026,9/21/2026,Unknown,CWE-362
+CVE-2026-7273,Zyxel,GS1900 Series Switches,9/21/2026,9/24/2026,Unknown,CWE-121
+CVE-2026-85102,Check Point,Multiple Products,9/22/2026,9/25/2026,Unknown,CWE-295
+CVE-2026-93616,Check Point,Multiple Products,9/22/2026,9/25/2026,Unknown,CWE-22
+CVE-2026-94127,F5,BIG-IP APM,9/22/2026,9/25/2026,Unknown,CWE-122
+CVE-2026-93952,Arista,VeloCloud Orchestrator,9/22/2026,9/25/2026,Unknown,CWE-20
+CVE-2026-71362,Adobe,Commerce and Magento,9/24/2026,9/27/2026,Unknown,CWE-863
+CVE-2026-5430,WSO2,Multiple Products,9/24/2026,9/27/2026,Unknown,CWE-347
+CVE-2026-87902,WordPress,Core,9/25/2026,9/28/2026,Unknown,CWE-98
+CVE-2026-65660,Microsoft,SharePoint,9/25/2026,9/28/2026,Unknown,CWE-94
+CVE-2026-67279,MikroTik,RouterOS,9/25/2026,9/28/2026,Unknown,CWE-841
+CVE-2026-88771,Citrix,NetScaler,9/27/2026,9/30/2026,Unknown,CWE-119
+CVE-2026-88772,Citrix,NetScaler,9/27/2026,9/30/2026,Unknown,CWE-119
+CVE-2026-86950,Apple,Multiple Products,9/29/2026,10/13/2026,Unknown,CWE-787
+CVE-2026-76504,Cisco,Catalyst SD-WAN Manager,9/30/2026,10/3/2026,Unknown,CWE-177
+CVE-2026-104286,Fortinet,FortiMail,10/1/2026,10/4/2026,Unknown,"CWE-22, CWE-158"
+CVE-2026-102489,Zammad GmbH,Zammad,10/2/2026,10/5/2026,Unknown,CWE-384
+CVE-2026-102490,Zammad GmbH,Zammad,10/2/2026,10/5/2026,Unknown,CWE-269
+CVE-2026-88779,Citrix,NetScaler,10/4/2026,10/7/2026,Unknown,CWE-119
+CVE-2016-3081,Apache,Struts,10/8/2026,10/11/2026,Unknown,CWE-77
+CVE-2015-5477,ISC,BIND,10/8/2026,10/11/2026,Unknown,CWE-19
+CVE-2021-3199,ONLYOFFICE,Docs,10/8/2026,10/11/2026,Unknown,CWE-22
+CVE-2023-22894,Strapi,Strapi,10/8/2026,10/11/2026,Unknown,CWE-312
+CVE-2015-3306,ProFTPD,ProFTPD,10/8/2026,10/11/2026,Unknown,CWE-284
+CVE-2026-96951,Microsoft,Windows,10/13/2026,10/16/2026,Unknown,CWE-77
+CVE-2026-104935,Ivanti,Connect Secure,10/13/2026,10/16/2026,Unknown,CWE-290
+CVE-2026-0322,Palo Alto Networks,PAN-OS,10/14/2026,10/17/2026,Unknown,CWE-94
+CVE-2026-105133,Ahsay,AhsayCBS,10/14/2026,10/17/2026,Unknown,CWE-287
+CVE-2026-76519,Cisco,Secure Email Gateway,10/14/2026,10/17/2026,Unknown,CWE-23
+CVE-2026-105134,Ahsay,AhsayCBS,10/14/2026,10/17/2026,Unknown,"CWE-77, CWE-78"
+CVE-2026-21589,Atlassian,Multiple Products,10/15/2026,10/18/2026,Unknown,CWE-552
+CVE-2025-61624,Fortinet,Multiple Products,10/16/2026,10/19/2026,Unknown,CWE-22
+CVE-2026-102764,BeyondTrust,Remote Support,10/16/2026,10/19/2026,Unknown,CWE-290
+CVE-2026-96655,Plex,Media Server,10/20/2026,11/3/2026,Unknown,CWE-918
+CVE-2026-106931,EG Secure Solutions,SiteGuard Server Edition,10/20/2026,10/23/2026,Unknown,CWE-78
+CVE-2026-96652,Plex,Media Server,10/20/2026,11/3/2026,Unknown,CWE-918
+CVE-2026-96654,Plex,Media Server,10/20/2026,10/23/2026,Unknown,CWE-84
+CVE-2026-96656,Plex,Media Server,10/20/2026,10/23/2026,Unknown,CWE-73
+CVE-2026-110936,Siemens,Software Center,10/20/2026,11/3/2026,Unknown,CWE-427
+CVE-2026-110447,Collabora,Collabora Online – Built-in CODE Server,10/23/2026,10/26/2026,Unknown,CWE-78
+CVE-2026-114625,Arista,VeloCloud Orchestrator,10/23/2026,10/26/2026,Unknown,CWE-89
+CVE-2026-109619,PHP Group,PHP,10/26/2026,10/29/2026,Unknown,"CWE-416, CWE-755, CWE-824, CWE-1325, CWE-1419"
+CVE-2026-109618,PHP Group,PHP,10/26/2026,10/29/2026,Unknown,"CWE-416, CWE-755, CWE-824, CWE-1325, CWE-1419"
+CVE-2026-111497,Google,Brotli,10/27/2026,11/10/2026,Unknown,"CWE-252, CWE-787"
+CVE-2026-48356,Adobe,Commerce and Magento,10/27/2026,11/10/2026,Unknown,CWE-434
+CVE-2026-46300,Linux,Kernel,10/28/2026,10/31/2026,Unknown,CWE-456
+CVE-2026-41709,Broadcom,VMware ESX,10/28/2026,11/11/2026,Unknown,CWE-778
+CVE-2026-76418,Cisco,Secure Firewall ASA Software and Cisco Secure FTD Software,10/29/2026,11/1/2026,Unknown,CWE-690
+CVE-2026-97229,GitLab,Community Edition and Enterprise Edition,10/29/2026,11/1/2026,Unknown,CWE-190
+CVE-2026-111357,Ivanti,Connect Secure,10/30/2026,11/2/2026,Unknown,"CWE-306, CWE-862, CWE-345"
+CVE-2026-118527,Ivanti,Connect Secure,10/30/2026,11/13/2026,Unknown,CWE-340
+CVE-2026-119977,WordPress,WordPress Core,11/3/2026,11/6/2026,Unknown,CWE-367
+CVE-2024-27834,Apple,Multiple Products,11/4/2026,11/18/2026,Unknown,CWE-287
+CVE-2026-19868,SonicWall,SonicOS SSLVPN,11/6/2026,11/20/2026,Unknown,CWE-308
+CVE-2026-116779,SignalWire,FreeSwitch,11/9/2026,11/12/2026,Unknown,"CWE-77, CWE-78, CWE-749"
+CVE-2026-123158,OpenBSD,OpenSSH,11/9/2026,11/12/2026,Unknown,CWE-394
+CVE-2026-102895,GPUStack,GPUStack,11/9/2026,11/12/2026,Unknown,"CWE-287, CWE-290, CWE-346"
+CVE-2026-123218,IBM,Aspera Faspex,11/9/2026,11/12/2026,Unknown,CWE-863
+CVE-2026-125350,Google,Chromium,11/10/2026,11/24/2026,Unknown,CWE-416
+CVE-2026-116606,Barracuda Networks,Barracuda Email Security Gateway (ESG),11/10/2026,11/13/2026,Unknown,CWE-288
+CVE-2026-111560,Barracuda Networks,Multiple Products,11/10/2026,11/13/2026,Unknown,CWE-78
+CVE-2026-20320,Cisco,BroadWorks,11/10/2026,11/24/2026,Unknown,CWE-611
+CVE-2026-111793,Openwave Messaging Limited,Webtop Media Transcoder,11/10/2026,11/24/2026,Unknown,CWE-669
+CVE-2026-124194,Microsoft,Office,11/10/2026,11/24/2026,Unknown,CWE-356
+CVE-2026-123039,Check Point,Multiple Products,11/13/2026,11/16/2026,Unknown,"CWE-732, CWE-862"
+CVE-2026-114713,UnrealIRCd,UnrealIRCd,11/13/2026,11/16/2026,Unknown,CWE-140
+CVE-2026-115731,Perforce,Puppet Enterprise,11/17/2026,12/1/2026,Unknown,"CWE-502, CWE-94"
+CVE-2024-10441,Synology,DiskStation Manager (DSM),11/18/2026,11/21/2026,Known,CWE-116
+CVE-2026-40217,BerriAI,LiteLLM,11/18/2026,12/2/2026,Unknown,CWE-420
+CVE-2026-90436,Apache,Axis,11/18/2026,11/21/2026,Unknown,CWE-470
+CVE-2026-90817,Vanderbilt University,Research Electronic Data Capture (REDCap),11/18/2026,11/21/2026,Unknown,"CWE-73, CWE-94"
+CVE-2026-76466,Cisco,Expressway Series,11/20/2026,11/23/2026,Unknown,CWE-798
+CVE-2025-42884,SAP,NetWeaver,11/20/2026,11/23/2026,Unknown,CWE-943
+CVE-2026-123890,Broadcom,VMware vCenter,11/20/2026,11/23/2026,Unknown,CWE-288
+CVE-2026-129448,Apache,Roller,11/20/2026,11/23/2026,Unknown,CWE-502
+CVE-2026-134624,N-able,MailAssure,11/23/2026,11/26/2026,Unknown,CWE-918
+CVE-2026-133968,Project MONAI,MONAI Label,11/23/2026,11/26/2026,Unknown,CWE-24
+CVE-2026-132165,Drupal,Core,11/24/2026,11/27/2026,Unknown,CWE-636
+CVE-2026-131914,Idunno,AntiCsrf,11/24/2026,11/27/2026,Unknown,CWE-502
+CVE-2026-132224,Optimizely,Web Experimentation,11/24/2026,11/27/2026,Unknown,CWE-642
+CVE-2025-41450,Danfoss,AK-SM 800A Series,11/25/2026,12/9/2026,Unknown,CWE-305
+CVE-2026-103406,Hewlett Packard Enterprise (HPE),Juniper Session Smart Conductor and Session Smart Router,11/25/2026,11/28/2026,Unknown,CWE-78
+CVE-2026-133469,Vates,Xen Orchestra,11/25/2026,11/28/2026,Unknown,"CWE-287, CWE-1287"
+CVE-2023-25914,Danfoss,AK-SM 800A Series,11/25/2026,11/28/2026,Unknown,CWE-22
+CVE-2026-133323,Mitel,MiCollab,11/25/2026,11/28/2026,Unknown,CWE-78
+CVE-2026-133324,Mitel,MiCollab,11/25/2026,11/28/2026,Unknown,CWE-636
+CVE-2026-133303,Mitel,MiCollab,11/25/2026,11/28/2026,Unknown,CWE-91
+CVE-2023-25915,Danfoss,AK-SM 800A Series,11/25/2026,11/28/2026,Unknown,CWE-20
+CVE-2026-133275,Mitel,MiCollab,11/25/2026,11/28/2026,Unknown,CWE-434
+CVE-2026-133311,Mitel,MiCollab,11/25/2026,12/9/2026,Unknown,CWE-1390
+CVE-2026-136716,Drupal,Core,11/27/2026,11/30/2026,Unknown,CWE-754
+CVE-2026-129243,OSGeo,GeoServer,11/27/2026,11/30/2026,Unknown,CWE-863
+CVE-2026-120705,OSGeo,GeoServer,11/27/2026,11/30/2026,Unknown,"CWE-91, CWE-611, CWE-918"
+CVE-2026-61500,Rejetto,HTTP File Server (HFS),11/30/2026,12/3/2026,Unknown,CWE-338
+CVE-2026-125160,TYPO3,TYPO3 CMS,11/30/2026,12/14/2026,Unknown,CWE-209
+CVE-2026-87887,Acronis,Acronis Backup,12/3/2026,12/17/2026,Unknown,CWE-863
+CVE-2026-139934,Microsoft,Azure API Management (APIM),12/4/2026,12/7/2026,Unknown,CWE-863
+CVE-2026-80326,Ping Identity,PingIDM,12/4/2026,12/7/2026,Unknown,CWE-281
+CVE-2026-80325,Ping Identity,PingIDM,12/4/2026,12/7/2026,Unknown,CWE-732
+CVE-2026-145693,Microsoft,Exchange Server,12/7/2026,12/10/2026,Unknown,CWE-79
+CVE-2026-144435,F5,AI Guardrails and Red Team,12/9/2026,12/23/2026,Unknown,CWE-918
+CVE-2026-145717,F5,BIG-IP APM,12/9/2026,12/12/2026,Unknown,CWE-95
+CVE-2026-142748,Microsoft,.NET Framework,12/9/2026,12/12/2026,Known,CWE-94
+CVE-2026-52910,Linux,Kernel,12/9/2026,12/12/2026,Unknown,CWE-362
+CVE-2026-23871,Meta Platforms,WhatsApp,12/9/2026,12/23/2026,Unknown,CWE-20
+CVE-2026-131530,Cisco,Secure Email Gateway,12/9/2026,12/12/2026,Unknown,CWE-95
+CVE-2026-105519,Microsoft,Windows,12/10/2026,12/13/2026,Unknown,CWE-41
+CVE-2026-0342,Palo Alto Networks,PAN-OS,12/10/2026,12/24/2026,Unknown,CWE-347
+CVE-2026-147577,Fortinet,FortiAnalyzer and FortiManager,12/10/2026,12/13/2026,Unknown,CWE-287
+CVE-2026-136858,JetBrains,TeamCity,12/10/2026,12/13/2026,Unknown,CWE-639
+CVE-2026-140097,Vite,Vite,12/11/2026,12/14/2026,Unknown,CWE-116
+CVE-2026-142119,ONLYOFFICE,Workspace,12/15/2026,12/18/2026,Unknown,"CWE-345, CWE-502"
+CVE-2026-123903,Broadcom,VMware vCenter Server,12/15/2026,12/18/2026,Unknown,CWE-287
+CVE-2026-145705,Microsoft,Windows,12/16/2026,12/19/2026,Unknown,CWE-125
+CVE-2022-32793,Apple,Multiple Products,12/16/2026,12/19/2026,Unknown,CWE-787
+CVE-2022-26771,Apple,Multiple Products,12/16/2026,12/19/2026,Unknown,CWE-787
+CVE-2024-3157,Google,Chromium,12/16/2026,12/30/2026,Unknown,CWE-787
+CVE-2026-120017,SAP,NetWeaver AS ABAP and ABAP Platform,12/16/2026,12/19/2026,Unknown,CWE-347
+CVE-2025-29927,Vercel,Next.js,12/16/2026,12/19/2026,Unknown,CWE-285
+CVE-2026-86934,Claris,FileMaker Server,12/16/2026,12/19/2026,Unknown,CWE-693
+CVE-2026-58072,Veeam,Service Provider Console,12/16/2026,12/19/2026,Unknown,CWE-22
+CVE-2026-58073,Veeam,Service Provider Console,12/16/2026,12/19/2026,Unknown,CWE-288
+CVE-2026-41225,F5,BIG-IP,12/16/2026,12/19/2026,Unknown,CWE-648
+CVE-2025-54249,Adobe,Experience Manager,12/16/2026,12/30/2026,Unknown,CWE-918
+CVE-2025-4123,Grafana,Grafana,12/16/2026,12/30/2026,Unknown,"CWE-79, CWE-601"
+CVE-2025-4388,Liferay,Portal and DXP,12/16/2026,12/19/2026,Unknown,CWE-79
+CVE-2025-46337,ADOdb,ADOdb,12/16/2026,12/19/2026,Unknown,CWE-89
+CVE-2024-38474,Apache,HTTP Server,12/16/2026,12/19/2026,Unknown,CWE-116
+CVE-2024-25608,Liferay,Portal and DXP,12/16/2026,12/30/2026,Unknown,CWE-601
+CVE-2024-37152,Argo Project,Argo CD,12/16/2026,12/19/2026,Unknown,"CWE-287, CWE-306"
+CVE-2023-45648,Apache,Tomcat,12/16/2026,12/19/2026,Unknown,CWE-20
+CVE-2022-0342,Zyxel,Multiple Firewalls,12/16/2026,12/19/2026,Unknown,CWE-287
+CVE-2026-142383,Fortinet,FortiWeb,12/16/2026,12/19/2026,Unknown,CWE-22
+CVE-2026-131524,Cisco,Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software,12/16/2026,12/19/2026,Unknown,CWE-122
+CVE-2025-4576,Liferay,Portal and DXP,12/16/2026,12/19/2026,Unknown,CWE-79
+CVE-2026-133146,Ping Identity,PingAM,12/17/2026,12/20/2026,Unknown,CWE-184
+CVE-2026-154269,Drupal,Core,12/17/2026,12/20/2026,Unknown,CWE-862
+CVE-2026-151754,Barracuda Networks,Email Security Gateway (ESG),12/17/2026,12/20/2026,Unknown,"CWE-78, CWE-306"
